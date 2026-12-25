@@ -1,0 +1,281 @@
+#usda 1.0
+(
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    def Material "Air"
+    {
+        float3 inputs:SunPosition = (0.0, 0.0, 0.0)
+        color3f inputs:AirColor = (0.3, 0.6, 1.0)
+        color3f inputs:SunsetColor = (1.0, 0.45, 0.2)
+        float inputs:Air = 0.8
+        float3 inputs:LensDirection = (0.0, 0.0, -1.0)
+        float inputs:LensCos = 2.0
+        float inputs:Cut = 0.0
+        token outputs:mtlx:surface.connect = </Root/Air/Surface.outputs:out>
+
+        def Shader "n1"
+        {
+            uniform token info:id = "ND_position_vector3"
+            string inputs:space = "world"
+            float3 outputs:out
+        }
+
+        def Shader "n2"
+        {
+            uniform token info:id = "ND_realitykit_cameraposition_vector3"
+            float3 outputs:out
+        }
+
+        def Shader "n3"
+        {
+            uniform token info:id = "ND_normal_vector3"
+            string inputs:space = "world"
+            float3 outputs:out
+        }
+
+        def Shader "n4"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/Air/n3.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n5"
+        {
+            uniform token info:id = "ND_subtract_vector3"
+            float3 inputs:in1.connect = </Root/Air.inputs:SunPosition>
+            float3 inputs:in2.connect = </Root/Air/n1.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n6"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/Air/n5.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n7"
+        {
+            uniform token info:id = "ND_subtract_vector3"
+            float3 inputs:in1.connect = </Root/Air/n2.outputs:out>
+            float3 inputs:in2.connect = </Root/Air/n1.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n8"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/Air/n7.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n9"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/Air/n4.outputs:out>
+            float3 inputs:in2.connect = </Root/Air/n8.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n10"
+        {
+            uniform token info:id = "ND_clamp_float"
+            float inputs:in.connect = </Root/Air/n9.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 1.0
+            float outputs:out
+        }
+
+        def Shader "n11"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/Air/n4.outputs:out>
+            float3 inputs:in2.connect = </Root/Air/n6.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n12"
+        {
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/Air/n10.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 0.42
+            float outputs:out
+        }
+
+        def Shader "n13"
+        {
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/Air/n10.outputs:out>
+            float inputs:low = 0.3
+            float inputs:high = 0.75
+            float outputs:out
+        }
+
+        def Shader "n14"
+        {
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/Air/n13.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n15"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n12.outputs:out>
+            float inputs:in2.connect = </Root/Air/n14.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n16"
+        {
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/Air/n11.outputs:out>
+            float inputs:low = -0.25
+            float inputs:high = 0.05
+            float outputs:out
+        }
+
+        def Shader "n17"
+        {
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/Air/n11.outputs:out>
+            float inputs:low = 0.05
+            float inputs:high = 0.35
+            float outputs:out
+        }
+
+        def Shader "n18"
+        {
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/Air/n17.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n19"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n16.outputs:out>
+            float inputs:in2.connect = </Root/Air/n18.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n20"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n19.outputs:out>
+            float inputs:in2 = 0.6
+            float outputs:out
+        }
+
+        def Shader "n21"
+        {
+            uniform token info:id = "ND_mix_color3"
+            color3f inputs:bg.connect = </Root/Air.inputs:AirColor>
+            color3f inputs:fg.connect = </Root/Air.inputs:SunsetColor>
+            float inputs:mix.connect = </Root/Air/n20.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n22"
+        {
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/Air/n11.outputs:out>
+            float inputs:low = -0.25
+            float inputs:high = 0.35
+            float outputs:out
+        }
+
+        def Shader "n23"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n15.outputs:out>
+            float inputs:in2.connect = </Root/Air/n22.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n24"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n23.outputs:out>
+            float inputs:in2.connect = </Root/Air.inputs:Air>
+            float outputs:out
+        }
+
+        def Shader "n25"
+        {
+            uniform token info:id = "ND_subtract_vector3"
+            float3 inputs:in1.connect = </Root/Air/n1.outputs:out>
+            float3 inputs:in2.connect = </Root/Air/n2.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n26"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/Air/n25.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n27"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/Air/n26.outputs:out>
+            float3 inputs:in2.connect = </Root/Air.inputs:LensDirection>
+            float outputs:out
+        }
+
+        def Shader "n28"
+        {
+            uniform token info:id = "ND_ifgreater_float"
+            float inputs:value1.connect = </Root/Air/n27.outputs:out>
+            float inputs:value2.connect = </Root/Air.inputs:LensCos>
+            float inputs:in1 = 1.0
+            float inputs:in2 = 0.0
+            float outputs:out
+        }
+
+        def Shader "n29"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n28.outputs:out>
+            float inputs:in2.connect = </Root/Air.inputs:Cut>
+            float outputs:out
+        }
+
+        def Shader "n30"
+        {
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/Air/n29.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n31"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Air/n24.outputs:out>
+            float inputs:in2.connect = </Root/Air/n30.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "ND_realitykit_unlit_surfaceshader"
+            bool inputs:applyPostProcessToneMap = 0
+            color3f inputs:color.connect = </Root/Air/n21.outputs:out>
+            float inputs:opacity.connect = </Root/Air/n31.outputs:out>
+            bool inputs:hasPremultipliedAlpha = 0
+            float inputs:opacityThreshold = 0.0
+            token outputs:out
+        }
+    }
+}

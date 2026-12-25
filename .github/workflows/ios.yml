@@ -4,13 +4,22 @@ on:
     branches: [feature/project-thread-nk0kkz]
 permissions:
   contents: read
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  probe:
-    runs-on: macos-latest
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
     steps:
-      - run: |
-          sw_vers; ls -d /Applications/Xcode*; xcodebuild -version; swift --version
-          xcrun simctl list devices available
-          echo hello > probe.txt
-      - uses: actions/upload-artifact@v4
-        with: { name: probe, path: probe.txt }
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build -project SolarLenz.xcodeproj -scheme SolarLenz -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error|warning: .*SolarLenz|failed" build.log | sort -u | head -80; tail -5 build.log; exit 1; }
+          grep -E "SolarLenz/.*warning:" build.log | sort -u | head -40 || true
+      - name: Screens
+        run: |
+          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          tools/shots.sh build/Build/Products/Debug-iphonesimulator/SolarLenz.app "$UDID" "spike|"
