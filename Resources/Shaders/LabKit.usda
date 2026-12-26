@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    def Material "LabKit"
+    {
+        asset inputs:ColorMap
+        token outputs:mtlx:surface.connect = </Root/LabKit/Surface.outputs:out>
+
+        def Shader "n1"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n2"
+        {
+            uniform token info:id = "ND_RealityKitTexture2D_color3"
+            asset inputs:file.connect = </Root/LabKit.inputs:ColorMap>
+            float2 inputs:texcoord.connect = </Root/LabKit/n1.outputs:out>
+            string inputs:u_wrap_mode = "repeat"
+            string inputs:v_wrap_mode = "clamp_to_edge"
+            color3f outputs:out
+        }
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "ND_realitykit_unlit_surfaceshader"
+            bool inputs:applyPostProcessToneMap = 0
+            color3f inputs:color.connect = </Root/LabKit/n2.outputs:out>
+            token outputs:out
+        }
+    }
+}

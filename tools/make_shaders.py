@@ -229,13 +229,26 @@ for make in (world, star, air, clouds, rings):
 
 
 def lab():
-    g = Graph("LabConst"); g.finish(g.color("Tint", (1, 0.5, 0.1)))
+    def one(name, info, t="color3", texcoord="texcoord", **more):
+        g = Graph("Lab" + name)
+        g.inputs.append("        asset inputs:ColorMap")
+        v = g.node(info, t, file=("asset", Val(g, "asset", f"/Root/Lab{name}.inputs:ColorMap")), **more)
+        if t == "color4":
+            r, a, b, _ = g.split(v, "color4", 0)
+            v = g.combine("color3", r, a, b)
+        g.finish(v)
+    one("Bare", "ND_image_color3")
+    one("Four", "ND_image_color4")
+    one("Vec", "ND_RealityKitTexture2D_color3")
+    g = Graph("LabKit")
+    g.inputs.append("        asset inputs:ColorMap")
+    uv = g.node("ND_texcoord_vector2", "vector2")
+    g.finish(g.node("ND_RealityKitTexture2D_color3", "color3", file=("asset", Val(g, "asset", "/Root/LabKit.inputs:ColorMap")), texcoord=("vector2", uv),
+                    u_wrap_mode=("string", "repeat"), v_wrap_mode=("string", "clamp_to_edge")))
     g = Graph("LabTex"); g.finish(g.texture("ColorMap"))
-    g = Graph("LabCut"); g.finish(g.texture("ColorMap"), g.clamp(g.param("Cover", "float", 1)), 0.5)
-    g = Graph("LabNormal"); n = g.normal(); x, y, z = g.split(n, "vector3", 0); g.finish(g.combine("color3", x * 0.5 + 0.5, y * 0.5 + 0.5, z * 0.5 + 0.5))
-    g = Graph("LabPosition"); x, y, z = g.split(g.position(), "vector3", 0); g.finish(g.combine("color3", x * 0.5 + 0.5, y * 0.5 + 0.5, z * 0.5 + 0.5))
-    g = Graph("LabCamera"); f = g.clamp(g.dot(g.normal(), g.norm(g.camera() - g.position()))); g.finish(g.splat(f, "color3"))
-    g = Graph("LabFive"); g.finish((g.texture("ColorMap") + g.texture("ThermalMap") + g.texture("NightMap")) * 0.4 + g.texture("RoughnessMap") * 0.1)
+    g = Graph("LabUV"); g.nodes.append(""); uv = g.node("ND_texcoord_vector2", "vector2")
+    g.finish(g.node("ND_combine3_color3", "color3", in1=("float", g.node("ND_dotproduct_vector2", "float", in1=("vector2", uv), in2=("vector2", (1, 0)))),
+                    in2=("float", g.node("ND_dotproduct_vector2", "float", in1=("vector2", uv), in2=("vector2", (0, 1)))), in3=("float", 0)))
 
 
 lab()

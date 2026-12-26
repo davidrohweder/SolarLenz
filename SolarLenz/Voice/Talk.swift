@@ -43,8 +43,8 @@ final class Talk {
     /// Questions that work for what is on screen.
     var suggestions: [String] {
         guard let r = target else { return ["What can I say?", "Show me Saturn", "Go to the Milky Way"] }
-        let name = r.title
         guard case .object(let o) = r else { return ["Tell me more", "Show me Saturn", "What can I say?"] }
+        let name = o.nameInSentence
         var list: [String] = []
         if o.spokenFact("size", miles: false) != nil || o.radiusKm != nil { list.append("How big is \(name)?") }
         if o.layers?.isEmpty == false { list.append("What's inside \(name)?") }

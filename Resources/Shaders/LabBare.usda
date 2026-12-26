@@ -7,15 +7,15 @@
 
 def Xform "Root"
 {
-    def Material "LabConst"
+    def Material "LabBare"
     {
-        float3 inputs:Tint = (1.0, 0.5, 0.1)
-        token outputs:mtlx:surface.connect = </Root/LabConst/Surface.outputs:out>
+        asset inputs:ColorMap
+        token outputs:mtlx:surface.connect = </Root/LabBare/Surface.outputs:out>
 
         def Shader "n1"
         {
-            uniform token info:id = "ND_convert_vector3_color3"
-            float3 inputs:in.connect = </Root/LabConst.inputs:Tint>
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/LabBare.inputs:ColorMap>
             color3f outputs:out
         }
 
@@ -23,7 +23,7 @@ def Xform "Root"
         {
             uniform token info:id = "ND_realitykit_unlit_surfaceshader"
             bool inputs:applyPostProcessToneMap = 0
-            color3f inputs:color.connect = </Root/LabConst/n1.outputs:out>
+            color3f inputs:color.connect = </Root/LabBare/n1.outputs:out>
             token outputs:out
         }
     }

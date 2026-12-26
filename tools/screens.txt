@@ -19,13 +19,3 @@ oneworld|-skipIntro -quiet -room -link solarlenz://room/oneWorld
 walk|-skipIntro -quiet -room -link solarlenz://room/scaleWalk
 sky|-skipIntro -quiet -room -link solarlenz://room/sky
 sun|-skipIntro -quiet -link solarlenz://world/sun
-labPlain|-lab Plain
-labConst|-lab Const
-labTex|-lab Tex
-labCut|-lab Cut
-labNormal|-lab Normal
-labPosition|-lab Position
-labCamera|-lab Camera
-labFive|-lab Five
-labWorld|-lab World
-labGlow|-lab Glow

@@ -1,3 +1,4 @@
+import Metal
 import RealityKit
 import SwiftUI
 
@@ -19,10 +20,37 @@ struct LabView: UIViewRepresentable {
             guard name != "Plain", let url = MediaStore.shared.texture("earth", "color"), let t = await library.texture(url) else { return }
             say("texture \(ContinuousClock.now - began)")
             if name == "Glow" { globe.model?.materials = [await World.additive(t)]; return }
-            guard var m = await library.shader(name == "World" ? name : "Lab" + name) else { say("no shader"); return }
+            if name == "Metal" {
+                do {
+                    guard let device = MTLCreateSystemDefaultDevice(), let url = Bundle.main.url(forResource: "Lab", withExtension: "metallib") else { say("no metallib"); return }
+                    var c = try CustomMaterial(surfaceShader: .init(named: "labSurface", in: try device.makeLibrary(URL: url)), lightingModel: .unlit)
+                    c.baseColor.texture = .init(t)
+                    globe.model?.materials = [c]
+                    say("metal set")
+                } catch { say("metal \(error)") }
+                return
+            }
+            let shader = ["Sampler", "Small", "File", "Sphere"].contains(name) ? "LabTex" : "Lab" + name
+            var m: ShaderGraphMaterial
+            if name == "File" {
+                do { m = try await ShaderGraphMaterial(named: "/Root/LabTex", from: "Shaders/LabTex.usda", in: .main) } catch { say("file \(error)"); return }
+            } else {
+                guard let found = await library.shader(shader) else { say("no shader"); return }
+                m = found
+            }
             say("shader \(ContinuousClock.now - began) \(m.parameterNames)")
-            for p in m.parameterNames where p.hasSuffix("Map") { m.put(p, t) }
-            if name == "World" { m.put("SunPosition", SIMD3<Float>(-60, 22, 46)) }
+            if name == "Sphere" { globe.model?.mesh = .generateSphere(radius: 1) }
+            do {
+                if name == "Sampler" {
+                    let d = MTLSamplerDescriptor()
+                    d.minFilter = .linear
+                    d.magFilter = .linear
+                    try m.setParameter(name: "ColorMap", value: .texture(.init(t, sampler: .init(d))))
+                } else if name == "Small" {
+                    let small = try await TextureResource(image: Painter.solid(.orange), withName: nil, options: .init(semantic: .color, mipmapsMode: .none))
+                    try m.setParameter(name: "ColorMap", value: .textureResource(small))
+                } else if name != "UV" { try m.setParameter(name: "ColorMap", value: .textureResource(t)) }
+            } catch { say("parameter \(error)") }
             globe.model?.materials = [m]
             say("set \(ContinuousClock.now - began)")
         }

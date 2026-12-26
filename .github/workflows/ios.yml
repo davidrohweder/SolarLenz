@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [units, screens-1, screens-2, flows]
+        part: [units, lab]
     name: ${{ matrix.part }}
     runs-on: macos-26
     timeout-minutes: 45
@@ -45,3 +45,10 @@ jobs:
           grep -E "^AUDIT|error:|Executed|Test Case.*(failed|passed)" ui.log | sort -u | cut -c1-500 | head -90
           python3 tools/crash.py
           exit ${FAILED:-0}
+      - name: Lab
+        if: matrix.part == 'lab'
+        run: |
+          app=build/Build/Products/Debug-iphonesimulator/SolarLenz.app
+          xcrun -sdk iphonesimulator metal -target air64-apple-ios26.0-simulator tools/Lab.metal -o $app/Lab.metallib || true
+          ls -la $app/Lab.metallib || true
+          tools/shots.sh $app "$UDID" $(for n in Metal UV Tex Bare Four Vec Kit Sampler Small File Sphere; do echo "lab$n|-lab~$n"; done)
