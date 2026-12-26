@@ -1,0 +1,658 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "tour-of-the-planets",
+   "title": "A tour of the planets",
+   "level": "explorer",
+   "minutes": 8,
+   "goal": "Visit all eight planets in order.",
+   "steps": [
+    {
+     "ref": "sun",
+     "view": "3d",
+     "say": "We start at the Sun, the star in the middle of it all."
+    },
+    {
+     "ref": "mercury",
+     "view": "3d",
+     "say": "First stop is little Mercury, the fastest planet."
+    },
+    {
+     "ref": "venus",
+     "view": "3d",
+     "say": "Next is Venus. It is hotter than an oven!"
+    },
+    {
+     "ref": "earth",
+     "view": "3d",
+     "say": "Here is home. Can you find where you live?"
+    },
+    {
+     "ref": "mars",
+     "view": "3d",
+     "say": "Now Mars, the rusty red planet with robots on it."
+    },
+    {
+     "ref": "jupiter",
+     "view": "3d",
+     "say": "Look at giant Jupiter and its huge red storm."
+    },
+    {
+     "ref": "saturn",
+     "view": "3d",
+     "say": "Saturn has the brightest rings of all."
+    },
+    {
+     "ref": "uranus",
+     "view": "3d",
+     "say": "Uranus is lying on its side."
+    },
+    {
+     "ref": "neptune",
+     "view": "3d",
+     "say": "Last is windy, blue Neptune. What a trip!"
+    }
+   ],
+   "quiz": [
+    "quiz-001",
+    "quiz-002",
+    "quiz-003",
+    "quiz-004",
+    "quiz-005"
+   ]
+  },
+  {
+   "id": "moon-adventure",
+   "title": "Walk on the Moon",
+   "level": "explorer",
+   "minutes": 6,
+   "goal": "See where astronauts landed and why the Moon changes shape.",
+   "steps": [
+    {
+     "ref": "moon",
+     "view": "ar",
+     "say": "Put the Moon in your room and walk around it."
+    },
+    {
+     "ref": "moon.tycho",
+     "view": "3d",
+     "say": "This bright splash is Tycho, a crater made by a space rock."
+    },
+    {
+     "ref": "moon.apollo-11-landing-site",
+     "view": "3d",
+     "say": "Here is where people first stepped onto another world."
+    },
+    {
+     "ref": "moon-phases",
+     "view": "2d",
+     "say": "Watch how sunlight makes the Moon seem to change shape."
+    },
+    {
+     "ref": "artemis-2",
+     "view": "read",
+     "say": "In 2026, four astronauts flew around the Moon."
+    }
+   ],
+   "quiz": [
+    "quiz-009",
+    "quiz-044",
+    "quiz-055"
+   ]
+  },
+  {
+   "id": "weird-worlds",
+   "title": "The weirdest worlds",
+   "level": "explorer",
+   "minutes": 7,
+   "goal": "Meet the strangest moons and planets.",
+   "steps": [
+    {
+     "ref": "io",
+     "view": "3d",
+     "say": "Io looks like a pizza and is full of volcanoes."
+    },
+    {
+     "ref": "enceladus",
+     "view": "3d",
+     "say": "Enceladus sprays water into space."
+    },
+    {
+     "ref": "hyperion",
+     "view": "3d",
+     "say": "Hyperion looks like a sponge."
+    },
+    {
+     "ref": "haumea",
+     "view": "3d",
+     "say": "Haumea spins so fast that it is shaped like an egg."
+    },
+    {
+     "ref": "hd-189733-b",
+     "view": "3d",
+     "say": "On this faraway planet it might rain glass."
+    }
+   ],
+   "quiz": [
+    "quiz-014",
+    "quiz-022",
+    "quiz-064",
+    "quiz-071"
+   ]
+  },
+  {
+   "id": "what-is-the-sun",
+   "title": "Our star, the Sun",
+   "level": "student",
+   "minutes": 8,
+   "goal": "Find out how the Sun shines and how it affects us.",
+   "steps": [
+    {
+     "ref": "sun",
+     "view": "3d",
+     "say": "Look at the Sun. Everything you see here is hot, glowing gas."
+    },
+    {
+     "ref": "nuclear-fusion",
+     "view": "read",
+     "say": "Deep in its core, hydrogen turns into helium."
+    },
+    {
+     "ref": "solar-activity",
+     "view": "2d",
+     "say": "The Sun is stormy. Sunspots and flares come and go."
+    },
+    {
+     "ref": "heliosphere",
+     "view": "2d",
+     "say": "Its wind blows a bubble far past the planets."
+    },
+    {
+     "ref": "parker-solar-probe",
+     "view": "read",
+     "say": "One spacecraft has flown through the Sun's outer atmosphere."
+    }
+   ],
+   "quiz": [
+    "quiz-048",
+    "quiz-001",
+    "quiz-059"
+   ]
+  },
+  {
+   "id": "earth-moon-and-sun",
+   "title": "Days, seasons and eclipses",
+   "level": "student",
+   "minutes": 10,
+   "goal": "Learn how Earth, the Moon and the Sun move together.",
+   "steps": [
+    {
+     "ref": "day-and-night",
+     "view": "3d",
+     "say": "Earth spins once a day."
+    },
+    {
+     "ref": "seasons",
+     "view": "3d",
+     "say": "Its tilt gives us seasons, not its distance."
+    },
+    {
+     "ref": "moon-phases",
+     "view": "2d",
+     "say": "The Moon's phases come from the angle of sunlight."
+    },
+    {
+     "ref": "tides",
+     "view": "2d",
+     "say": "The Moon's gravity pulls the oceans."
+    },
+    {
+     "ref": "solar-and-lunar-eclipses",
+     "view": "3d",
+     "say": "When all three line up, we get an eclipse."
+    }
+   ],
+   "quiz": [
+    "quiz-030",
+    "quiz-031",
+    "quiz-057",
+    "quiz-013",
+    "quiz-024"
+   ]
+  },
+  {
+   "id": "is-anyone-out-there",
+   "title": "The search for life",
+   "level": "student",
+   "minutes": 10,
+   "goal": "Explore the places where life might exist.",
+   "steps": [
+    {
+     "ref": "life-in-the-universe",
+     "view": "read",
+     "say": "What does life need?"
+    },
+    {
+     "ref": "mars.jezero-crater",
+     "view": "3d",
+     "say": "This crater once held a lake."
+    },
+    {
+     "ref": "europa",
+     "view": "3d",
+     "say": "Europa hides an ocean under its ice."
+    },
+    {
+     "ref": "enceladus.tiger-stripes",
+     "view": "3d",
+     "say": "Here, ocean water shoots out into space."
+    },
+    {
+     "ref": "titan",
+     "view": "3d",
+     "say": "Titan has rain and rivers of methane."
+    },
+    {
+     "ref": "habitable-zone",
+     "view": "2d",
+     "say": "Around other stars, we look in the zone where water could be liquid."
+    },
+    {
+     "ref": "trappist-1e",
+     "view": "3d",
+     "say": "This may be one of the best places to look."
+    }
+   ],
+   "quiz": [
+    "quiz-032",
+    "quiz-033",
+    "quiz-034",
+    "quiz-050",
+    "quiz-002"
+   ]
+  },
+  {
+   "id": "life-of-a-star",
+   "title": "The life of a star",
+   "level": "student",
+   "minutes": 10,
+   "goal": "Follow a star from birth to death.",
+   "steps": [
+    {
+     "ref": "orion-nebula",
+     "view": "3d",
+     "say": "Stars are born in clouds like this."
+    },
+    {
+     "ref": "pleiades",
+     "view": "3d",
+     "say": "Young stars often stay together in clusters."
+    },
+    {
+     "ref": "sun",
+     "view": "3d",
+     "say": "A star like the Sun shines steadily for about ten billion years."
+    },
+    {
+     "ref": "betelgeuse",
+     "view": "3d",
+     "say": "Heavy stars swell into supergiants."
+    },
+    {
+     "ref": "crab-nebula",
+     "view": "3d",
+     "say": "Then they explode and leave wreckage like this."
+    },
+    {
+     "ref": "crab-pulsar",
+     "view": "3d",
+     "say": "A spinning neutron star may remain."
+    },
+    {
+     "ref": "black-holes",
+     "view": "read",
+     "say": "The heaviest stars can leave a black hole."
+    }
+   ],
+   "quiz": [
+    "quiz-001",
+    "quiz-023",
+    "quiz-059"
+   ]
+  },
+  {
+   "id": "space-rocks",
+   "title": "Asteroids, comets and dwarf planets",
+   "level": "student",
+   "minutes": 9,
+   "goal": "Meet the small bodies of the solar system.",
+   "steps": [
+    {
+     "ref": "asteroid-belt",
+     "view": "2d",
+     "say": "Millions of rocks circle between Mars and Jupiter."
+    },
+    {
+     "ref": "ceres",
+     "view": "3d",
+     "say": "Ceres is the biggest of them."
+    },
+    {
+     "ref": "halley",
+     "view": "2d",
+     "say": "Halley's Comet follows a long, stretched path."
+    },
+    {
+     "ref": "pluto",
+     "view": "3d",
+     "say": "Pluto lives in the icy Kuiper Belt."
+    },
+    {
+     "ref": "planetary-defense",
+     "view": "read",
+     "say": "We have already practised moving an asteroid."
+    }
+   ],
+   "quiz": [
+    "quiz-041",
+    "quiz-011"
+   ]
+  },
+  {
+   "id": "real-scale",
+   "title": "How big is space?",
+   "level": "student",
+   "minutes": 6,
+   "goal": "Get a feeling for the real sizes and distances.",
+   "steps": [
+    {
+     "ref": "size-of-space",
+     "view": "ar",
+     "say": "Most space is empty. Here the planets are shown to true size."
+    },
+    {
+     "ref": "light-years",
+     "view": "read",
+     "say": "We measure big distances by how far light travels."
+    },
+    {
+     "ref": "proxima-centauri",
+     "view": "2d",
+     "say": "The nearest star is over four light-years away."
+    },
+    {
+     "ref": "milky-way",
+     "view": "3d",
+     "say": "Our whole galaxy is about 100,000 light-years wide."
+    },
+    {
+     "ref": "observable-universe",
+     "view": "3d",
+     "say": "And that is one galaxy among hundreds of billions."
+    }
+   ],
+   "quiz": [
+    "quiz-029",
+    "quiz-037",
+    "quiz-017",
+    "quiz-021"
+   ]
+  },
+  {
+   "id": "space-explorers",
+   "title": "How we explored space",
+   "level": "student",
+   "minutes": 10,
+   "goal": "Follow the big moments of exploration.",
+   "steps": [
+    {
+     "ref": "sputnik-1",
+     "view": "read",
+     "say": "The Space Age began with a beep."
+    },
+    {
+     "ref": "vostok-1",
+     "view": "read",
+     "say": "Yuri Gagarin was the first person in space."
+    },
+    {
+     "ref": "apollo-11",
+     "view": "3d",
+     "say": "People walked on the Moon."
+    },
+    {
+     "ref": "voyager-2",
+     "view": "2d",
+     "say": "One spacecraft toured all the giant planets."
+    },
+    {
+     "ref": "international-space-station",
+     "view": "ar",
+     "say": "People have lived in space since the year 2000."
+    },
+    {
+     "ref": "james-webb",
+     "view": "read",
+     "say": "Webb looks back to the first galaxies."
+    }
+   ],
+   "quiz": [
+    "quiz-043",
+    "quiz-049",
+    "quiz-010",
+    "quiz-018"
+   ]
+  },
+  {
+   "id": "night-sky",
+   "title": "Find your way around the night sky",
+   "level": "student",
+   "minutes": 7,
+   "goal": "Learn to find bright stars and the way north.",
+   "steps": [
+    {
+     "ref": "finding-your-way-around-the-sky",
+     "view": "2d",
+     "say": "Start with the Big Dipper or the Southern Cross."
+    },
+    {
+     "ref": "polaris",
+     "view": "2d",
+     "say": "In the north, Polaris shows you the way."
+    },
+    {
+     "ref": "betelgeuse",
+     "view": "2d",
+     "say": "Orion's red shoulder is easy to find in January."
+    },
+    {
+     "ref": "pleiades",
+     "view": "2d",
+     "say": "How many of the Seven Sisters can you count?"
+    },
+    {
+     "ref": "andromeda-galaxy",
+     "view": "2d",
+     "say": "On a dark night you can see another galaxy."
+    },
+    {
+     "ref": "why-stars-twinkle",
+     "view": "read",
+     "say": "Stars twinkle, but planets usually don't."
+    }
+   ],
+   "quiz": [
+    "quiz-046",
+    "quiz-016"
+   ]
+  },
+  {
+   "id": "inside-the-planets",
+   "title": "Inside the planets",
+   "level": "expert",
+   "minutes": 10,
+   "goal": "Compare the interiors of rocky, gas and ice worlds.",
+   "steps": [
+    {
+     "ref": "mercury",
+     "view": "3d",
+     "say": "Mercury is mostly core."
+    },
+    {
+     "ref": "earth",
+     "view": "3d",
+     "say": "Earth's liquid outer core makes its magnetic field."
+    },
+    {
+     "ref": "jupiter",
+     "view": "3d",
+     "say": "Jupiter's core is fuzzy and its hydrogen acts like metal."
+    },
+    {
+     "ref": "uranus",
+     "view": "3d",
+     "say": "Uranus is mostly hot, dense fluid."
+    },
+    {
+     "ref": "magnetic-fields",
+     "view": "read",
+     "say": "Dynamos need a conducting fluid that moves."
+    }
+   ],
+   "quiz": [
+    "quiz-060",
+    "quiz-062",
+    "quiz-003",
+    "quiz-005",
+    "quiz-006"
+   ]
+  },
+  {
+   "id": "distant-worlds",
+   "title": "Planets around other stars",
+   "level": "expert",
+   "minutes": 10,
+   "goal": "See how we find and study exoplanets.",
+   "steps": [
+    {
+     "ref": "finding-exoplanets",
+     "view": "2d",
+     "say": "Most planets are found by tiny dips in starlight."
+    },
+    {
+     "ref": "51-pegasi-b",
+     "view": "3d",
+     "say": "The first around a Sun-like star was a surprise."
+    },
+    {
+     "ref": "trappist-1",
+     "view": "3d",
+     "say": "Seven rocky worlds in one small system."
+    },
+    {
+     "ref": "wasp-39b",
+     "view": "3d",
+     "say": "Webb can read the gases in a planet's air."
+    },
+    {
+     "ref": "k2-18-b",
+     "view": "3d",
+     "say": "Claims of life need very strong evidence."
+    }
+   ],
+   "quiz": [
+    "quiz-076",
+    "quiz-038"
+   ]
+  },
+  {
+   "id": "dark-universe",
+   "title": "The dark universe",
+   "level": "expert",
+   "minutes": 11,
+   "goal": "Look at what we know about dark matter, dark energy and cosmic history.",
+   "steps": [
+    {
+     "ref": "big-bang",
+     "view": "read",
+     "say": "Everything began hot and dense."
+    },
+    {
+     "ref": "cosmic-microwave-background",
+     "view": "3d",
+     "say": "This is the oldest light we can see."
+    },
+    {
+     "ref": "coma-cluster",
+     "view": "3d",
+     "say": "Fast-moving galaxies hinted at unseen mass."
+    },
+    {
+     "ref": "bullet-cluster",
+     "view": "3d",
+     "say": "A collision separated dark matter from gas."
+    },
+    {
+     "ref": "dark-energy",
+     "view": "read",
+     "say": "The expansion is speeding up."
+    },
+    {
+     "ref": "fate-of-the-universe",
+     "view": "read",
+     "say": "How might it all end?"
+    }
+   ],
+   "quiz": [
+    "quiz-061",
+    "quiz-067",
+    "quiz-068",
+    "quiz-042"
+   ]
+  },
+  {
+   "id": "extreme-gravity",
+   "title": "Extreme gravity",
+   "level": "expert",
+   "minutes": 9,
+   "goal": "Explore neutron stars, black holes and relativity.",
+   "steps": [
+    {
+     "ref": "relativity",
+     "view": "read",
+     "say": "Gravity bends space and time."
+    },
+    {
+     "ref": "sirius-b",
+     "view": "3d",
+     "say": "A white dwarf packs a Sun into an Earth-sized ball."
+    },
+    {
+     "ref": "sgr-1806-20",
+     "view": "3d",
+     "say": "A magnetar's flare reached Earth's atmosphere."
+    },
+    {
+     "ref": "cygnus-x-1",
+     "view": "3d",
+     "say": "Here a black hole feeds on a giant star."
+    },
+    {
+     "ref": "m87-star",
+     "view": "3d",
+     "say": "This was the first black hole ever pictured."
+    },
+    {
+     "ref": "gravitational-waves",
+     "view": "read",
+     "say": "Collisions make ripples in space."
+    }
+   ],
+   "quiz": [
+    "quiz-072",
+    "quiz-073"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1654 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "sputnik-1",
+   "name": "Sputnik 1",
+   "agency": "Soviet Union",
+   "launched": "1957-10-04",
+   "ended": "1958-01-04",
+   "status": "completed",
+   "type": "satellite",
+   "targets": [
+    "earth"
+   ],
+   "summary": "The first artificial satellite. It was a metal ball about the size of a beach ball that beeped as it circled Earth.",
+   "highlight": "It started the Space Age.",
+   "spoken": "The first artificial satellite. It was a metal ball about the size of a beach ball that beeped as it circled Earth.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "vostok-1",
+   "name": "Vostok 1",
+   "agency": "Soviet Union",
+   "launched": "1961-04-12",
+   "ended": "1961-04-12",
+   "status": "completed",
+   "type": "crewed flight",
+   "targets": [
+    "earth"
+   ],
+   "crew": "Yuri Gagarin",
+   "summary": "The first human spaceflight. Yuri Gagarin circled Earth once in 108 minutes.",
+   "highlight": "The first person in space.",
+   "spoken": "The first human spaceflight. Yuri Gagarin circled Earth once in 108 minutes.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "luna-2",
+   "name": "Luna 2",
+   "agency": "Soviet Union",
+   "launched": "1959-09-12",
+   "ended": "1959-09-13",
+   "status": "completed",
+   "type": "impactor",
+   "targets": [
+    "moon"
+   ],
+   "summary": "The first human-made object to reach the surface of another world.",
+   "highlight": "It hit the Moon on purpose.",
+   "spoken": "The first human-made object to reach the surface of another world.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "luna-3",
+   "name": "Luna 3",
+   "agency": "Soviet Union",
+   "launched": "1959-10-04",
+   "ended": "1960",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "moon"
+   ],
+   "summary": "It took the first photographs of the far side of the Moon.",
+   "highlight": "People saw the far side for the first time.",
+   "spoken": "It took the first photographs of the far side of the Moon.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "luna-9",
+   "name": "Luna 9",
+   "agency": "Soviet Union",
+   "launched": "1966-01-31",
+   "ended": "1966-02-06",
+   "status": "completed",
+   "type": "lander",
+   "targets": [
+    "moon"
+   ],
+   "summary": "The first soft landing on the Moon, and the first pictures from its surface.",
+   "highlight": "It showed that landers would not sink into dust.",
+   "spoken": "The first soft landing on the Moon, and the first pictures from its surface.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mariner-2",
+   "name": "Mariner 2",
+   "agency": "NASA",
+   "launched": "1962-08-27",
+   "ended": "1963-01-03",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "venus"
+   ],
+   "summary": "The first successful visit to another planet. It showed that Venus is extremely hot.",
+   "highlight": "The first planetary flyby.",
+   "spoken": "The first successful visit to another planet. It showed that Venus is extremely hot.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mariner-4",
+   "name": "Mariner 4",
+   "agency": "NASA",
+   "launched": "1964-11-28",
+   "ended": "1967-12-21",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "mars"
+   ],
+   "summary": "It took the first close-up pictures of Mars, showing craters and no canals.",
+   "highlight": "The first Mars flyby.",
+   "spoken": "It took the first close-up pictures of Mars, showing craters and no canals.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "venera",
+   "name": "Venera programme",
+   "agency": "Soviet Union",
+   "launched": "1961",
+   "ended": "1984",
+   "status": "completed",
+   "type": "landers and orbiters",
+   "targets": [
+    "venus"
+   ],
+   "summary": "A series of Soviet probes to Venus. Venera 7 made the first landing on another planet in 1970, and Venera 9 sent the first surface picture in 1975.",
+   "highlight": "The landers survived for up to about two hours in crushing heat.",
+   "spoken": "A series of Soviet probes to Venus. Venera 7 made the first landing on another planet in 1970, and Venera 9 sent the first surface picture in 1975.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mariner-10",
+   "name": "Mariner 10",
+   "agency": "NASA",
+   "launched": "1973-11-03",
+   "ended": "1975-03-24",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "mercury",
+    "venus"
+   ],
+   "summary": "The first spacecraft to visit Mercury, and the first to use one planet's gravity to reach another.",
+   "highlight": "Three flybys of Mercury.",
+   "spoken": "The first spacecraft to visit Mercury, and the first to use one planet's gravity to reach another.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "apollo-8",
+   "name": "Apollo 8",
+   "agency": "NASA",
+   "launched": "1968-12-21",
+   "ended": "1968-12-27",
+   "status": "completed",
+   "type": "crewed flight",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Frank Borman, Jim Lovell, Bill Anders",
+   "summary": "The first people to leave Earth orbit and circle the Moon.",
+   "highlight": "They took the famous Earthrise photograph.",
+   "spoken": "The first people to leave Earth orbit and circle the Moon.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "apollo-11",
+   "name": "Apollo 11",
+   "agency": "NASA",
+   "launched": "1969-07-16",
+   "ended": "1969-07-24",
+   "status": "completed",
+   "type": "crewed landing",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Neil Armstrong, Buzz Aldrin, Michael Collins",
+   "summary": "The first landing of people on the Moon, on 20 July 1969. Armstrong and Aldrin walked outside for about two and a half hours.",
+   "highlight": "One small step for man, one giant leap for mankind.",
+   "spoken": "The first landing of people on the Moon, on 20 July 1969. Armstrong and Aldrin walked outside for about two and a half hours.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "apollo-13",
+   "name": "Apollo 13",
+   "agency": "NASA",
+   "launched": "1970-04-11",
+   "ended": "1970-04-17",
+   "status": "completed",
+   "type": "crewed flight",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Jim Lovell, Jack Swigert, Fred Haise",
+   "summary": "An oxygen tank exploded on the way to the Moon. The crew used the lunar lander as a lifeboat and came home safely.",
+   "highlight": "Known as the successful failure.",
+   "spoken": "An oxygen tank exploded on the way to the Moon. The crew used the lunar lander as a lifeboat and came home safely.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "apollo-17",
+   "name": "Apollo 17",
+   "agency": "NASA",
+   "launched": "1972-12-07",
+   "ended": "1972-12-19",
+   "status": "completed",
+   "type": "crewed landing",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Eugene Cernan, Harrison Schmitt, Ronald Evans",
+   "summary": "The last Apollo landing. Schmitt was the first trained scientist on the Moon.",
+   "highlight": "The last time that people walked on the Moon.",
+   "spoken": "The last Apollo landing. Schmitt was the first trained scientist on the Moon.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "pioneer-10",
+   "name": "Pioneer 10",
+   "agency": "NASA",
+   "launched": "1972-03-02",
+   "ended": "2003-01-23",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "jupiter"
+   ],
+   "summary": "The first spacecraft to cross the asteroid belt and fly past Jupiter. It is drifting toward the star Aldebaran.",
+   "highlight": "It carries a plaque with a message from Earth.",
+   "spoken": "The first spacecraft to cross the asteroid belt and fly past Jupiter. It is drifting toward the star Aldebaran.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "pioneer-11",
+   "name": "Pioneer 11",
+   "agency": "NASA",
+   "launched": "1973-04-06",
+   "ended": "1995-09-30",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "jupiter",
+    "saturn"
+   ],
+   "summary": "The first spacecraft to fly past Saturn, in 1979.",
+   "highlight": "It scouted the path for the Voyagers.",
+   "spoken": "The first spacecraft to fly past Saturn, in 1979.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "viking-1",
+   "name": "Viking 1 and 2",
+   "agency": "NASA",
+   "launched": "1975-08-20",
+   "ended": "1982-11-11",
+   "status": "completed",
+   "type": "orbiters and landers",
+   "targets": [
+    "mars"
+   ],
+   "summary": "Twin missions that made the first long-lasting landings on Mars and ran the first tests for life there.",
+   "highlight": "The life tests gave puzzling results that most scientists put down to chemistry.",
+   "spoken": "Twin missions that made the first long-lasting landings on Mars and ran the first tests for life there.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "voyager-1",
+   "name": "Voyager 1",
+   "agency": "NASA",
+   "launched": "1977-09-05",
+   "status": "active",
+   "type": "flyby, interstellar",
+   "targets": [
+    "jupiter",
+    "saturn",
+    "titan",
+    "heliosphere"
+   ],
+   "summary": "The most distant human-made object, about 173 times farther from the Sun than Earth. In November 2026, it became the first spacecraft one light-day from Earth.",
+   "highlight": "It took the Pale Blue Dot picture and carries a golden record. Its data stopped in November 2026, and it began sending health reports again on 8 December 2026.",
+   "spoken": "The most distant human-made object, about 173 times farther from the Sun than Earth. In November 2026, it became the first spacecraft one light-day from Earth.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "nasa-voyager",
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "voyager-2",
+   "name": "Voyager 2",
+   "agency": "NASA",
+   "launched": "1977-08-20",
+   "status": "active",
+   "type": "flyby, interstellar",
+   "targets": [
+    "jupiter",
+    "saturn",
+    "uranus",
+    "neptune",
+    "triton",
+    "heliosphere"
+   ],
+   "summary": "The only spacecraft to visit all four giant planets. It reached interstellar space in 2018.",
+   "highlight": "Still our only close look at Uranus and Neptune.",
+   "spoken": "The only spacecraft to visit all four giant planets. It reached interstellar space in 2018.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "magellan",
+   "name": "Magellan",
+   "agency": "NASA",
+   "launched": "1989-05-04",
+   "ended": "1994-10-13",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "venus"
+   ],
+   "summary": "It used radar to map 98 percent of Venus through the clouds.",
+   "highlight": "Old Magellan images still lead to discoveries, such as signs of recent volcanoes.",
+   "spoken": "It used radar to map 98 percent of Venus through the clouds.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "galileo-orbiter",
+   "name": "Galileo",
+   "agency": "NASA",
+   "launched": "1989-10-18",
+   "ended": "2003-09-21",
+   "status": "completed",
+   "type": "orbiter and probe",
+   "targets": [
+    "jupiter",
+    "io",
+    "europa",
+    "ganymede",
+    "callisto",
+    "ida"
+   ],
+   "summary": "The first spacecraft to orbit Jupiter. It dropped a probe into the clouds and found evidence of an ocean inside Europa.",
+   "highlight": "It also discovered the first asteroid moon, Dactyl.",
+   "spoken": "The first spacecraft to orbit Jupiter. It dropped a probe into the clouds and found evidence of an ocean inside Europa.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "giotto",
+   "name": "Giotto",
+   "agency": "ESA",
+   "launched": "1985-07-02",
+   "ended": "1992-07-23",
+   "status": "completed",
+   "type": "flyby",
+   "targets": [
+    "halley"
+   ],
+   "summary": "It flew within 600 kilometres of Halley's Comet in 1986 and took the first close pictures of a comet's nucleus.",
+   "highlight": "A dust hit knocked it spinning, but it recovered.",
+   "spoken": "It flew within 600 kilometres of Halley's Comet in 1986 and took the first close pictures of a comet's nucleus.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "hubble",
+   "name": "Hubble Space Telescope",
+   "agency": "NASA and ESA",
+   "launched": "1990-04-24",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [],
+   "summary": "A telescope above Earth's air. It has helped to measure the age of the universe and has seen galaxies billions of light-years away.",
+   "highlight": "Astronauts visited five times to repair and improve it.",
+   "spoken": "A telescope above Earth's air. It has helped to measure the age of the universe and has seen galaxies billions of light-years away.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "chandra",
+   "name": "Chandra X-ray Observatory",
+   "agency": "NASA",
+   "launched": "1999-07-23",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [],
+   "summary": "It sees X-rays from exploded stars, black holes and hot gas between galaxies.",
+   "highlight": "Its images are the sharpest ever made in X-rays.",
+   "spoken": "It sees X-rays from exploded stars, black holes and hot gas between galaxies.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "soho",
+   "name": "SOHO",
+   "agency": "ESA and NASA",
+   "launched": "1995-12-02",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [
+    "sun"
+   ],
+   "summary": "It has watched the Sun for three decades and has helped people to discover over 5,000 comets.",
+   "highlight": "It gives early warning of solar storms.",
+   "spoken": "It has watched the Sun for three decades and has helped people to discover over 5,000 comets.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "near-shoemaker",
+   "name": "NEAR Shoemaker",
+   "agency": "NASA",
+   "launched": "1996-02-17",
+   "ended": "2001-02-28",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "eros",
+    "mathilde"
+   ],
+   "summary": "The first spacecraft to orbit an asteroid, and the first to land on one.",
+   "highlight": "It was not built to land, but it did.",
+   "spoken": "The first spacecraft to orbit an asteroid, and the first to land on one.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "sojourner",
+   "name": "Mars Pathfinder and Sojourner",
+   "agency": "NASA",
+   "launched": "1996-12-04",
+   "ended": "1997-09-27",
+   "status": "completed",
+   "type": "lander and rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "It bounced down on airbags and released Sojourner, the first rover on Mars.",
+   "highlight": "The rover was the size of a microwave oven.",
+   "spoken": "It bounced down on airbags and released Sojourner, the first rover on Mars.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "cassini-huygens",
+   "name": "Cassini-Huygens",
+   "agency": "NASA, ESA and ASI",
+   "launched": "1997-10-15",
+   "ended": "2017-09-15",
+   "status": "completed",
+   "type": "orbiter and lander",
+   "targets": [
+    "saturn",
+    "titan",
+    "enceladus"
+   ],
+   "summary": "It explored Saturn for 13 years. The Huygens probe landed on Titan, and Cassini found the water plumes of Enceladus.",
+   "highlight": "It ended with a dive into Saturn, to protect its moons.",
+   "spoken": "It explored Saturn for 13 years. The Huygens probe landed on Titan, and Cassini found the water plumes of Enceladus.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "international-space-station",
+   "name": "International Space Station",
+   "agency": "NASA, Roscosmos, ESA, JAXA and CSA",
+   "launched": "1998-11-20",
+   "status": "active",
+   "type": "space station",
+   "targets": [
+    "earth"
+   ],
+   "crew": "Crews of about seven, changing every six months or so",
+   "summary": "A laboratory about the size of a football field, circling Earth every 90 minutes. People have lived there without a break since November 2000.",
+   "highlight": "It is planned to operate until the end of 2030.",
+   "spoken": "A laboratory about the size of a football field, circling Earth every 90 minutes. People have lived there without a break since November 2000.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "stardust",
+   "name": "Stardust",
+   "agency": "NASA",
+   "launched": "1999-02-07",
+   "ended": "2011-03-24",
+   "status": "completed",
+   "type": "sample return",
+   "targets": [
+    "wild-2",
+    "tempel-1"
+   ],
+   "summary": "It collected dust from comet Wild 2 and brought it home in 2006.",
+   "highlight": "The first comet samples.",
+   "spoken": "It collected dust from comet Wild 2 and brought it home in 2006.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mars-odyssey",
+   "name": "2001 Mars Odyssey",
+   "agency": "NASA",
+   "launched": "2001-04-07",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "mars"
+   ],
+   "summary": "The longest-working spacecraft at Mars. It found large amounts of buried ice.",
+   "highlight": "It relays messages from the rovers.",
+   "spoken": "The longest-working spacecraft at Mars. It found large amounts of buried ice.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "hayabusa",
+   "name": "Hayabusa",
+   "agency": "JAXA",
+   "launched": "2003-05-09",
+   "ended": "2010-06-13",
+   "status": "completed",
+   "type": "sample return",
+   "targets": [
+    "itokawa"
+   ],
+   "summary": "It overcame broken engines and lost contact to bring home the first asteroid grains.",
+   "highlight": "The first asteroid sample return.",
+   "spoken": "It overcame broken engines and lost contact to bring home the first asteroid grains.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mars-express",
+   "name": "Mars Express",
+   "agency": "ESA",
+   "launched": "2003-06-02",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "mars",
+    "phobos"
+   ],
+   "summary": "Europe's first Mars mission. Its radar looks for ice below the surface.",
+   "highlight": "It has worked for over two decades.",
+   "spoken": "Europe's first Mars mission. Its radar looks for ice below the surface.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "spirit",
+   "name": "Spirit",
+   "agency": "NASA",
+   "launched": "2003-06-10",
+   "ended": "2010-03-22",
+   "status": "completed",
+   "type": "rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "A rover designed for 90 days that worked for six years. It found signs of ancient hot springs.",
+   "highlight": "Its last home was a sand trap called Troy.",
+   "spoken": "A rover designed for 90 days that worked for six years. It found signs of ancient hot springs.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "opportunity",
+   "name": "Opportunity",
+   "agency": "NASA",
+   "launched": "2003-07-07",
+   "ended": "2018-06-10",
+   "status": "completed",
+   "type": "rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "Spirit's twin worked for more than 14 years and drove 45 kilometres, proving that water once flowed on Mars.",
+   "highlight": "It holds the off-world driving record of 45.16 kilometres.",
+   "spoken": "Spirit's twin worked for more than 14 years and drove 45 kilometres, proving that water once flowed on Mars.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "messenger",
+   "name": "MESSENGER",
+   "agency": "NASA",
+   "launched": "2004-08-03",
+   "ended": "2015-04-30",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "mercury"
+   ],
+   "summary": "The first spacecraft to orbit Mercury. It mapped the whole planet and found ice in dark polar craters.",
+   "highlight": "It ended by crashing into Mercury.",
+   "spoken": "The first spacecraft to orbit Mercury. It mapped the whole planet and found ice in dark polar craters.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "rosetta",
+   "name": "Rosetta and Philae",
+   "agency": "ESA",
+   "launched": "2004-03-02",
+   "ended": "2016-09-30",
+   "status": "completed",
+   "type": "orbiter and lander",
+   "targets": [
+    "comet-67p",
+    "lutetia"
+   ],
+   "summary": "The first mission to orbit a comet and place a lander on one.",
+   "highlight": "Philae bounced and landed in the shade.",
+   "spoken": "The first mission to orbit a comet and place a lander on one.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "deep-impact",
+   "name": "Deep Impact",
+   "agency": "NASA",
+   "launched": "2005-01-12",
+   "ended": "2013-08-08",
+   "status": "completed",
+   "type": "impactor and flyby",
+   "targets": [
+    "tempel-1"
+   ],
+   "summary": "It fired a copper block into comet Tempel 1 to see what was inside.",
+   "highlight": "The flash was seen from Earth.",
+   "spoken": "It fired a copper block into comet Tempel 1 to see what was inside.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mars-reconnaissance-orbiter",
+   "name": "Mars Reconnaissance Orbiter",
+   "agency": "NASA",
+   "launched": "2005-08-12",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "mars"
+   ],
+   "summary": "Its camera can see things the size of a desk on Mars, and it relays most of the rovers' data.",
+   "highlight": "It has photographed landers and even falling parachutes.",
+   "spoken": "Its camera can see things the size of a desk on Mars, and it relays most of the rovers' data.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "new-horizons",
+   "name": "New Horizons",
+   "agency": "NASA",
+   "launched": "2006-01-19",
+   "status": "active",
+   "type": "flyby",
+   "targets": [
+    "pluto",
+    "charon",
+    "arrokoth",
+    "kuiper-belt"
+   ],
+   "summary": "The first mission to Pluto, in July 2015. In 2019 it passed Arrokoth, the farthest world ever visited.",
+   "highlight": "It carries some of the ashes of Clyde Tombaugh, who discovered Pluto.",
+   "spoken": "The first mission to Pluto, in July 2015. In 2019 it passed Arrokoth, the farthest world ever visited.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "dawn",
+   "name": "Dawn",
+   "agency": "NASA",
+   "launched": "2007-09-27",
+   "ended": "2018-11-01",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "vesta",
+    "ceres"
+   ],
+   "summary": "The only spacecraft to orbit two worlds beyond Earth: Vesta, then Ceres.",
+   "highlight": "It used a very efficient ion engine.",
+   "spoken": "The only spacecraft to orbit two worlds beyond Earth: Vesta, then Ceres.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "kepler-telescope",
+   "name": "Kepler Space Telescope",
+   "agency": "NASA",
+   "launched": "2009-03-07",
+   "ended": "2018-10-30",
+   "status": "completed",
+   "type": "space telescope",
+   "targets": [
+    "kepler-452b",
+    "kepler-186f"
+   ],
+   "summary": "It stared at stars to catch planets crossing them, and found more than 2,700 confirmed planets.",
+   "highlight": "It showed that planets are more common than stars.",
+   "spoken": "It stared at stars to catch planets crossing them, and found more than 2,700 confirmed planets.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "lunar-reconnaissance-orbiter",
+   "name": "Lunar Reconnaissance Orbiter",
+   "agency": "NASA",
+   "launched": "2009-06-18",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "moon"
+   ],
+   "summary": "It has made the most detailed maps of the Moon and photographed the Apollo landing sites.",
+   "highlight": "It guides the choice of new landing sites.",
+   "spoken": "It has made the most detailed maps of the Moon and photographed the Apollo landing sites.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "akatsuki",
+   "name": "Akatsuki",
+   "agency": "JAXA",
+   "launched": "2010-05-20",
+   "ended": "2025-09-18",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "venus"
+   ],
+   "summary": "Japan's Venus climate orbiter. It missed its first try, then reached orbit five years later.",
+   "highlight": "It found a giant wave in the clouds.",
+   "spoken": "Japan's Venus climate orbiter. It missed its first try, then reached orbit five years later.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "juno",
+   "name": "Juno",
+   "agency": "NASA",
+   "launched": "2011-08-05",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "jupiter",
+    "ganymede",
+    "europa",
+    "io"
+   ],
+   "summary": "It looks beneath Jupiter's clouds and has flown close to Io, Europa and Ganymede.",
+   "highlight": "NASA has extended the mission to September 2028.",
+   "spoken": "It looks beneath Jupiter's clouds and has flown close to Io, Europa and Ganymede.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "curiosity",
+   "name": "Curiosity",
+   "agency": "NASA",
+   "launched": "2011-11-26",
+   "status": "active",
+   "type": "rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "A car-sized rover climbing Mount Sharp in Gale Crater. It showed that Mars once had a lake with the right conditions for life.",
+   "highlight": "It landed in 2012 using a sky crane and had driven almost 37 kilometres by August 2026.",
+   "spoken": "A car-sized rover climbing Mount Sharp in Gale Crater. It showed that Mars once had a lake with the right conditions for life.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "maven",
+   "name": "MAVEN",
+   "agency": "NASA",
+   "launched": "2013-11-18",
+   "ended": "2026-06-03",
+   "status": "completed",
+   "type": "orbiter",
+   "targets": [
+    "mars"
+   ],
+   "summary": "It showed how the Sun stripped away Mars's air. Contact was lost in December 2025, and NASA ended the mission in June 2026.",
+   "highlight": "It worked for more than ten years.",
+   "spoken": "It showed how the Sun stripped away Mars's air. Contact was lost in December 2025, and NASA ended the mission in June 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "gaia",
+   "name": "Gaia",
+   "agency": "ESA",
+   "launched": "2013-12-19",
+   "ended": "2025-03-27",
+   "status": "completed",
+   "type": "space telescope",
+   "targets": [
+    "milky-way"
+   ],
+   "summary": "It measured the positions and motions of nearly two billion stars.",
+   "highlight": "Its fourth data release came out in December 2026.",
+   "spoken": "It measured the positions and motions of nearly two billion stars.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "hayabusa2",
+   "name": "Hayabusa2",
+   "agency": "JAXA",
+   "launched": "2014-12-03",
+   "status": "active",
+   "type": "sample return",
+   "targets": [
+    "ryugu"
+   ],
+   "summary": "It brought back 5.4 grams of asteroid Ryugu in 2020. It then flew past asteroid Torifune in July 2026.",
+   "highlight": "It will visit a tiny, fast-spinning asteroid in 2031.",
+   "spoken": "It brought back 5.4 grams of asteroid Ryugu in 2020. It then flew past asteroid Torifune in July 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "osiris-rex",
+   "name": "OSIRIS-REx",
+   "agency": "NASA",
+   "launched": "2016-09-08",
+   "ended": "2023-09-24",
+   "status": "completed",
+   "type": "sample return",
+   "targets": [
+    "bennu"
+   ],
+   "summary": "It scooped up part of asteroid Bennu and returned about 120 grams to Earth.",
+   "highlight": "The largest asteroid sample ever returned.",
+   "spoken": "It scooped up part of asteroid Bennu and returned about 120 grams to Earth.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "osiris-apex",
+   "name": "OSIRIS-APEX",
+   "agency": "NASA",
+   "launched": "2016-09-08",
+   "status": "enRoute",
+   "type": "orbiter",
+   "targets": [
+    "apophis"
+   ],
+   "summary": "The same spacecraft as OSIRIS-REx, with a new target. It will study Apophis just after its close pass of Earth in April 2029.",
+   "highlight": "A second life for an old explorer.",
+   "spoken": "The same spacecraft as OSIRIS-REx, with a new target. It will study Apophis just after its close pass of Earth in April 2029.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "tess",
+   "name": "TESS",
+   "agency": "NASA",
+   "launched": "2018-04-18",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [
+    "toi-700-d"
+   ],
+   "summary": "It scans almost the whole sky for planets around bright, nearby stars.",
+   "highlight": "It has found thousands of candidates.",
+   "spoken": "It scans almost the whole sky for planets around bright, nearby stars.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "insight",
+   "name": "InSight",
+   "agency": "NASA",
+   "launched": "2018-05-05",
+   "ended": "2022-12-21",
+   "status": "completed",
+   "type": "lander",
+   "targets": [
+    "mars"
+   ],
+   "summary": "It listened for marsquakes and used them to measure the crust, mantle and core of Mars.",
+   "highlight": "It recorded more than 1,300 quakes.",
+   "spoken": "It listened for marsquakes and used them to measure the crust, mantle and core of Mars.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "parker-solar-probe",
+   "name": "Parker Solar Probe",
+   "agency": "NASA",
+   "launched": "2018-08-12",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "sun"
+   ],
+   "summary": "The fastest object ever made by people. It flies through the Sun's outer atmosphere.",
+   "highlight": "In December 2024, it passed 6.1 million kilometres above the Sun at about 690,000 kilometres an hour.",
+   "spoken": "The fastest object ever made by people. It flies through the Sun's outer atmosphere.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "bepicolombo",
+   "name": "BepiColombo",
+   "agency": "ESA and JAXA",
+   "launched": "2018-10-19",
+   "status": "active",
+   "type": "orbiters",
+   "targets": [
+    "mercury"
+   ],
+   "summary": "Two orbiters that reached Mercury on 21 November 2026. Their full science work is expected to begin in April 2027.",
+   "highlight": "A software problem cut short the braking burn, but the craft is safe in a longer orbit.",
+   "spoken": "Two orbiters that reached Mercury on 21 November 2026. Their full science work is expected to begin in April 2027.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "change-4",
+   "name": "Chang'e 4",
+   "agency": "CNSA",
+   "launched": "2018-12-07",
+   "status": "active",
+   "type": "lander and rover",
+   "targets": [
+    "moon"
+   ],
+   "summary": "The first landing on the far side of the Moon, in January 2019, with the rover Yutu-2.",
+   "highlight": "It uses a relay satellite, because the Moon blocks direct signals.",
+   "spoken": "The first landing on the far side of the Moon, in January 2019, with the rover Yutu-2.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "solar-orbiter",
+   "name": "Solar Orbiter",
+   "agency": "ESA and NASA",
+   "launched": "2020-02-10",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "sun"
+   ],
+   "summary": "It takes the closest pictures of the Sun and in 2025 gave the first views of its south pole.",
+   "highlight": "It saw tiny flares nicknamed campfires.",
+   "spoken": "It takes the closest pictures of the Sun and in 2025 gave the first views of its south pole.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "tianwen-1",
+   "name": "Tianwen-1 and Zhurong",
+   "agency": "CNSA",
+   "launched": "2020-07-23",
+   "status": "active",
+   "type": "orbiter, lander and rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "China's first Mars mission. The Zhurong rover explored Utopia Planitia for about a year. Reports of the orbiter's work continued into 2025.",
+   "highlight": "China became the second country to run a rover on Mars.",
+   "spoken": "China's first Mars mission. The Zhurong rover explored Utopia Planitia for about a year. Reports of the orbiter's work continued into 2025.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "perseverance",
+   "name": "Perseverance",
+   "agency": "NASA",
+   "launched": "2020-07-30",
+   "status": "active",
+   "type": "rover",
+   "targets": [
+    "mars"
+   ],
+   "summary": "A rover collecting rock samples in and around Jezero Crater. It had driven about 45 kilometres by August 2026.",
+   "highlight": "It found a spotted rock that might hold signs of ancient microbes. There is no funded plan to bring the samples home.",
+   "spoken": "A rover collecting rock samples in and around Jezero Crater. It had driven about 45 kilometres by August 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "ingenuity",
+   "name": "Ingenuity",
+   "agency": "NASA",
+   "launched": "2020-07-30",
+   "ended": "2024-01-18",
+   "status": "completed",
+   "type": "helicopter",
+   "targets": [
+    "mars"
+   ],
+   "summary": "The first aircraft to fly on another planet. Planned for five flights, it made 72.",
+   "highlight": "It carried a scrap of cloth from the Wright brothers' plane.",
+   "spoken": "The first aircraft to fly on another planet. Planned for five flights, it made 72.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "tiangong",
+   "name": "Tiangong space station",
+   "agency": "CMSA",
+   "launched": "2021-04-29",
+   "status": "active",
+   "type": "space station",
+   "targets": [
+    "earth"
+   ],
+   "crew": "Crews of three",
+   "summary": "China's space station, lived in without a break since 2022. Its name means heavenly palace.",
+   "highlight": "It has three main modules.",
+   "spoken": "China's space station, lived in without a break since 2022. Its name means heavenly palace.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy",
+   "agency": "NASA",
+   "launched": "2021-10-16",
+   "status": "enRoute",
+   "type": "flyby",
+   "targets": [
+    "dinkinesh",
+    "donaldjohanson",
+    "jupiter-trojans"
+   ],
+   "summary": "The first mission to Jupiter's Trojan asteroids. It should reach the first one, Eurybates, in August 2027.",
+   "highlight": "It has already flown past two main-belt asteroids.",
+   "spoken": "The first mission to Jupiter's Trojan asteroids. It should reach the first one, Eurybates, in August 2027.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "dart",
+   "name": "DART",
+   "agency": "NASA",
+   "launched": "2021-11-24",
+   "ended": "2022-09-26",
+   "status": "completed",
+   "type": "impactor",
+   "targets": [
+    "dimorphos",
+    "didymos"
+   ],
+   "summary": "It crashed into Dimorphos on purpose and changed its orbit, the first test of defending Earth from asteroids.",
+   "highlight": "People moved an object in space for the first time.",
+   "spoken": "It crashed into Dimorphos on purpose and changed its orbit, the first test of defending Earth from asteroids.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "james-webb",
+   "name": "James Webb Space Telescope",
+   "agency": "NASA, ESA and CSA",
+   "launched": "2021-12-25",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [
+    "mom-z14",
+    "trappist-1"
+   ],
+   "summary": "The most powerful space telescope yet. It sees infrared light with a 6.5-metre mirror, 1.5 million kilometres from Earth.",
+   "highlight": "It has seen galaxies from less than 300 million years after the Big Bang.",
+   "spoken": "The most powerful space telescope yet. It sees infrared light with a 6.5-metre mirror, 1.5 million kilometres from Earth.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "artemis-1",
+   "name": "Artemis I",
+   "agency": "NASA",
+   "launched": "2022-11-16",
+   "ended": "2022-12-11",
+   "status": "completed",
+   "type": "test flight",
+   "targets": [
+    "moon"
+   ],
+   "summary": "An uncrewed test of the Orion capsule and the giant SLS rocket around the Moon.",
+   "highlight": "It cleared the way for people to follow.",
+   "spoken": "An uncrewed test of the Orion capsule and the giant SLS rocket around the Moon.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "juice",
+   "name": "Juice",
+   "agency": "ESA",
+   "launched": "2023-04-14",
+   "status": "enRoute",
+   "type": "orbiter",
+   "targets": [
+    "jupiter",
+    "ganymede",
+    "europa",
+    "callisto"
+   ],
+   "summary": "Europe's mission to Jupiter's icy moons. It passed Earth in September 2026 and should arrive in July 2031.",
+   "highlight": "It will be the first craft to orbit a moon other than ours.",
+   "spoken": "Europe's mission to Jupiter's icy moons. It passed Earth in September 2026 and should arrive in July 2031.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "euclid",
+   "name": "Euclid",
+   "agency": "ESA",
+   "launched": "2023-07-01",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [],
+   "summary": "It is mapping billions of galaxies to study dark matter and dark energy.",
+   "highlight": "It can photograph a huge area of sky at once.",
+   "spoken": "It is mapping billions of galaxies to study dark matter and dark energy.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "chandrayaan-3",
+   "name": "Chandrayaan-3",
+   "agency": "ISRO",
+   "launched": "2023-07-14",
+   "ended": "2023-09-04",
+   "status": "completed",
+   "type": "lander and rover",
+   "targets": [
+    "moon"
+   ],
+   "summary": "India's first Moon landing, and the first anywhere close to the lunar south pole.",
+   "highlight": "India became the fourth country to land softly on the Moon.",
+   "spoken": "India's first Moon landing, and the first anywhere close to the lunar south pole.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "slim",
+   "name": "SLIM",
+   "agency": "JAXA",
+   "launched": "2023-09-06",
+   "ended": "2024-08-23",
+   "status": "completed",
+   "type": "lander",
+   "targets": [
+    "moon"
+   ],
+   "summary": "Japan's first Moon landing. It touched down very close to its target but tipped over.",
+   "highlight": "It survived three freezing lunar nights.",
+   "spoken": "Japan's first Moon landing. It touched down very close to its target but tipped over.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "psyche-mission",
+   "name": "Psyche",
+   "agency": "NASA",
+   "launched": "2023-10-13",
+   "status": "enRoute",
+   "type": "orbiter",
+   "targets": [
+    "psyche"
+   ],
+   "summary": "It is on the way to the metal-rich asteroid Psyche. It flew past Mars in May 2026 and should arrive in 2029.",
+   "highlight": "It tested laser communication from deep space.",
+   "spoken": "It is on the way to the metal-rich asteroid Psyche. It flew past Mars in May 2026 and should arrive in 2029.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "change-6",
+   "name": "Chang'e 6",
+   "agency": "CNSA",
+   "launched": "2024-05-03",
+   "ended": "2024-06-25",
+   "status": "completed",
+   "type": "sample return",
+   "targets": [
+    "moon"
+   ],
+   "summary": "It brought back the first samples from the far side of the Moon.",
+   "highlight": "It returned 1,935 grams.",
+   "spoken": "It brought back the first samples from the far side of the Moon.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "hera",
+   "name": "Hera",
+   "agency": "ESA",
+   "launched": "2024-10-07",
+   "status": "active",
+   "type": "orbiter",
+   "targets": [
+    "didymos",
+    "dimorphos"
+   ],
+   "summary": "It is studying the asteroid that DART hit. It began close-up work in December 2026.",
+   "highlight": "It imaged the impact site from about 17 kilometres away.",
+   "spoken": "It is studying the asteroid that DART hit. It began close-up work in December 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "esa-hera",
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "europa-clipper",
+   "name": "Europa Clipper",
+   "agency": "NASA",
+   "launched": "2024-10-14",
+   "status": "enRoute",
+   "type": "orbiter",
+   "targets": [
+    "europa",
+    "jupiter"
+   ],
+   "summary": "It will fly past Europa about 50 times to find out if its ocean could support life. It passed Earth in December 2026 and arrives in April 2030.",
+   "highlight": "The largest planetary spacecraft that NASA has built.",
+   "spoken": "It will fly past Europa about 50 times to find out if its ocean could support life. It passed Earth in December 2026 and arrives in April 2030.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "spherex",
+   "name": "SPHEREx",
+   "agency": "NASA",
+   "launched": "2025-03-11",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [],
+   "summary": "It is mapping the whole sky in 102 infrared colours.",
+   "highlight": "It looks for water ice in star-forming clouds.",
+   "spoken": "It is mapping the whole sky in 102 infrared colours.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "tianwen-2",
+   "name": "Tianwen-2",
+   "agency": "CNSA",
+   "launched": "2025-05-28",
+   "status": "active",
+   "type": "sample return",
+   "targets": [
+    "kamooalewa"
+   ],
+   "summary": "It collected its first sample from Earth's quasi-moon Kamoʻoalewa on 5 December 2026. It should bring samples home by the end of 2027.",
+   "highlight": "It will then go on to study a comet.",
+   "spoken": "It collected its first sample from Earth's quasi-moon Kamoʻoalewa on 5 December 2026. It should bring samples home by the end of 2027.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "planetary-society",
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "escapade",
+   "name": "ESCAPADE",
+   "agency": "NASA",
+   "launched": "2025-11-13",
+   "status": "enRoute",
+   "type": "orbiters",
+   "targets": [
+    "mars"
+   ],
+   "summary": "Two small twin spacecraft that will study how the solar wind affects Mars. They passed Earth in November 2026 and should arrive in September 2027.",
+   "highlight": "Their names are Blue and Gold.",
+   "spoken": "Two small twin spacecraft that will study how the solar wind affects Mars. They passed Earth in November 2026 and should arrive in September 2027.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "artemis-2",
+   "name": "Artemis II",
+   "agency": "NASA",
+   "launched": "2026-04-01",
+   "ended": "2026-04-11",
+   "status": "completed",
+   "type": "crewed flight",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Reid Wiseman, Victor Glover, Christina Koch, Jeremy Hansen",
+   "summary": "The first people to fly around the Moon since 1972. They travelled 406,771 kilometres from Earth, farther than anyone before.",
+   "highlight": "The crew splashed down in the Pacific after about ten days.",
+   "spoken": "The first people to fly around the Moon since 1972. They travelled 406,771 kilometres from Earth, farther than anyone before.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "nancy-grace-roman-telescope",
+   "name": "Nancy Grace Roman Space Telescope",
+   "agency": "NASA",
+   "launched": "2026-08-30",
+   "status": "active",
+   "type": "space telescope",
+   "targets": [],
+   "summary": "A telescope as sharp as Hubble that sees at least 100 times as much sky in one picture. Its first images came out in December 2026.",
+   "highlight": "It will study dark energy and search for planets.",
+   "spoken": "A telescope as sharp as Hubble that sees at least 100 times as much sky in one picture. Its first images came out in December 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "mmx",
+   "name": "Martian Moons eXploration",
+   "agency": "JAXA",
+   "launched": "2026-10-19",
+   "status": "enRoute",
+   "type": "sample return",
+   "targets": [
+    "phobos",
+    "deimos",
+    "mars"
+   ],
+   "summary": "Japan's mission to land on Phobos and bring samples back to Earth, planned for 2031.",
+   "highlight": "It carries a small rover named Idefix.",
+   "spoken": "Japan's mission to land on Phobos and bring samples back to Earth, planned for 2031.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "artemis-3",
+   "name": "Artemis III",
+   "agency": "NASA",
+   "launched": "2027",
+   "status": "planned",
+   "type": "crewed flight",
+   "targets": [
+    "earth"
+   ],
+   "crew": "Randy Bresnik, Luca Parmitano, Frank Rubio, Andre Douglas",
+   "summary": "A planned test in Earth orbit of docking with commercial Moon landers. It is now a test flight and no longer a landing.",
+   "highlight": "The date may change.",
+   "spoken": "A planned test in Earth orbit of docking with commercial Moon landers. It is now a test flight and no longer a landing.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "artemis-4",
+   "name": "Artemis IV",
+   "agency": "NASA",
+   "launched": "2028",
+   "status": "planned",
+   "type": "crewed landing",
+   "targets": [
+    "moon"
+   ],
+   "crew": "Not yet announced",
+   "summary": "Planned as the first landing of people on the Moon since 1972.",
+   "highlight": "The date may change.",
+   "spoken": "Planned as the first landing of people on the Moon since 1972.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "change-7",
+   "name": "Chang'e 7",
+   "agency": "CNSA",
+   "launched": "2027",
+   "status": "planned",
+   "type": "orbiter, lander and hopper",
+   "targets": [
+    "moon"
+   ],
+   "summary": "China's mission to look for ice near the Moon's south pole. It missed its August 2026 launch window.",
+   "highlight": "It carries a hopping probe to look inside dark craters.",
+   "spoken": "China's mission to look for ice near the Moon's south pole. It missed its August 2026 launch window.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "dragonfly",
+   "name": "Dragonfly",
+   "agency": "NASA",
+   "launched": "2028",
+   "status": "planned",
+   "type": "rotorcraft",
+   "targets": [
+    "titan"
+   ],
+   "summary": "A car-sized drone that will fly from place to place on Titan, looking at chemistry that might lead to life.",
+   "highlight": "It should reach Titan in 2034.",
+   "spoken": "A car-sized drone that will fly from place to place on Titan, looking at chemistry that might lead to life.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "tianwen-3",
+   "name": "Tianwen-3",
+   "agency": "CNSA",
+   "launched": "2028",
+   "status": "planned",
+   "type": "sample return",
+   "targets": [
+    "mars"
+   ],
+   "summary": "China's plan to bring samples back from Mars around 2031.",
+   "highlight": "It could be the first Mars sample return.",
+   "spoken": "China's plan to bring samples back from Mars around 2031.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "davinci",
+   "name": "DAVINCI",
+   "agency": "NASA",
+   "launched": "2030-12",
+   "status": "planned",
+   "type": "probe",
+   "targets": [
+    "venus"
+   ],
+   "summary": "A planned probe that would fall through the air of Venus and take pictures on the way down. The date is an estimate and may change.",
+   "highlight": "It would be the first United States probe into Venus's air since 1978.",
+   "spoken": "A planned probe that would fall through the air of Venus and take pictures on the way down. The date is an estimate and may change.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "ligo",
+   "name": "LIGO",
+   "agency": "Caltech and MIT",
+   "launched": "2015",
+   "status": "active",
+   "type": "ground observatory",
+   "targets": [],
+   "summary": "Twin detectors in the United States that feel tiny ripples in space. They made the first detection of gravitational waves in September 2015.",
+   "highlight": "Each arm is four kilometres long.",
+   "spoken": "Twin detectors in the United States that feel tiny ripples in space. They made the first detection of gravitational waves in September 2015.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "event-horizon-telescope",
+   "name": "Event Horizon Telescope",
+   "agency": "International",
+   "launched": "2009",
+   "status": "active",
+   "type": "ground observatory",
+   "targets": [
+    "m87-star",
+    "sagittarius-a-star"
+   ],
+   "summary": "A worldwide network of radio telescopes that act as one dish the size of Earth. It made the first picture of a black hole.",
+   "highlight": "Its first image came out on 10 April 2019.",
+   "spoken": "A worldwide network of radio telescopes that act as one dish the size of Earth. It made the first picture of a black hole.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  },
+  {
+   "id": "vera-rubin-observatory",
+   "name": "Vera C. Rubin Observatory",
+   "agency": "NSF and DOE",
+   "launched": "2025",
+   "status": "active",
+   "type": "ground observatory",
+   "targets": [],
+   "summary": "A telescope in Chile with the largest digital camera ever built. Its ten-year survey of the whole southern sky began on 30 June 2026.",
+   "highlight": "It should find millions of new asteroids.",
+   "spoken": "A telescope in Chile with the largest digital camera ever built. Its ten-year survey of the whole southern sky began on 30 June 2026.",
+   "asOf": "2026-12-25",
+   "sources": [
+    "wikipedia-missions"
+   ]
+  }
+ ]
+}

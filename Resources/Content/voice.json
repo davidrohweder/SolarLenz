@@ -1,0 +1,1508 @@
+{
+ "formatVersion": 1,
+ "notes": [
+  "Matching order: 1. normalise the words; 2. if they match an \"identify\" phrase, use what the person points at; 3. an exact or near-exact question in answers; 4. a target from search-index.json plus an attribute phrase; 5. another intent; 6. describe the target; 7. notUnderstood.",
+  "Normalise: lower case, remove accents and apostrophes, turn every other non-letter and non-digit into a space, drop a leading \"hey\", \"please\", \"ok\" and a trailing \"please\".",
+  "When one name fits several things, use this order: the target on screen or its moons and features, then object, topic, mission, person, feature, constellation, term, lesson. Offer the others as chips.",
+  "Pronouns (it, this, that, there, here) mean the current target.",
+  "Expand short forms after normalising: whats to what is, whos to who is, wheres to where is.",
+  "Skip the ready-made answers when the sentence starts with a command word such as show, find, open, go, take, fly, put or compare.",
+  "Accept a ready-made answer for different wording only if every important word of its question was said and at least 70 percent of all important words match. Ignore small words such as the, a, is and do.",
+  "If both a parent and its child are named, such as Jupiter and Io, use the child. If someone points and says this or that with a general word, such as this crater, use what they point at.",
+  "Match simple plurals for topics and terms but not for objects, so that moons does not become the Moon.",
+  "For an attribute question, use the first object that was named, not a topic such as gravity. For a question that starts with who, prefer a person.",
+  "voice-tests.json lists sentences with the expected result. A test passes if the intent is one of those listed and the target matches.",
+  "Drop a possessive ending, so that Jupiter's becomes Jupiter. If it or its is used with an attribute phrase and no object is named, answer for the current target before trying ready-made answers.",
+  "Prefer the longest matching term. Do not match a term inside another word.",
+  "Speak at a length of one to three sentences, then offer \"tell me more\"."
+ ],
+ "intents": [
+  {
+   "id": "identify",
+   "meaning": "Someone points at, taps or looks at something and asks what it is.",
+   "examples": [
+    "what is this",
+    "what am i looking at",
+    "what is that",
+    "whats this",
+    "what is this place",
+    "name this",
+    "tell me about this",
+    "what is that spot",
+    "what is that dot"
+   ],
+   "action": "Use the feature under the pointer if there is one, else the object. Say feature \"name. note\", or object spoken."
+  },
+  {
+   "id": "show",
+   "meaning": "Open an object or topic.",
+   "examples": [
+    "show me {target}",
+    "show {target}",
+    "open {target}",
+    "find {target}",
+    "where is {target}",
+    "i want to see {target}",
+    "let me see {target}",
+    "can i see {target}",
+    "look at {target}"
+   ],
+   "action": "Open the target and say its tagline."
+  },
+  {
+   "id": "travel",
+   "meaning": "Fly the camera to a target.",
+   "examples": [
+    "take me to {target}",
+    "go to {target}",
+    "fly to {target}",
+    "travel to {target}",
+    "bring me to {target}",
+    "visit {target}",
+    "lets go to {target}"
+   ],
+   "action": "Fly there, then say spoken."
+  },
+  {
+   "id": "describe",
+   "meaning": "General question about a target.",
+   "examples": [
+    "what is {target}",
+    "what are {target}",
+    "who is {target}",
+    "who was {target}",
+    "tell me about {target}",
+    "tell me more about {target}",
+    "explain {target}",
+    "describe {target}",
+    "i want to learn about {target}"
+   ],
+   "action": "Say spoken."
+  },
+  {
+   "id": "attribute",
+   "meaning": "Question about one property.",
+   "examples": [
+    "how big is {target}",
+    "how far is {target}"
+   ],
+   "action": "Match one of attributes, then say spokenFacts[attribute] for the target. If the attribute is missing, say missingAttribute."
+  },
+  {
+   "id": "compare",
+   "meaning": "Compare two targets.",
+   "examples": [
+    "compare {target} and {other}",
+    "compare {target} with {other}",
+    "is {target} bigger than {other}",
+    "which is bigger {target} or {other}",
+    "{target} versus {other}",
+    "difference between {target} and {other}"
+   ],
+   "action": "Show side by side. Say compareSize using the two radii, or both taglines if a size is missing."
+  },
+  {
+   "id": "placeAR",
+   "meaning": "Put an object in the room.",
+   "examples": [
+    "put {target} in my room",
+    "place {target} here",
+    "show {target} in ar",
+    "show {target} in my room",
+    "put {target} on the table",
+    "view {target} in augmented reality"
+   ],
+   "action": "Switch to AR and place the target."
+  },
+  {
+   "id": "switchView",
+   "meaning": "Change view.",
+   "examples": [
+    "show the map",
+    "flat view",
+    "two d view",
+    "2d view",
+    "three d view",
+    "3d view",
+    "ar mode",
+    "augmented reality",
+    "sky view"
+   ],
+   "action": "Switch view."
+  },
+  {
+   "id": "timeControl",
+   "meaning": "Change simulated time.",
+   "examples": [
+    "speed up time",
+    "slow down time",
+    "pause",
+    "stop time",
+    "play",
+    "go back to today",
+    "back to now",
+    "reverse time",
+    "jump to next year"
+   ],
+   "action": "Change the clock."
+  },
+  {
+   "id": "zoom",
+   "meaning": "Zoom or turn.",
+   "examples": [
+    "zoom in",
+    "zoom out",
+    "get closer",
+    "move back",
+    "spin it",
+    "turn it around",
+    "reset view",
+    "show the other side"
+   ],
+   "action": "Move the camera."
+  },
+  {
+   "id": "inside",
+   "meaning": "Cut-away view.",
+   "examples": [
+    "whats inside {target}",
+    "what is inside {target}",
+    "show me inside {target}",
+    "cut {target} open",
+    "show the layers of {target}"
+   ],
+   "action": "Open the cut-away view and say the layer notes from the centre out."
+  },
+  {
+   "id": "features",
+   "meaning": "Show named places.",
+   "examples": [
+    "show places on {target}",
+    "what can i see on {target}",
+    "show craters on {target}",
+    "show landing sites on {target}",
+    "turn on labels"
+   ],
+   "action": "Show feature pins."
+  },
+  {
+   "id": "lesson",
+   "meaning": "Start a lesson.",
+   "examples": [
+    "start a lesson",
+    "teach me about {target}",
+    "give me a tour",
+    "take a tour",
+    "start the tour of the planets",
+    "teach me something"
+   ],
+   "action": "Start a lesson that includes the target, or offer three."
+  },
+  {
+   "id": "quiz",
+   "meaning": "Start a quiz.",
+   "examples": [
+    "quiz me",
+    "test me",
+    "ask me a question",
+    "start a quiz",
+    "quiz me on {target}"
+   ],
+   "action": "Start a quiz at the current level."
+  },
+  {
+   "id": "level",
+   "meaning": "Change reading level.",
+   "examples": [
+    "make it simpler",
+    "explain it for kids",
+    "simpler please",
+    "more detail",
+    "make it harder",
+    "expert mode",
+    "explorer mode",
+    "student mode"
+   ],
+   "action": "Move one level down or up and repeat the last answer."
+  },
+  {
+   "id": "more",
+   "meaning": "Continue on the current target.",
+   "examples": [
+    "tell me more",
+    "more",
+    "go on",
+    "what else",
+    "another fact"
+   ],
+   "action": "Say the next unused item from facts, then sections, for the current target."
+  },
+  {
+   "id": "repeat",
+   "meaning": "Repeat the last answer.",
+   "examples": [
+    "say that again",
+    "repeat",
+    "repeat that",
+    "what did you say",
+    "pardon"
+   ],
+   "action": "Repeat the last answer."
+  },
+  {
+   "id": "navigate",
+   "meaning": "Move through the app.",
+   "examples": [
+    "go back",
+    "back",
+    "next",
+    "previous",
+    "home",
+    "close",
+    "undo"
+   ],
+   "action": "Navigate."
+  },
+  {
+   "id": "stop",
+   "meaning": "Stop speaking.",
+   "examples": [
+    "stop",
+    "stop talking",
+    "be quiet",
+    "quiet",
+    "shush",
+    "cancel"
+   ],
+   "action": "Stop at once and say nothing."
+  }
+ ],
+ "attributes": [
+  {
+   "id": "size",
+   "phrases": [
+    "how big",
+    "how large",
+    "how wide",
+    "what size",
+    "size of",
+    "diameter",
+    "radius",
+    "how tall is the planet",
+    "how small",
+    "width of"
+   ]
+  },
+  {
+   "id": "distance",
+   "phrases": [
+    "how far",
+    "distance",
+    "how close",
+    "how near",
+    "how far away"
+   ]
+  },
+  {
+   "id": "year",
+   "phrases": [
+    "how long is a year",
+    "length of a year",
+    "to go around",
+    "to orbit",
+    "how long does it take to orbit",
+    "how long does it take to go around",
+    "orbital period",
+    "year on",
+    "how long to orbit",
+    "how fast does it orbit"
+   ]
+  },
+  {
+   "id": "day",
+   "phrases": [
+    "how long is a day",
+    "length of a day",
+    "how fast does it spin",
+    "how fast does",
+    "day on",
+    "rotation",
+    "how long does it take to spin",
+    "how quickly does",
+    "spin"
+   ]
+  },
+  {
+   "id": "temperature",
+   "phrases": [
+    "how hot",
+    "how cold",
+    "how warm",
+    "temperature",
+    "what is the weather",
+    "weather on"
+   ]
+  },
+  {
+   "id": "gravity",
+   "phrases": [
+    "gravity",
+    "how strong is gravity",
+    "how high could i jump"
+   ]
+  },
+  {
+   "id": "weight",
+   "phrases": [
+    "how much would i weigh",
+    "what would i weigh",
+    "my weight on"
+   ]
+  },
+  {
+   "id": "moons",
+   "phrases": [
+    "how many moons",
+    "moons does",
+    "does it have moons",
+    "moons of",
+    "have any moons",
+    "have moons"
+   ]
+  },
+  {
+   "id": "rings",
+   "phrases": [
+    "have rings",
+    "has rings",
+    "does it have rings"
+   ]
+  },
+  {
+   "id": "mass",
+   "phrases": [
+    "how heavy",
+    "mass of",
+    "how much does",
+    "weigh",
+    "mass"
+   ]
+  },
+  {
+   "id": "atmosphere",
+   "phrases": [
+    "what is the air like",
+    "can you breathe",
+    "can i breathe",
+    "atmosphere",
+    "air on",
+    "what is the air made of",
+    "is there air",
+    "breathe on",
+    "have air"
+   ]
+  },
+  {
+   "id": "age",
+   "phrases": [
+    "how old",
+    "age of",
+    "when was it formed",
+    "when did it form"
+   ]
+  },
+  {
+   "id": "discovery",
+   "phrases": [
+    "who discovered",
+    "who found",
+    "when was it discovered",
+    "when was",
+    "discovered"
+   ]
+  }
+ ],
+ "templates": {
+  "missingAttribute": "I don't have a reliable figure for that. Here is what I do know. {spoken}",
+  "notUnderstood": "Sorry, I didn't catch that. You can say, show me Saturn, or, how big is Mars?",
+  "ambiguous": "Do you mean {a} or {b}?",
+  "nothingPointed": "Point at something, or tap it, and ask again.",
+  "compareSize": "{a} is about {ratio} times as wide as {b}.",
+  "featureSize": "{name} is about {diameterKm} kilometres across.",
+  "compareSame": "{a} and {b} are almost the same width.",
+  "feature": "{name}. {note}",
+  "positionNote": "Sizes and distances are changed here so that you can see everything."
+ },
+ "answers": [
+  {
+   "id": "answer-001",
+   "questions": [
+    "how many moons are there",
+    "how many moons in the solar system",
+    "total number of moons"
+   ],
+   "answer": "The eight planets have 456 known moons as of June 2026: Saturn has 293, Jupiter 115, Uranus 29, Neptune 16, Mars 2 and Earth 1. Dwarf planets and asteroids have moons too.",
+   "ref": "saturn"
+  },
+  {
+   "id": "answer-002",
+   "questions": [
+    "which planet has the most moons",
+    "what planet has the most moons"
+   ],
+   "answer": "Saturn has the most, with 293 known moons as of June 2026. Jupiter is second, with 115.",
+   "ref": "saturn"
+  },
+  {
+   "id": "answer-003",
+   "questions": [
+    "which planets have no moons",
+    "what planets don't have moons"
+   ],
+   "answer": "Mercury and Venus have no moons.",
+   "ref": "mercury"
+  },
+  {
+   "id": "answer-004",
+   "questions": [
+    "what is the biggest planet",
+    "which planet is the largest",
+    "largest planet"
+   ],
+   "answer": "Jupiter is the biggest planet. It is about 11 times as wide as Earth.",
+   "ref": "jupiter"
+  },
+  {
+   "id": "answer-005",
+   "questions": [
+    "what is the smallest planet",
+    "which planet is the smallest"
+   ],
+   "answer": "Mercury is the smallest planet, about 4,880 kilometres wide. That is only a little bigger than our Moon.",
+   "ref": "mercury",
+   "answerImperial": "Mercury is the smallest planet, about 3,030 miles wide. That is only a little bigger than our Moon."
+  },
+  {
+   "id": "answer-006",
+   "questions": [
+    "what is the hottest planet",
+    "which planet is hottest"
+   ],
+   "answer": "Venus is the hottest planet, at about 465 degrees Celsius.",
+   "ref": "venus",
+   "answerImperial": "Venus is the hottest planet, at about 869 degrees Fahrenheit."
+  },
+  {
+   "id": "answer-007",
+   "questions": [
+    "what is the coldest planet",
+    "which planet is coldest"
+   ],
+   "answer": "Uranus holds the record for the coldest temperature measured on a planet, minus 224 degrees Celsius. Neptune is colder on average.",
+   "ref": "uranus",
+   "answerImperial": "Uranus holds the record for the coldest temperature measured on a planet, minus 371 degrees Fahrenheit. Neptune is colder on average."
+  },
+  {
+   "id": "answer-008",
+   "questions": [
+    "what is the closest planet to earth",
+    "which planet is closest to earth",
+    "nearest planet to earth"
+   ],
+   "answer": "Venus comes closest to Earth, at about 38 million kilometres. Averaged over time, though, Mercury is the nearest, because it never goes far away.",
+   "ref": "venus",
+   "answerImperial": "Venus comes closest to Earth, at about 23.6 million miles. Averaged over time, though, Mercury is the nearest, because it never goes far away."
+  },
+  {
+   "id": "answer-009",
+   "questions": [
+    "what is the closest planet to the sun"
+   ],
+   "answer": "Mercury is the closest planet to the Sun, about 58 million kilometres away on average.",
+   "ref": "mercury",
+   "answerImperial": "Mercury is the closest planet to the Sun, about 36 million miles away on average."
+  },
+  {
+   "id": "answer-010",
+   "questions": [
+    "what is the farthest planet",
+    "furthest planet from the sun",
+    "what is the last planet"
+   ],
+   "answer": "Neptune is the farthest planet, about four and a half billion kilometres from the Sun.",
+   "ref": "neptune"
+  },
+  {
+   "id": "answer-011",
+   "questions": [
+    "which planet spins the fastest",
+    "shortest day"
+   ],
+   "answer": "Jupiter spins the fastest, once in under 10 hours.",
+   "ref": "jupiter"
+  },
+  {
+   "id": "answer-012",
+   "questions": [
+    "which planet spins the slowest",
+    "longest day"
+   ],
+   "answer": "Venus spins the slowest. One turn takes 243 Earth days, and it goes backward.",
+   "ref": "venus"
+  },
+  {
+   "id": "answer-013",
+   "questions": [
+    "which planets have rings",
+    "what planet has rings"
+   ],
+   "answer": "Saturn, Jupiter, Uranus and Neptune all have rings. Saturn's are by far the brightest.",
+   "ref": "planetary-rings"
+  },
+  {
+   "id": "answer-014",
+   "questions": [
+    "what are the planets in order",
+    "name the planets",
+    "list the planets",
+    "order of the planets",
+    "planets from the sun"
+   ],
+   "answer": "In order from the Sun, they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+   "ref": "tour-of-the-planets"
+  },
+  {
+   "id": "answer-015",
+   "questions": [
+    "what is the biggest moon",
+    "largest moon in the solar system"
+   ],
+   "answer": "Ganymede, a moon of Jupiter, is the biggest. It is even wider than the planet Mercury.",
+   "ref": "ganymede"
+  },
+  {
+   "id": "answer-016",
+   "questions": [
+    "what is the brightest star",
+    "brightest star in the sky"
+   ],
+   "answer": "Apart from the Sun, Sirius is the brightest star in our sky.",
+   "ref": "sirius"
+  },
+  {
+   "id": "answer-017",
+   "questions": [
+    "what is the closest star",
+    "closest star to earth",
+    "nearest star"
+   ],
+   "answer": "The Sun is the closest star. After that comes Proxima Centauri, about 4.2 light-years away.",
+   "ref": "proxima-centauri"
+  },
+  {
+   "id": "answer-018",
+   "questions": [
+    "what is the biggest star",
+    "largest star in the universe",
+    "largest known star"
+   ],
+   "answer": "Nobody knows for sure, because giant stars have fuzzy edges and uncertain distances. VY Canis Majoris is one of the largest, about 1,400 times as wide as the Sun.",
+   "ref": "vy-canis-majoris"
+  },
+  {
+   "id": "answer-019",
+   "questions": [
+    "what is the farthest thing we have seen",
+    "most distant object"
+   ],
+   "answer": "The most distant galaxy confirmed so far is MoM-z14. We see it as it was about 280 million years after the Big Bang.",
+   "ref": "mom-z14"
+  },
+  {
+   "id": "answer-020",
+   "questions": [
+    "what is the biggest black hole",
+    "largest black hole"
+   ],
+   "answer": "TON 618 is one of the biggest known, at tens of billions of times the mass of the Sun. The exact figure is uncertain.",
+   "ref": "ton-618"
+  },
+  {
+   "id": "answer-021",
+   "questions": [
+    "what is the nearest black hole",
+    "closest black hole to earth"
+   ],
+   "answer": "The nearest known black hole is Gaia BH1, about 1,560 light-years away. It is no danger to us.",
+   "ref": "black-holes"
+  },
+  {
+   "id": "answer-022",
+   "questions": [
+    "how far away is the moon",
+    "how far is the moon"
+   ],
+   "answer": "The Moon is about 384,000 kilometres away on average. You could fit about 30 Earths in between.",
+   "ref": "moon",
+   "answerImperial": "The Moon is about 239,000 miles away on average. You could fit about 30 Earths in between."
+  },
+  {
+   "id": "answer-023",
+   "questions": [
+    "how far away is the sun",
+    "how far is the sun"
+   ],
+   "answer": "The Sun is about 150 million kilometres away. Its light takes about eight minutes to reach us.",
+   "ref": "sun",
+   "answerImperial": "The Sun is about 93 million miles away. Its light takes about eight minutes to reach us."
+  },
+  {
+   "id": "answer-024",
+   "questions": [
+    "how hot is the sun",
+    "temperature of the sun"
+   ],
+   "answer": "The Sun's surface is about 5,500 degrees Celsius. Its core is about 15 million degrees Celsius.",
+   "ref": "sun",
+   "answerImperial": "The Sun's surface is about 9,930 degrees Fahrenheit. Its core is about 27 million degrees Fahrenheit."
+  },
+  {
+   "id": "answer-025",
+   "questions": [
+    "how old is the sun"
+   ],
+   "answer": "The Sun is about 4.6 billion years old, roughly halfway through its life.",
+   "ref": "sun"
+  },
+  {
+   "id": "answer-026",
+   "questions": [
+    "how many earths fit inside the sun",
+    "how big is the sun"
+   ],
+   "answer": "The Sun is about 109 times as wide as Earth. By volume, about 1.3 million Earths would fit inside.",
+   "ref": "sun"
+  },
+  {
+   "id": "answer-027",
+   "questions": [
+    "how many earths fit in jupiter"
+   ],
+   "answer": "By volume, about 1,300 Earths would fit inside Jupiter.",
+   "ref": "jupiter"
+  },
+  {
+   "id": "answer-028",
+   "questions": [
+    "could we live on mars",
+    "can humans live on mars",
+    "can people live on mars"
+   ],
+   "answer": "Not without a lot of help. Mars has thin air with almost no oxygen, it is freezing, and it has strong radiation. People would need sealed homes and spacesuits.",
+   "ref": "mars"
+  },
+  {
+   "id": "answer-029",
+   "questions": [
+    "is there water on mars"
+   ],
+   "answer": "Yes, but nearly all of it is frozen, at the poles and under the ground. Billions of years ago Mars had rivers and lakes.",
+   "ref": "mars"
+  },
+  {
+   "id": "answer-030",
+   "questions": [
+    "is there life on europa"
+   ],
+   "answer": "We don't know. Europa probably has a salty ocean under its ice, so it is a good place to look. Europa Clipper arrives in 2030 to study it.",
+   "ref": "europa"
+  },
+  {
+   "id": "answer-031",
+   "questions": [
+    "has anyone been to mars",
+    "have humans been to mars"
+   ],
+   "answer": "No person has been to Mars yet, only robots. Two NASA rovers, Curiosity and Perseverance, are exploring it.",
+   "ref": "mars"
+  },
+  {
+   "id": "answer-032",
+   "questions": [
+    "how many people have walked on the moon",
+    "who walked on the moon"
+   ],
+   "answer": "Twelve people have walked on the Moon, all Apollo astronauts between 1969 and 1972.",
+   "ref": "moon"
+  },
+  {
+   "id": "answer-033",
+   "questions": [
+    "are we going back to the moon",
+    "when will humans go back to the moon",
+    "next moon landing"
+   ],
+   "answer": "Yes. Four astronauts flew around the Moon in April 2026. NASA is aiming for a landing in 2028 with Artemis IV, but dates often change.",
+   "ref": "artemis-4"
+  },
+  {
+   "id": "answer-034",
+   "questions": [
+    "who was the first person in space",
+    "first human in space"
+   ],
+   "answer": "Yuri Gagarin was the first person in space, on 12 April 1961.",
+   "ref": "yuri-gagarin"
+  },
+  {
+   "id": "answer-035",
+   "questions": [
+    "who was the first woman in space"
+   ],
+   "answer": "Valentina Tereshkova was the first woman in space, in June 1963.",
+   "ref": "valentina-tereshkova"
+  },
+  {
+   "id": "answer-036",
+   "questions": [
+    "who was the first person on the moon",
+    "first man on the moon"
+   ],
+   "answer": "Neil Armstrong was the first person to walk on the Moon, on 20 July 1969.",
+   "ref": "neil-armstrong"
+  },
+  {
+   "id": "answer-037",
+   "questions": [
+    "was the moon landing real",
+    "did we really go to the moon",
+    "was the moon landing faked"
+   ],
+   "answer": "Yes, it was real. Six crews landed and brought back 382 kilograms of rock, and orbiters have photographed their landing sites.",
+   "ref": "apollo-11"
+  },
+  {
+   "id": "answer-038",
+   "questions": [
+    "what is the fastest thing in the universe",
+    "fastest spacecraft"
+   ],
+   "answer": "Light is the fastest thing there is. The fastest thing people have made is the Parker Solar Probe, at about 690,000 kilometres an hour.",
+   "ref": "light-years",
+   "answerImperial": "Light is the fastest thing there is. The fastest thing people have made is the Parker Solar Probe, at about 430,000 miles an hour."
+  },
+  {
+   "id": "answer-039",
+   "questions": [
+    "where is voyager 1",
+    "how far is voyager 1",
+    "farthest spacecraft",
+    "what is the most distant spacecraft"
+   ],
+   "answer": "Voyager 1 is more than 25 billion kilometres away, about one light-day. It is the most distant thing people have ever made.",
+   "ref": "voyager-1",
+   "answerImperial": "Voyager 1 is more than 16 billion miles away, about one light-day. It is the most distant thing people have ever made."
+  },
+  {
+   "id": "answer-040",
+   "questions": [
+    "what happens if you go in space without a suit"
+   ],
+   "answer": "You would pass out in about 15 seconds, and need air and help within a minute or two. You wouldn't explode or freeze at once.",
+   "ref": "what-space-is-like"
+  },
+  {
+   "id": "answer-041",
+   "questions": [
+    "why is mars red"
+   ],
+   "answer": "Mars is red because its dust contains rust, which is iron joined with oxygen.",
+   "ref": "mars"
+  },
+  {
+   "id": "answer-042",
+   "questions": [
+    "why is neptune blue",
+    "why is uranus blue"
+   ],
+   "answer": "Uranus and Neptune look blue because methane in their air absorbs red light. Neptune looks a little bluer, because it has less haze.",
+   "ref": "neptune"
+  },
+  {
+   "id": "answer-043",
+   "questions": [
+    "why does jupiter have stripes",
+    "what are jupiter's stripes"
+   ],
+   "answer": "Jupiter's stripes are bands of cloud. Strong winds blow them in opposite directions, and rising and sinking gas gives them different colours.",
+   "ref": "jupiter"
+  },
+  {
+   "id": "answer-044",
+   "questions": [
+    "what is the red spot on jupiter",
+    "great red spot"
+   ],
+   "answer": "The Great Red Spot is a giant storm, wider than Earth. People have watched it for at least 190 years.",
+   "ref": "jupiter"
+  },
+  {
+   "id": "answer-045",
+   "questions": [
+    "what is venus made of",
+    "can you land on venus"
+   ],
+   "answer": "Venus is a rocky planet. Probes have landed there, but the heat and pressure destroyed them within about two hours.",
+   "ref": "venus"
+  },
+  {
+   "id": "answer-046",
+   "questions": [
+    "what would happen if the sun disappeared"
+   ],
+   "answer": "We wouldn't notice for about eight minutes. Then the sky would go dark, Earth would drift off in a straight line, and it would slowly freeze. It can't really happen.",
+   "ref": "sun"
+  },
+  {
+   "id": "answer-047",
+   "questions": [
+    "what would happen if the moon disappeared"
+   ],
+   "answer": "Tides would be much smaller and nights darker. Over millions of years, Earth's tilt might wobble more.",
+   "ref": "moon"
+  },
+  {
+   "id": "answer-048",
+   "questions": [
+    "what is a galaxy made of"
+   ],
+   "answer": "A galaxy is made of stars, gas, dust and dark matter, all held together by gravity.",
+   "ref": "galaxies-explained"
+  },
+  {
+   "id": "answer-049",
+   "questions": [
+    "how many stars are in the milky way",
+    "how many stars in our galaxy"
+   ],
+   "answer": "The Milky Way has at least 100 billion stars, and maybe as many as 400 billion.",
+   "ref": "milky-way"
+  },
+  {
+   "id": "answer-050",
+   "questions": [
+    "how many stars can you see"
+   ],
+   "answer": "From a really dark place you can see about 2,500 stars at one time. In a bright city, you may see only a few dozen.",
+   "ref": "finding-your-way-around-the-sky"
+  },
+  {
+   "id": "answer-051",
+   "questions": [
+    "what is that bright star",
+    "what is the bright thing in the sky",
+    "bright light next to the moon"
+   ],
+   "answer": "It may well be a planet. Venus and Jupiter are brighter than any night-time star. Point your phone at it in sky view and I can name it.",
+   "ref": "why-stars-twinkle"
+  },
+  {
+   "id": "answer-052",
+   "questions": [
+    "which planets can you see without a telescope",
+    "can you see planets with your eyes",
+    "visible planets"
+   ],
+   "answer": "You can see five planets without a telescope: Mercury, Venus, Mars, Jupiter and Saturn. Uranus is just visible from very dark places.",
+   "ref": "finding-your-way-around-the-sky"
+  },
+  {
+   "id": "answer-053",
+   "questions": [
+    "is the sun a planet",
+    "is the sun a star"
+   ],
+   "answer": "The Sun is a star, not a planet. It makes its own light.",
+   "ref": "sun"
+  },
+  {
+   "id": "answer-054",
+   "questions": [
+    "is the earth flat",
+    "is the earth round"
+   ],
+   "answer": "Earth is round, like a ball that is very slightly squashed at the poles. You can see its curved shadow on the Moon in a lunar eclipse.",
+   "ref": "earth"
+  },
+  {
+   "id": "answer-055",
+   "questions": [
+    "what are constellations",
+    "how many constellations are there"
+   ],
+   "answer": "There are 88 official constellations. Each is an area of sky, often named after a figure from a story.",
+   "ref": "finding-your-way-around-the-sky"
+  },
+  {
+   "id": "answer-056",
+   "questions": [
+    "how heavy is the earth",
+    "how much does earth weigh"
+   ],
+   "answer": "Earth's mass is about 6 trillion trillion kilograms. That is a 6 with 24 zeros.",
+   "ref": "earth"
+  },
+  {
+   "id": "answer-057",
+   "questions": [
+    "will a black hole swallow the earth"
+   ],
+   "answer": "No. The nearest known black hole is more than 1,500 light-years away, and black holes don't roam around sucking things in.",
+   "ref": "black-holes"
+  },
+  {
+   "id": "answer-058",
+   "questions": [
+    "what is the coldest place in the universe"
+   ],
+   "answer": "The Boomerang Nebula is the coldest natural place known, about minus 272 degrees Celsius, barely above absolute zero.",
+   "ref": "what-space-is-like",
+   "answerImperial": "The Boomerang Nebula is the coldest natural place known, about minus 458 degrees Fahrenheit, barely above absolute zero."
+  },
+  {
+   "id": "answer-059",
+   "questions": [
+    "how long does it take to get to mars"
+   ],
+   "answer": "About seven months with today's rockets, and the best launch chance comes about every 26 months.",
+   "ref": "interstellar-travel"
+  },
+  {
+   "id": "answer-060",
+   "questions": [
+    "how long does it take to get to the moon"
+   ],
+   "answer": "About three days for the Apollo crews. Artemis II flew past it on its sixth day.",
+   "ref": "interstellar-travel"
+  },
+  {
+   "id": "answer-061",
+   "questions": [
+    "do aliens exist"
+   ],
+   "answer": "Nobody knows. We haven't found confirmed life anywhere beyond Earth, but there are a lot of places to look.",
+   "ref": "life-in-the-universe"
+  },
+  {
+   "id": "answer-062",
+   "questions": [
+    "what is this app",
+    "what can you do",
+    "help",
+    "what can i say"
+   ],
+   "answer": "You can ask me about planets, moons, stars, missions and more. Try saying: show me Saturn, how big is Mars, take me to the Moon, or point at something and ask, what is this?"
+  },
+  {
+   "id": "answer-063",
+   "questions": [
+    "who made you",
+    "who are you"
+   ],
+   "answer": "I'm the guide in SolarLenz. I can show you around the solar system and beyond."
+  },
+  {
+   "id": "answer-064",
+   "questions": [
+    "tell me something interesting",
+    "tell me a fact",
+    "surprise me",
+    "random fact"
+   ],
+   "answer": "Here is one. Venus takes longer to spin once than it takes to go all the way around the Sun.",
+   "ref": "venus"
+  },
+  {
+   "id": "topic-nuclear-fusion",
+   "questions": [
+    "why does the sun shine",
+    "how does the sun work",
+    "what is the sun made of"
+   ],
+   "answer": "Stars shine because hydrogen in their cores is squeezed until it fuses into helium. That releases enormous energy, which slowly travels out and leaves as light.",
+   "ref": "nuclear-fusion"
+  },
+  {
+   "id": "topic-solar-activity",
+   "questions": [
+    "what causes the northern lights"
+   ],
+   "answer": "Auroras happen when charged particles from the Sun are guided by Earth's magnetic field into the upper air near the poles, where they make gases glow green, red and purple.",
+   "ref": "solar-activity"
+  },
+  {
+   "id": "topic-life-cycle-of-stars",
+   "questions": [
+    "how do stars die",
+    "what happens when a star dies",
+    "will the sun explode",
+    "when will the sun die"
+   ],
+   "answer": "Stars are born in clouds of gas, shine for millions or billions of years, and then die. Small stars like the Sun fade into white dwarfs. The heaviest ones explode and leave neutron stars or black holes.",
+   "ref": "life-cycle-of-stars"
+  },
+  {
+   "id": "topic-birth-of-stars",
+   "questions": [
+    "where do stars come from",
+    "how are stars made"
+   ],
+   "answer": "Stars are born when part of a cold cloud of gas and dust collapses under its own gravity. The middle gets hotter and denser until fusion begins.",
+   "ref": "birth-of-stars"
+  },
+  {
+   "id": "topic-black-holes",
+   "questions": [
+    "what happens if you fall into a black hole",
+    "can a black hole eat earth",
+    "will a black hole eat us"
+   ],
+   "answer": "A black hole is a place where gravity is so strong that nothing can escape, not even light. Many form when very heavy stars collapse. None is close enough to threaten Earth.",
+   "ref": "black-holes"
+  },
+  {
+   "id": "topic-supernovas",
+   "questions": [
+    "what is a supernova"
+   ],
+   "answer": "A supernova is the explosion of a star. For a few weeks it can outshine a whole galaxy, and it scatters elements that later become new stars, planets and people.",
+   "ref": "supernovas"
+  },
+  {
+   "id": "topic-why-stars-twinkle",
+   "questions": [
+    "why do stars twinkle",
+    "how to tell a planet from a star"
+   ],
+   "answer": "Stars twinkle because their light bends as it passes through moving air above us. In space, stars shine steadily. Planets usually don't twinkle, which is a handy way to tell them apart.",
+   "ref": "why-stars-twinkle"
+  },
+  {
+   "id": "topic-finding-your-way-around-the-sky",
+   "questions": [
+    "how to find the north star",
+    "how do i find constellations",
+    "which way is north"
+   ],
+   "answer": "In the north, find the Big Dipper. The two stars at the end of its bowl point to Polaris, the North Star. In the south, the Southern Cross points toward the south pole of the sky.",
+   "ref": "finding-your-way-around-the-sky"
+  },
+  {
+   "id": "topic-precession",
+   "questions": [
+    "will the north star change"
+   ],
+   "answer": "Earth wobbles like a spinning top, once every 26,000 years. That slowly changes which star is the North Star.",
+   "ref": "precession"
+  },
+  {
+   "id": "topic-day-and-night",
+   "questions": [
+    "why is there day and night",
+    "why does the sun set",
+    "why is the sky blue",
+    "why is the sky dark at night",
+    "how long is a day"
+   ],
+   "answer": "We have day and night because Earth spins once every 24 hours. When your side faces the Sun, it is day. The Sun isn't moving around us, we are turning.",
+   "ref": "day-and-night"
+  },
+  {
+   "id": "topic-seasons",
+   "questions": [
+    "why do we have seasons",
+    "what causes seasons"
+   ],
+   "answer": "We have seasons because Earth is tilted. When your half of the planet leans toward the Sun, days are longer and light is stronger, so it is summer. It is not about being closer to the Sun.",
+   "ref": "seasons"
+  },
+  {
+   "id": "topic-tides",
+   "questions": [
+    "why are there tides",
+    "how does the moon cause tides"
+   ],
+   "answer": "Tides happen because the Moon's gravity, helped by the Sun, stretches the oceans. As Earth turns, most coasts pass through two high tides a day.",
+   "ref": "tides"
+  },
+  {
+   "id": "topic-moon-phases",
+   "questions": [
+    "why does the moon change shape"
+   ],
+   "answer": "The Moon seems to change shape because we see different amounts of its sunlit half as it goes around Earth. The full cycle takes about 29 and a half days.",
+   "ref": "moon-phases"
+  },
+  {
+   "id": "topic-solar-and-lunar-eclipses",
+   "questions": [
+    "when is the next eclipse"
+   ],
+   "answer": "In a solar eclipse, the Moon passes in front of the Sun. In a lunar eclipse, the Moon moves through Earth's shadow and often turns red. The next total solar eclipse is on 2 August 2027.",
+   "ref": "solar-and-lunar-eclipses"
+  },
+  {
+   "id": "topic-greenhouse-effect",
+   "questions": [
+    "why is venus so hot"
+   ],
+   "answer": "Some gases in a planet's air let sunlight in but slow the heat from leaving. That is the greenhouse effect. It keeps Earth warm enough for life, and it makes Venus hotter than an oven.",
+   "ref": "greenhouse-effect"
+  },
+  {
+   "id": "topic-magnetic-fields",
+   "questions": [
+    "why does a compass point north"
+   ],
+   "answer": "Some worlds have a magnetic field made by moving metal or salty fluid inside them. Earth's field steers away much of the wind of particles from the Sun.",
+   "ref": "magnetic-fields"
+  },
+  {
+   "id": "topic-planetary-rings",
+   "questions": [
+    "which planets have rings",
+    "what are rings made of",
+    "why does saturn have rings"
+   ],
+   "answer": "Rings are huge numbers of small pieces of ice and rock circling a planet. Saturn's are the brightest, but Jupiter, Uranus and Neptune have rings too, and so do some small worlds.",
+   "ref": "planetary-rings"
+  },
+  {
+   "id": "topic-ice-giants",
+   "questions": [
+    "can you land on jupiter",
+    "what are the types of planets"
+   ],
+   "answer": "Our solar system has four small rocky planets, two gas giants, Jupiter and Saturn, and two ice giants, Uranus and Neptune. The giants have no solid surface to land on.",
+   "ref": "ice-giants"
+  },
+  {
+   "id": "topic-what-is-a-planet",
+   "questions": [
+    "why is pluto not a planet",
+    "is pluto a planet",
+    "how many planets are there",
+    "how many planets"
+   ],
+   "answer": "Our solar system has eight planets. A planet orbits the Sun, is round, and has cleared other objects from its path. Pluto fails the last test, so it is a dwarf planet.",
+   "ref": "what-is-a-planet"
+  },
+  {
+   "id": "topic-tidal-heating",
+   "questions": [
+    "why does io have volcanoes"
+   ],
+   "answer": "When a moon's distance from its planet keeps changing, gravity squeezes it again and again. That makes heat, enough to melt rock on Io and keep oceans liquid under ice.",
+   "ref": "tidal-heating"
+  },
+  {
+   "id": "topic-ocean-worlds",
+   "questions": [
+    "is there water in space",
+    "is there water on other planets",
+    "which moons have oceans"
+   ],
+   "answer": "Several icy moons probably hide salty oceans under their surfaces, including Europa, Enceladus and Ganymede. Together they may hold far more water than Earth.",
+   "ref": "ocean-worlds"
+  },
+  {
+   "id": "topic-life-in-the-universe",
+   "questions": [
+    "are aliens real",
+    "is there life on other planets",
+    "is there life on mars",
+    "are we alone"
+   ],
+   "answer": "We don't know yet. Nobody has found confirmed life beyond Earth, but scientists are looking on Mars, on icy moons, and in the air of planets around other stars.",
+   "ref": "life-in-the-universe"
+  },
+  {
+   "id": "topic-search-for-intelligent-life",
+   "questions": [
+    "where is everybody"
+   ],
+   "answer": "Astronomers have listened for signals from other civilisations since 1960. So far, none has been confirmed.",
+   "ref": "search-for-intelligent-life"
+  },
+  {
+   "id": "topic-ingredients-of-life",
+   "questions": [
+    "where do elements come from",
+    "are we made of stardust",
+    "where does gold come from"
+   ],
+   "answer": "Most of the atoms in your body, apart from hydrogen, were made inside stars. When those stars died, they spread the atoms through space. You really are made of stardust.",
+   "ref": "ingredients-of-life"
+  },
+  {
+   "id": "topic-habitable-zone",
+   "questions": [
+    "which planets could support life",
+    "could we live on another planet"
+   ],
+   "answer": "The habitable zone is the range of distances from a star where a planet could have liquid water on its surface. It is not too hot and not too cold.",
+   "ref": "habitable-zone"
+  },
+  {
+   "id": "topic-finding-exoplanets",
+   "questions": [
+    "how many exoplanets are there",
+    "how do we find exoplanets"
+   ],
+   "answer": "Exoplanets are planets around other stars. As of December 2026, 6,488 have been confirmed. Most were found when they passed in front of their star and dimmed its light.",
+   "ref": "finding-exoplanets"
+  },
+  {
+   "id": "topic-near-earth-objects",
+   "questions": [
+    "will an asteroid hit earth",
+    "is an asteroid going to hit earth",
+    "will an asteroid hit us",
+    "what killed the dinosaurs"
+   ],
+   "answer": "Many asteroids come near Earth, and astronomers track them. No known large asteroid is on course to hit us in the next hundred years.",
+   "ref": "near-earth-objects"
+  },
+  {
+   "id": "topic-planetary-defense",
+   "questions": [
+    "how do we stop an asteroid"
+   ],
+   "answer": "In 2022, NASA proved that we can push an asteroid. The DART spacecraft hit Dimorphos and changed its orbit by about half an hour.",
+   "ref": "planetary-defense"
+  },
+  {
+   "id": "topic-meteors-and-meteorites",
+   "questions": [
+    "what is a shooting star"
+   ],
+   "answer": "A shooting star is not a star. It is a bit of space dust or rock burning up as it hits our air. If a piece lands on the ground, it is called a meteorite.",
+   "ref": "meteors-and-meteorites"
+  },
+  {
+   "id": "topic-comets-explained",
+   "questions": [
+    "what is a comet"
+   ],
+   "answer": "A comet is a ball of ice, dust and rock. When it nears the Sun, the ice turns to gas and makes a glowing cloud and tails millions of kilometres long.",
+   "ref": "comets-explained"
+  },
+  {
+   "id": "topic-interstellar-visitors",
+   "questions": [
+    "is 3i atlas an alien"
+   ],
+   "answer": "Three objects from other star systems have been seen passing through ours: ʻOumuamua in 2017, Borisov in 2019 and 3I/ATLAS in 2025. All of them can be explained as natural.",
+   "ref": "interstellar-visitors"
+  },
+  {
+   "id": "topic-birth-of-the-solar-system",
+   "questions": [
+    "how did the solar system form",
+    "how was earth made",
+    "how old is the solar system",
+    "how old is the earth",
+    "where did earth come from"
+   ],
+   "answer": "The solar system formed about 4.6 billion years ago from a spinning cloud of gas and dust. The Sun formed in the middle, and the planets grew from the leftover disc.",
+   "ref": "birth-of-the-solar-system"
+  },
+  {
+   "id": "topic-gravity",
+   "questions": [
+    "what is gravity",
+    "why do planets orbit",
+    "why don't planets fall into the sun",
+    "why do things fall",
+    "how much would i weigh",
+    "why do astronauts float"
+   ],
+   "answer": "Gravity is the pull between things that have mass. It keeps your feet on the ground, the Moon around Earth, and the planets around the Sun.",
+   "ref": "gravity"
+  },
+  {
+   "id": "topic-relativity",
+   "questions": [
+    "does time slow down in space",
+    "can we time travel"
+   ],
+   "answer": "Einstein showed that space and time are linked. Moving fast or being in strong gravity makes time run slower. The clocks on GPS satellites have to be corrected for it every day.",
+   "ref": "relativity"
+  },
+  {
+   "id": "topic-light-years",
+   "questions": [
+    "what is a light year",
+    "how fast is light",
+    "can we travel faster than light"
+   ],
+   "answer": "A light-year is a distance, not a time. It is how far light travels in one year, about 9.5 trillion kilometres. Light moves at almost 300,000 kilometres every second.",
+   "ref": "light-years"
+  },
+  {
+   "id": "topic-measuring-distances",
+   "questions": [
+    "how do we know how far stars are",
+    "how do we measure distance in space"
+   ],
+   "answer": "For near stars, astronomers measure how they shift as Earth goes around the Sun. That is called parallax. For farther ones, they compare how bright certain stars and explosions look with how bright they really are.",
+   "ref": "measuring-distances"
+  },
+  {
+   "id": "topic-nebulas-explained",
+   "questions": [
+    "what is a nebula",
+    "why are nebulas colorful",
+    "are nebula colors real"
+   ],
+   "answer": "A nebula is a cloud of gas and dust in space. Some are places where stars are born, and others are left behind when stars die.",
+   "ref": "nebulas-explained"
+  },
+  {
+   "id": "topic-galaxies-explained",
+   "questions": [
+    "what is a galaxy",
+    "how many galaxies are there",
+    "will andromeda hit us",
+    "how many stars are there"
+   ],
+   "answer": "A galaxy is a huge collection of stars, gas, dust and dark matter held together by gravity. There are at least hundreds of billions of them.",
+   "ref": "galaxies-explained"
+  },
+  {
+   "id": "topic-dark-matter",
+   "questions": [
+    "what is dark matter"
+   ],
+   "answer": "Dark matter is invisible stuff that we notice only through its gravity. There is about five times as much of it as ordinary matter, and nobody knows yet what it is.",
+   "ref": "dark-matter"
+  },
+  {
+   "id": "topic-dark-energy",
+   "questions": [
+    "what is dark energy",
+    "is the universe expanding faster"
+   ],
+   "answer": "Dark energy is the name for whatever is making the universe expand faster and faster. It makes up about 68 percent of the universe, and we don't know what it is.",
+   "ref": "dark-energy"
+  },
+  {
+   "id": "topic-big-bang",
+   "questions": [
+    "how did the universe begin",
+    "how did the universe start",
+    "how old is the universe",
+    "what was before the big bang",
+    "what came before the big bang"
+   ],
+   "answer": "The Big Bang is how our universe began, about 13.8 billion years ago. Everything was incredibly hot and close together, and space has been expanding ever since.",
+   "ref": "big-bang"
+  },
+  {
+   "id": "topic-redshift-and-expansion",
+   "questions": [
+    "what is the universe expanding into",
+    "does the universe have an edge"
+   ],
+   "answer": "The universe is expanding, so distant galaxies move away from us. Their light gets stretched and looks redder, which is called redshift. Space isn't expanding into anything that we know of.",
+   "ref": "redshift-and-expansion"
+  },
+  {
+   "id": "topic-fate-of-the-universe",
+   "questions": [
+    "how will the universe end",
+    "will the universe end"
+   ],
+   "answer": "Nobody is sure how the universe will end. The leading idea is that it will keep expanding and slowly grow cold and dark, trillions of years from now.",
+   "ref": "fate-of-the-universe"
+  },
+  {
+   "id": "topic-what-space-is-like",
+   "questions": [
+    "is there sound in space",
+    "can you hear in space",
+    "how cold is space",
+    "where does space begin",
+    "why is space black",
+    "is space cold",
+    "what happens without a spacesuit",
+    "what does space smell like"
+   ],
+   "answer": "Space is almost empty, very dark and silent, because there is no air to carry sound. By the most common rule, it begins about 100 kilometres above your head.",
+   "ref": "what-space-is-like"
+  },
+  {
+   "id": "topic-living-in-space",
+   "questions": [
+    "how do astronauts sleep",
+    "how do astronauts go to the toilet",
+    "what do astronauts eat",
+    "how do astronauts eat",
+    "how do i become an astronaut"
+   ],
+   "answer": "Astronauts live on space stations where everything floats. They sleep in bags fixed to the wall, exercise about two hours a day, and use a toilet that works with suction.",
+   "ref": "living-in-space"
+  },
+  {
+   "id": "topic-rockets-and-orbits",
+   "questions": [
+    "how do rockets work",
+    "how fast do rockets go"
+   ],
+   "answer": "A rocket throws hot gas out of the back, and that pushes it forward. To stay in orbit near Earth, it must reach about 28,000 kilometres an hour.",
+   "ref": "rockets-and-orbits"
+  },
+  {
+   "id": "topic-telescopes",
+   "questions": [
+    "how do telescopes work",
+    "why put telescopes in space"
+   ],
+   "answer": "A telescope gathers light with a big lens or mirror, so you can see faint and distant things. Some collect light that our eyes can't see, such as radio waves, infrared and X-rays.",
+   "ref": "telescopes"
+  },
+  {
+   "id": "topic-space-junk",
+   "questions": [
+    "how many satellites are there",
+    "what is a satellite"
+   ],
+   "answer": "Space junk is old rockets, broken satellites and bits of metal circling Earth. Tens of thousands of pieces are tracked, because even a small one can do damage.",
+   "ref": "space-junk"
+  },
+  {
+   "id": "topic-interstellar-travel",
+   "questions": [
+    "how long would it take to get to another star",
+    "how long to get to alpha centauri",
+    "can we go to another star",
+    "how long does it take to get to mars",
+    "how long does it take to get to the moon",
+    "how long to get to pluto"
+   ],
+   "answer": "The stars are very far away. At Voyager 1's speed, reaching the nearest one would take more than 70,000 years. For comparison, the Moon takes about three days and Mars about seven months.",
+   "ref": "interstellar-travel"
+  },
+  {
+   "id": "topic-size-of-space",
+   "questions": [
+    "how big is the universe",
+    "how big is space",
+    "how big is the solar system",
+    "how many earths fit in the sun"
+   ],
+   "answer": "Space is mostly emptiness. If the Sun were a basketball, Earth would be a small bead about 26 metres away, and the nearest star would be another ball about 7,000 kilometres off.",
+   "ref": "size-of-space"
+  }
+ ]
+}

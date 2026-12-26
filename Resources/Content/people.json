@@ -1,0 +1,651 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "aristarchus",
+   "name": "Aristarchus of Samos",
+   "born": -310,
+   "died": -230,
+   "field": "Astronomer",
+   "summary": "A Greek astronomer who suggested, about 1,800 years before Copernicus, that Earth goes around the Sun.",
+   "related": [
+    "sun"
+   ],
+   "spoken": "Aristarchus of Samos: A Greek astronomer who suggested, about 1,800 years before Copernicus, that Earth goes around the Sun.",
+   "approximate": true
+  },
+  {
+   "id": "ptolemy",
+   "name": "Claudius Ptolemy",
+   "born": 100,
+   "died": 170,
+   "field": "Astronomer",
+   "summary": "He wrote a guide to the sky in Alexandria that people used for 1,400 years. It put Earth at the centre.",
+   "related": [
+    "earth"
+   ],
+   "spoken": "Claudius Ptolemy: He wrote a guide to the sky in Alexandria that people used for 1,400 years. It put Earth at the centre.",
+   "approximate": true
+  },
+  {
+   "id": "hypatia",
+   "name": "Hypatia",
+   "born": 360,
+   "died": 415,
+   "field": "Mathematician",
+   "summary": "A scholar in Alexandria who taught mathematics and astronomy.",
+   "related": [],
+   "spoken": "Hypatia: A scholar in Alexandria who taught mathematics and astronomy.",
+   "approximate": true
+  },
+  {
+   "id": "zhang-heng",
+   "name": "Zhang Heng",
+   "born": 78,
+   "died": 139,
+   "field": "Astronomer and inventor",
+   "summary": "A Chinese astronomer who mapped about 2,500 stars and built a water-powered model of the sky.",
+   "related": [],
+   "spoken": "Zhang Heng: A Chinese astronomer who mapped about 2,500 stars and built a water-powered model of the sky.",
+   "approximate": true
+  },
+  {
+   "id": "aryabhata",
+   "name": "Aryabhata",
+   "born": 476,
+   "died": 550,
+   "field": "Mathematician and astronomer",
+   "summary": "An Indian astronomer who taught that Earth spins and explained eclipses by shadows.",
+   "related": [
+    "solar-and-lunar-eclipses",
+    "day-and-night"
+   ],
+   "spoken": "Aryabhata: An Indian astronomer who taught that Earth spins and explained eclipses by shadows.",
+   "approximate": true
+  },
+  {
+   "id": "al-sufi",
+   "name": "Abd al-Rahman al-Sufi",
+   "born": 903,
+   "died": 986,
+   "field": "Astronomer",
+   "summary": "A Persian astronomer whose Book of Fixed Stars has the first known record of the Andromeda Galaxy.",
+   "related": [
+    "andromeda-galaxy"
+   ],
+   "spoken": "Abd al-Rahman al-Sufi: A Persian astronomer whose Book of Fixed Stars has the first known record of the Andromeda Galaxy."
+  },
+  {
+   "id": "nicolaus-copernicus",
+   "name": "Nicolaus Copernicus",
+   "born": 1473,
+   "died": 1543,
+   "field": "Astronomer",
+   "summary": "He published the idea that the planets go around the Sun, which changed how we see our place in space.",
+   "related": [
+    "sun"
+   ],
+   "spoken": "Nicolaus Copernicus: He published the idea that the planets go around the Sun, which changed how we see our place in space."
+  },
+  {
+   "id": "tycho-brahe",
+   "name": "Tycho Brahe",
+   "born": 1546,
+   "died": 1601,
+   "field": "Astronomer",
+   "summary": "He made the most exact sky measurements before telescopes, and saw a supernova in 1572.",
+   "related": [
+    "supernovas"
+   ],
+   "spoken": "Tycho Brahe: He made the most exact sky measurements before telescopes, and saw a supernova in 1572."
+  },
+  {
+   "id": "galileo-galilei",
+   "name": "Galileo Galilei",
+   "born": 1564,
+   "died": 1642,
+   "field": "Astronomer",
+   "summary": "He turned a telescope to the sky and found Jupiter's four big moons, the phases of Venus, and mountains on the Moon.",
+   "related": [
+    "jupiter",
+    "io",
+    "europa",
+    "ganymede",
+    "callisto",
+    "telescopes"
+   ],
+   "spoken": "Galileo Galilei: He turned a telescope to the sky and found Jupiter's four big moons, the phases of Venus, and mountains on the Moon."
+  },
+  {
+   "id": "johannes-kepler",
+   "name": "Johannes Kepler",
+   "born": 1571,
+   "died": 1630,
+   "field": "Astronomer",
+   "summary": "He showed that planets move in ovals called ellipses, and faster when they are nearer to the Sun.",
+   "related": [
+    "mars",
+    "gravity"
+   ],
+   "spoken": "Johannes Kepler: He showed that planets move in ovals called ellipses, and faster when they are nearer to the Sun."
+  },
+  {
+   "id": "giovanni-cassini",
+   "name": "Giovanni Cassini",
+   "born": 1625,
+   "died": 1712,
+   "field": "Astronomer",
+   "summary": "He discovered four moons of Saturn and the wide gap in its rings that carries his name.",
+   "related": [
+    "saturn",
+    "iapetus",
+    "rhea"
+   ],
+   "spoken": "Giovanni Cassini: He discovered four moons of Saturn and the wide gap in its rings that carries his name."
+  },
+  {
+   "id": "christiaan-huygens",
+   "name": "Christiaan Huygens",
+   "born": 1629,
+   "died": 1695,
+   "field": "Astronomer",
+   "summary": "He discovered Titan and worked out that Saturn has a ring.",
+   "related": [
+    "titan",
+    "saturn"
+   ],
+   "spoken": "Christiaan Huygens: He discovered Titan and worked out that Saturn has a ring."
+  },
+  {
+   "id": "isaac-newton",
+   "name": "Isaac Newton",
+   "born": 1643,
+   "died": 1727,
+   "field": "Physicist",
+   "summary": "He explained that the same gravity makes apples fall and keeps the Moon in orbit. He also built a new kind of telescope.",
+   "related": [
+    "gravity",
+    "telescopes"
+   ],
+   "spoken": "Isaac Newton: He explained that the same gravity makes apples fall and keeps the Moon in orbit. He also built a new kind of telescope."
+  },
+  {
+   "id": "edmond-halley",
+   "name": "Edmond Halley",
+   "born": 1656,
+   "died": 1742,
+   "field": "Astronomer",
+   "summary": "He worked out that a comet returns about every 76 years. It came back as he predicted, after his death.",
+   "related": [
+    "halley"
+   ],
+   "spoken": "Edmond Halley: He worked out that a comet returns about every 76 years. It came back as he predicted, after his death."
+  },
+  {
+   "id": "william-herschel",
+   "name": "William Herschel",
+   "born": 1738,
+   "died": 1822,
+   "field": "Astronomer",
+   "summary": "A musician who built his own telescopes and discovered Uranus in 1781.",
+   "related": [
+    "uranus",
+    "titania",
+    "oberon",
+    "mimas",
+    "enceladus"
+   ],
+   "spoken": "William Herschel: A musician who built his own telescopes and discovered Uranus in 1781."
+  },
+  {
+   "id": "caroline-herschel",
+   "name": "Caroline Herschel",
+   "born": 1750,
+   "died": 1848,
+   "field": "Astronomer",
+   "summary": "She discovered eight comets and was one of the first women to be paid as a scientist.",
+   "related": [
+    "comets-explained"
+   ],
+   "spoken": "Caroline Herschel: She discovered eight comets and was one of the first women to be paid as a scientist."
+  },
+  {
+   "id": "maria-mitchell",
+   "name": "Maria Mitchell",
+   "born": 1818,
+   "died": 1889,
+   "field": "Astronomer",
+   "summary": "She discovered a comet in 1847 and became the first female professional astronomer in the United States.",
+   "related": [
+    "comets-explained"
+   ],
+   "spoken": "Maria Mitchell: She discovered a comet in 1847 and became the first female professional astronomer in the United States."
+  },
+  {
+   "id": "konstantin-tsiolkovsky",
+   "name": "Konstantin Tsiolkovsky",
+   "born": 1857,
+   "died": 1935,
+   "field": "Rocket pioneer",
+   "summary": "A Russian teacher who worked out the mathematics of rocket flight long before anyone reached space.",
+   "related": [
+    "rockets-and-orbits"
+   ],
+   "spoken": "Konstantin Tsiolkovsky: A Russian teacher who worked out the mathematics of rocket flight long before anyone reached space."
+  },
+  {
+   "id": "annie-jump-cannon",
+   "name": "Annie Jump Cannon",
+   "born": 1863,
+   "died": 1941,
+   "field": "Astronomer",
+   "summary": "She sorted about 350,000 stars by hand and shaped the star types that we still use.",
+   "related": [
+    "nuclear-fusion"
+   ],
+   "spoken": "Annie Jump Cannon: She sorted about 350,000 stars by hand and shaped the star types that we still use."
+  },
+  {
+   "id": "henrietta-leavitt",
+   "name": "Henrietta Swan Leavitt",
+   "born": 1868,
+   "died": 1921,
+   "field": "Astronomer",
+   "summary": "She found that some pulsing stars reveal their true brightness, which let others measure the distance to galaxies.",
+   "related": [
+    "small-magellanic-cloud",
+    "measuring-distances"
+   ],
+   "spoken": "Henrietta Swan Leavitt: She found that some pulsing stars reveal their true brightness, which let others measure the distance to galaxies."
+  },
+  {
+   "id": "albert-einstein",
+   "name": "Albert Einstein",
+   "born": 1879,
+   "died": 1955,
+   "field": "Physicist",
+   "summary": "He showed that gravity is the bending of space and time, and that matter and energy are two forms of the same thing.",
+   "related": [
+    "relativity",
+    "black-holes"
+   ],
+   "spoken": "Albert Einstein: He showed that gravity is the bending of space and time, and that matter and energy are two forms of the same thing."
+  },
+  {
+   "id": "robert-goddard",
+   "name": "Robert Goddard",
+   "born": 1882,
+   "died": 1945,
+   "field": "Rocket pioneer",
+   "summary": "He launched the first liquid-fuel rocket in 1926. It flew for about two and a half seconds.",
+   "related": [
+    "rockets-and-orbits"
+   ],
+   "spoken": "Robert Goddard: He launched the first liquid-fuel rocket in 1926. It flew for about two and a half seconds."
+  },
+  {
+   "id": "edwin-hubble",
+   "name": "Edwin Hubble",
+   "born": 1889,
+   "died": 1953,
+   "field": "Astronomer",
+   "summary": "He proved that other galaxies exist outside our own, and that they are moving apart.",
+   "related": [
+    "andromeda-galaxy",
+    "redshift-and-expansion",
+    "hubble"
+   ],
+   "spoken": "Edwin Hubble: He proved that other galaxies exist outside our own, and that they are moving apart."
+  },
+  {
+   "id": "georges-lemaitre",
+   "name": "Georges Lemaître",
+   "born": 1894,
+   "died": 1966,
+   "field": "Physicist and priest",
+   "summary": "He proposed that the universe is expanding from a tiny hot beginning, the idea now called the Big Bang.",
+   "related": [
+    "big-bang"
+   ],
+   "spoken": "Georges Lemaître: He proposed that the universe is expanding from a tiny hot beginning, the idea now called the Big Bang."
+  },
+  {
+   "id": "fritz-zwicky",
+   "name": "Fritz Zwicky",
+   "born": 1898,
+   "died": 1974,
+   "field": "Astronomer",
+   "summary": "He noticed in 1933 that galaxy clusters hold far more matter than we can see.",
+   "related": [
+    "dark-matter",
+    "coma-cluster"
+   ],
+   "spoken": "Fritz Zwicky: He noticed in 1933 that galaxy clusters hold far more matter than we can see."
+  },
+  {
+   "id": "jan-oort",
+   "name": "Jan Oort",
+   "born": 1900,
+   "died": 1992,
+   "field": "Astronomer",
+   "summary": "He showed that our galaxy spins and suggested that a far cloud of comets surrounds the Sun.",
+   "related": [
+    "oort-cloud",
+    "milky-way"
+   ],
+   "spoken": "Jan Oort: He showed that our galaxy spins and suggested that a far cloud of comets surrounds the Sun."
+  },
+  {
+   "id": "cecilia-payne-gaposchkin",
+   "name": "Cecilia Payne-Gaposchkin",
+   "born": 1900,
+   "died": 1979,
+   "field": "Astronomer",
+   "summary": "She discovered in 1925 that stars are made mostly of hydrogen and helium.",
+   "related": [
+    "sun",
+    "nuclear-fusion"
+   ],
+   "spoken": "Cecilia Payne-Gaposchkin: She discovered in 1925 that stars are made mostly of hydrogen and helium."
+  },
+  {
+   "id": "gerard-kuiper",
+   "name": "Gerard Kuiper",
+   "born": 1905,
+   "died": 1973,
+   "field": "Astronomer",
+   "summary": "He discovered Miranda and Nereid and helped choose Moon landing sites. The Kuiper Belt is named after him.",
+   "related": [
+    "kuiper-belt",
+    "miranda",
+    "nereid"
+   ],
+   "spoken": "Gerard Kuiper: He discovered Miranda and Nereid and helped choose Moon landing sites. The Kuiper Belt is named after him."
+  },
+  {
+   "id": "clyde-tombaugh",
+   "name": "Clyde Tombaugh",
+   "born": 1906,
+   "died": 1997,
+   "field": "Astronomer",
+   "summary": "A farm boy who built his own telescopes and discovered Pluto in 1930.",
+   "related": [
+    "pluto"
+   ],
+   "spoken": "Clyde Tombaugh: A farm boy who built his own telescopes and discovered Pluto in 1930."
+  },
+  {
+   "id": "sergei-korolev",
+   "name": "Sergei Korolev",
+   "born": 1907,
+   "died": 1966,
+   "field": "Rocket engineer",
+   "summary": "He led the Soviet programme that launched Sputnik and Yuri Gagarin. His name was kept secret until he died.",
+   "related": [
+    "sputnik-1",
+    "vostok-1"
+   ],
+   "spoken": "Sergei Korolev: He led the Soviet programme that launched Sputnik and Yuri Gagarin. His name was kept secret until he died."
+  },
+  {
+   "id": "subrahmanyan-chandrasekhar",
+   "name": "Subrahmanyan Chandrasekhar",
+   "born": 1910,
+   "died": 1995,
+   "field": "Physicist",
+   "summary": "He worked out how heavy a white dwarf can be before it collapses.",
+   "related": [
+    "white-dwarfs"
+   ],
+   "spoken": "Subrahmanyan Chandrasekhar: He worked out how heavy a white dwarf can be before it collapses."
+  },
+  {
+   "id": "katherine-johnson",
+   "name": "Katherine Johnson",
+   "born": 1918,
+   "died": 2020,
+   "field": "Mathematician",
+   "summary": "She calculated flight paths for early NASA missions, including John Glenn's orbit and Apollo 11.",
+   "related": [
+    "apollo-11"
+   ],
+   "spoken": "Katherine Johnson: She calculated flight paths for early NASA missions, including John Glenn's orbit and Apollo 11."
+  },
+  {
+   "id": "nancy-grace-roman",
+   "name": "Nancy Grace Roman",
+   "born": 1925,
+   "died": 2018,
+   "field": "Astronomer",
+   "summary": "NASA's first chief of astronomy. She is known as the mother of the Hubble telescope.",
+   "related": [
+    "hubble",
+    "nancy-grace-roman-telescope"
+   ],
+   "spoken": "Nancy Grace Roman: NASA's first chief of astronomy. She is known as the mother of the Hubble telescope."
+  },
+  {
+   "id": "vera-rubin",
+   "name": "Vera Rubin",
+   "born": 1928,
+   "died": 2016,
+   "field": "Astronomer",
+   "summary": "Her study of spinning galaxies gave strong evidence for dark matter.",
+   "related": [
+    "dark-matter",
+    "vera-rubin-observatory"
+   ],
+   "spoken": "Vera Rubin: Her study of spinning galaxies gave strong evidence for dark matter."
+  },
+  {
+   "id": "neil-armstrong",
+   "name": "Neil Armstrong",
+   "born": 1930,
+   "died": 2012,
+   "field": "Astronaut",
+   "summary": "The first person to walk on the Moon.",
+   "related": [
+    "apollo-11",
+    "moon"
+   ],
+   "spoken": "Neil Armstrong: The first person to walk on the Moon."
+  },
+  {
+   "id": "buzz-aldrin",
+   "name": "Buzz Aldrin",
+   "born": 1930,
+   "field": "Astronaut",
+   "summary": "The second person to walk on the Moon.",
+   "related": [
+    "apollo-11",
+    "moon"
+   ],
+   "spoken": "Buzz Aldrin: The second person to walk on the Moon."
+  },
+  {
+   "id": "michael-collins",
+   "name": "Michael Collins",
+   "born": 1930,
+   "died": 2021,
+   "field": "Astronaut",
+   "summary": "He flew Apollo 11's command module around the Moon, alone, while his crewmates walked on it.",
+   "related": [
+    "apollo-11"
+   ],
+   "spoken": "Michael Collins: He flew Apollo 11's command module around the Moon, alone, while his crewmates walked on it."
+  },
+  {
+   "id": "frank-drake",
+   "name": "Frank Drake",
+   "born": 1930,
+   "died": 2022,
+   "field": "Astronomer",
+   "summary": "He made the first modern search for alien radio signals and wrote the Drake equation.",
+   "related": [
+    "search-for-intelligent-life"
+   ],
+   "spoken": "Frank Drake: He made the first modern search for alien radio signals and wrote the Drake equation."
+  },
+  {
+   "id": "yuri-gagarin",
+   "name": "Yuri Gagarin",
+   "born": 1934,
+   "died": 1968,
+   "field": "Cosmonaut",
+   "summary": "The first person in space, on 12 April 1961.",
+   "related": [
+    "vostok-1"
+   ],
+   "spoken": "Yuri Gagarin: The first person in space, on 12 April 1961."
+  },
+  {
+   "id": "carl-sagan",
+   "name": "Carl Sagan",
+   "born": 1934,
+   "died": 1996,
+   "field": "Astronomer",
+   "summary": "He shared the wonder of space with millions through the series Cosmos, and helped create Voyager's golden record.",
+   "related": [
+    "voyager-1",
+    "ingredients-of-life"
+   ],
+   "spoken": "Carl Sagan: He shared the wonder of space with millions through the series Cosmos, and helped create Voyager's golden record."
+  },
+  {
+   "id": "alexei-leonov",
+   "name": "Alexei Leonov",
+   "born": 1934,
+   "died": 2019,
+   "field": "Cosmonaut",
+   "summary": "He made the first spacewalk in 1965. His suit puffed up so much that he had trouble getting back in.",
+   "related": [
+    "living-in-space"
+   ],
+   "spoken": "Alexei Leonov: He made the first spacewalk in 1965. His suit puffed up so much that he had trouble getting back in."
+  },
+  {
+   "id": "margaret-hamilton",
+   "name": "Margaret Hamilton",
+   "born": 1936,
+   "field": "Software engineer",
+   "summary": "She led the team that wrote the flight software for Apollo.",
+   "related": [
+    "apollo-11"
+   ],
+   "spoken": "Margaret Hamilton: She led the team that wrote the flight software for Apollo."
+  },
+  {
+   "id": "valentina-tereshkova",
+   "name": "Valentina Tereshkova",
+   "born": 1937,
+   "field": "Cosmonaut",
+   "summary": "The first woman in space, in June 1963. She is still the only woman to have flown solo.",
+   "related": [
+    "living-in-space"
+   ],
+   "spoken": "Valentina Tereshkova: The first woman in space, in June 1963. She is still the only woman to have flown solo."
+  },
+  {
+   "id": "stephen-hawking",
+   "name": "Stephen Hawking",
+   "born": 1942,
+   "died": 2018,
+   "field": "Physicist",
+   "summary": "He showed that black holes should slowly give off energy, and wrote A Brief History of Time.",
+   "related": [
+    "black-holes"
+   ],
+   "spoken": "Stephen Hawking: He showed that black holes should slowly give off energy, and wrote A Brief History of Time."
+  },
+  {
+   "id": "jocelyn-bell-burnell",
+   "name": "Jocelyn Bell Burnell",
+   "born": 1943,
+   "field": "Astronomer",
+   "summary": "She discovered pulsars as a student in 1967.",
+   "related": [
+    "psr-b1919-21",
+    "neutron-stars"
+   ],
+   "spoken": "Jocelyn Bell Burnell: She discovered pulsars as a student in 1967."
+  },
+  {
+   "id": "jill-tarter",
+   "name": "Jill Tarter",
+   "born": 1944,
+   "field": "Astronomer",
+   "summary": "She led searches for intelligent life for decades and inspired the main character in the film Contact.",
+   "related": [
+    "search-for-intelligent-life"
+   ],
+   "spoken": "Jill Tarter: She led searches for intelligent life for decades and inspired the main character in the film Contact."
+  },
+  {
+   "id": "sally-ride",
+   "name": "Sally Ride",
+   "born": 1951,
+   "died": 2012,
+   "field": "Astronaut and physicist",
+   "summary": "The first American woman in space, in 1983.",
+   "related": [
+    "living-in-space"
+   ],
+   "spoken": "Sally Ride: The first American woman in space, in 1983."
+  },
+  {
+   "id": "mae-jemison",
+   "name": "Mae Jemison",
+   "born": 1956,
+   "field": "Astronaut and doctor",
+   "summary": "The first Black woman in space, in 1992.",
+   "related": [
+    "living-in-space"
+   ],
+   "spoken": "Mae Jemison: The first Black woman in space, in 1992."
+  },
+  {
+   "id": "yang-liwei",
+   "name": "Yang Liwei",
+   "born": 1965,
+   "field": "Astronaut",
+   "summary": "The first person sent into space by China, in 2003.",
+   "related": [
+    "tiangong"
+   ],
+   "spoken": "Yang Liwei: The first person sent into space by China, in 2003."
+  },
+  {
+   "id": "andrea-ghez",
+   "name": "Andrea Ghez",
+   "born": 1965,
+   "field": "Astronomer",
+   "summary": "She tracked stars around the centre of our galaxy to reveal its giant black hole, and shared the 2020 Nobel Prize.",
+   "related": [
+    "sagittarius-a-star"
+   ],
+   "spoken": "Andrea Ghez: She tracked stars around the centre of our galaxy to reveal its giant black hole, and shared the 2020 Nobel Prize."
+  },
+  {
+   "id": "christina-koch",
+   "name": "Christina Koch",
+   "born": 1979,
+   "field": "Astronaut",
+   "summary": "The first woman to fly around the Moon, on Artemis II in 2026.",
+   "related": [
+    "artemis-2"
+   ],
+   "spoken": "Christina Koch: The first woman to fly around the Moon, on Artemis II in 2026."
+  },
+  {
+   "id": "victor-glover",
+   "name": "Victor Glover",
+   "born": 1976,
+   "field": "Astronaut",
+   "summary": "The first Black astronaut to fly around the Moon, on Artemis II in 2026.",
+   "related": [
+    "artemis-2"
+   ],
+   "spoken": "Victor Glover: The first Black astronaut to fly around the Moon, on Artemis II in 2026."
+  }
+ ]
+}

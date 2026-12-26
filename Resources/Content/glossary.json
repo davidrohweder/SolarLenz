@@ -1,0 +1,881 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "term-albedo",
+   "term": "Albedo",
+   "definition": "How much light a surface reflects. Fresh snow has a high albedo and coal has a low one."
+  },
+  {
+   "id": "term-aphelion",
+   "term": "Aphelion",
+   "definition": "The point in an orbit that is farthest from the Sun."
+  },
+  {
+   "id": "term-asteroid",
+   "term": "Asteroid",
+   "definition": "A rocky or metallic body, smaller than a planet, that orbits the Sun.",
+   "related": [
+    "asteroid-belt"
+   ]
+  },
+  {
+   "id": "term-asterism",
+   "term": "Asterism",
+   "definition": "A pattern of stars that is not an official constellation, such as the Big Dipper."
+  },
+  {
+   "id": "term-astronomical-unit",
+   "term": "Astronomical unit",
+   "definition": "The average distance from Earth to the Sun, about 150 million kilometres."
+  },
+  {
+   "id": "term-atmosphere",
+   "term": "Atmosphere",
+   "definition": "The layer of gas around a planet, moon or star."
+  },
+  {
+   "id": "term-aurora",
+   "term": "Aurora",
+   "definition": "Glowing lights in the sky made when particles from the Sun hit the upper air.",
+   "related": [
+    "solar-activity"
+   ]
+  },
+  {
+   "id": "term-axis",
+   "term": "Axis",
+   "definition": "The imaginary line that a planet spins around."
+  },
+  {
+   "id": "term-barycentre",
+   "term": "Barycentre",
+   "definition": "The balance point that two bodies orbit around."
+  },
+  {
+   "id": "term-big-bang",
+   "term": "Big Bang",
+   "definition": "The hot, dense beginning of our universe, about 13.8 billion years ago.",
+   "related": [
+    "big-bang"
+   ]
+  },
+  {
+   "id": "term-binary-star",
+   "term": "Binary star",
+   "definition": "Two stars that orbit each other.",
+   "related": [
+    "double-stars"
+   ]
+  },
+  {
+   "id": "term-biosignature",
+   "term": "Biosignature",
+   "definition": "A sign that might have been made by living things.",
+   "related": [
+    "life-in-the-universe"
+   ]
+  },
+  {
+   "id": "term-black-hole",
+   "term": "Black hole",
+   "definition": "A place where gravity is so strong that not even light can escape.",
+   "related": [
+    "black-holes"
+   ]
+  },
+  {
+   "id": "term-brown-dwarf",
+   "term": "Brown dwarf",
+   "definition": "An object too big to be a planet and too small to be a star.",
+   "related": [
+    "brown-dwarfs"
+   ]
+  },
+  {
+   "id": "term-centaur",
+   "term": "Centaur",
+   "definition": "An icy body that orbits among the giant planets.",
+   "related": [
+    "chariklo"
+   ]
+  },
+  {
+   "id": "term-cepheid",
+   "term": "Cepheid",
+   "definition": "A pulsing star whose rhythm reveals its true brightness.",
+   "related": [
+    "variable-stars"
+   ]
+  },
+  {
+   "id": "term-coma",
+   "term": "Coma",
+   "definition": "The cloud of gas and dust around the solid part of a comet.",
+   "related": [
+    "comets-explained"
+   ]
+  },
+  {
+   "id": "term-comet",
+   "term": "Comet",
+   "definition": "A ball of ice, dust and rock that grows a tail near the Sun.",
+   "related": [
+    "comets-explained"
+   ]
+  },
+  {
+   "id": "term-constellation",
+   "term": "Constellation",
+   "definition": "One of 88 official areas of the sky, often named after a figure.",
+   "related": [
+    "finding-your-way-around-the-sky"
+   ]
+  },
+  {
+   "id": "term-convection",
+   "term": "Convection",
+   "definition": "Movement in which hot material rises and cool material sinks."
+  },
+  {
+   "id": "term-core",
+   "term": "Core",
+   "definition": "The central part of a planet, moon or star."
+  },
+  {
+   "id": "term-corona",
+   "term": "Corona",
+   "definition": "The Sun's thin, very hot outer atmosphere.",
+   "related": [
+    "sun"
+   ]
+  },
+  {
+   "id": "term-cosmic-rays",
+   "term": "Cosmic rays",
+   "definition": "Fast particles that travel through space."
+  },
+  {
+   "id": "term-cosmology",
+   "term": "Cosmology",
+   "definition": "The study of the universe as a whole."
+  },
+  {
+   "id": "term-crater",
+   "term": "Crater",
+   "definition": "A bowl-shaped hollow, usually made by an impact."
+  },
+  {
+   "id": "term-crust",
+   "term": "Crust",
+   "definition": "The solid outer shell of a rocky or icy world."
+  },
+  {
+   "id": "term-cryovolcano",
+   "term": "Cryovolcano",
+   "definition": "A volcano that erupts water, ammonia or other icy material.",
+   "related": [
+    "volcanoes-in-space"
+   ]
+  },
+  {
+   "id": "term-dark-energy",
+   "term": "Dark energy",
+   "definition": "Whatever is making the universe expand faster and faster.",
+   "related": [
+    "dark-energy"
+   ]
+  },
+  {
+   "id": "term-dark-matter",
+   "term": "Dark matter",
+   "definition": "Invisible matter that we notice through its gravity.",
+   "related": [
+    "dark-matter"
+   ]
+  },
+  {
+   "id": "term-density",
+   "term": "Density",
+   "definition": "How much mass is packed into a space."
+  },
+  {
+   "id": "term-dwarf-planet",
+   "term": "Dwarf planet",
+   "definition": "A round world that orbits the Sun but shares its orbit zone with other bodies.",
+   "related": [
+    "what-is-a-planet"
+   ]
+  },
+  {
+   "id": "term-eccentricity",
+   "term": "Eccentricity",
+   "definition": "How stretched an orbit is. Zero is a perfect circle."
+  },
+  {
+   "id": "term-eclipse",
+   "term": "Eclipse",
+   "definition": "When one body blocks the light of another.",
+   "related": [
+    "solar-and-lunar-eclipses"
+   ]
+  },
+  {
+   "id": "term-ecliptic",
+   "term": "Ecliptic",
+   "definition": "The path that the Sun seems to follow across the sky, and the plane of Earth's orbit."
+  },
+  {
+   "id": "term-ellipse",
+   "term": "Ellipse",
+   "definition": "An oval shape. Planets move in ellipses."
+  },
+  {
+   "id": "term-equinox",
+   "term": "Equinox",
+   "definition": "One of two days a year when day and night are almost equal.",
+   "related": [
+    "seasons"
+   ]
+  },
+  {
+   "id": "term-escape-velocity",
+   "term": "Escape velocity",
+   "definition": "The speed needed to break free from a body's gravity.",
+   "related": [
+    "rockets-and-orbits"
+   ]
+  },
+  {
+   "id": "term-event-horizon",
+   "term": "Event horizon",
+   "definition": "The edge of a black hole, from which nothing can return.",
+   "related": [
+    "black-holes"
+   ]
+  },
+  {
+   "id": "term-exomoon",
+   "term": "Exomoon",
+   "definition": "A moon of a planet outside our solar system. None is confirmed yet."
+  },
+  {
+   "id": "term-exoplanet",
+   "term": "Exoplanet",
+   "definition": "A planet outside our solar system.",
+   "related": [
+    "finding-exoplanets"
+   ]
+  },
+  {
+   "id": "term-galaxy",
+   "term": "Galaxy",
+   "definition": "A huge group of stars, gas, dust and dark matter held together by gravity.",
+   "related": [
+    "galaxies-explained"
+   ]
+  },
+  {
+   "id": "term-gas-giant",
+   "term": "Gas giant",
+   "definition": "A giant planet made mostly of hydrogen and helium.",
+   "related": [
+    "ice-giants"
+   ]
+  },
+  {
+   "id": "term-globular-cluster",
+   "term": "Globular cluster",
+   "definition": "A tight ball of up to millions of old stars.",
+   "related": [
+    "star-clusters-explained"
+   ]
+  },
+  {
+   "id": "term-gravitational-lensing",
+   "term": "Gravitational lensing",
+   "definition": "The bending of light by gravity, which can magnify distant objects."
+  },
+  {
+   "id": "term-gravitational-wave",
+   "term": "Gravitational wave",
+   "definition": "A ripple in space made by massive objects moving.",
+   "related": [
+    "gravitational-waves"
+   ]
+  },
+  {
+   "id": "term-gravity",
+   "term": "Gravity",
+   "definition": "The pull between things that have mass.",
+   "related": [
+    "gravity"
+   ]
+  },
+  {
+   "id": "term-gravity-assist",
+   "term": "Gravity assist",
+   "definition": "Using a planet's gravity to change a spacecraft's speed or path.",
+   "related": [
+    "rockets-and-orbits"
+   ]
+  },
+  {
+   "id": "term-greenhouse-effect",
+   "term": "Greenhouse effect",
+   "definition": "Warming caused by gases that slow heat from leaving a planet.",
+   "related": [
+    "greenhouse-effect"
+   ]
+  },
+  {
+   "id": "term-habitable-zone",
+   "term": "Habitable zone",
+   "definition": "The distances from a star where water could be liquid on a planet's surface.",
+   "related": [
+    "habitable-zone"
+   ]
+  },
+  {
+   "id": "term-heliopause",
+   "term": "Heliopause",
+   "definition": "The boundary where the Sun's wind meets the gas between the stars.",
+   "related": [
+    "heliosphere"
+   ]
+  },
+  {
+   "id": "term-hydrostatic-equilibrium",
+   "term": "Hydrostatic equilibrium",
+   "definition": "The balance that makes large bodies round."
+  },
+  {
+   "id": "term-ice-giant",
+   "term": "Ice giant",
+   "definition": "A giant planet with a lot of water, ammonia and methane, such as Uranus.",
+   "related": [
+    "ice-giants"
+   ]
+  },
+  {
+   "id": "term-inclination",
+   "term": "Inclination",
+   "definition": "How much an orbit is tilted."
+  },
+  {
+   "id": "term-infrared",
+   "term": "Infrared",
+   "definition": "Light with waves too long for our eyes to see, which we can feel as heat.",
+   "related": [
+    "telescopes"
+   ]
+  },
+  {
+   "id": "term-interstellar",
+   "term": "Interstellar",
+   "definition": "Between the stars.",
+   "related": [
+    "interstellar-visitors"
+   ]
+  },
+  {
+   "id": "term-ion",
+   "term": "Ion",
+   "definition": "An atom that has gained or lost electrons."
+  },
+  {
+   "id": "term-kelvin",
+   "term": "Kelvin",
+   "definition": "A temperature scale that starts at absolute zero. Zero kelvin is minus 273.15 degrees Celsius."
+  },
+  {
+   "id": "term-kuiper-belt",
+   "term": "Kuiper Belt",
+   "definition": "A ring of icy bodies beyond Neptune.",
+   "related": [
+    "kuiper-belt"
+   ]
+  },
+  {
+   "id": "term-lagrange-point",
+   "term": "Lagrange point",
+   "definition": "A place where a small object can stay in step with two larger ones.",
+   "related": [
+    "gravity"
+   ]
+  },
+  {
+   "id": "term-libration",
+   "term": "Libration",
+   "definition": "A slight rocking that lets us see a little more than half of the Moon.",
+   "related": [
+    "moon-phases"
+   ]
+  },
+  {
+   "id": "term-light-year",
+   "term": "Light-year",
+   "definition": "The distance that light travels in one year, about 9.5 trillion kilometres.",
+   "related": [
+    "light-years"
+   ]
+  },
+  {
+   "id": "term-luminosity",
+   "term": "Luminosity",
+   "definition": "The total light that a star gives out each second."
+  },
+  {
+   "id": "term-magnetar",
+   "term": "Magnetar",
+   "definition": "A neutron star with an extremely strong magnetic field.",
+   "related": [
+    "neutron-stars"
+   ]
+  },
+  {
+   "id": "term-magnetosphere",
+   "term": "Magnetosphere",
+   "definition": "The region controlled by a planet's magnetic field.",
+   "related": [
+    "magnetic-fields"
+   ]
+  },
+  {
+   "id": "term-magnitude",
+   "term": "Magnitude",
+   "definition": "A scale of brightness. Smaller and negative numbers are brighter."
+  },
+  {
+   "id": "term-main-sequence",
+   "term": "Main sequence",
+   "definition": "The long, steady stage of a star's life when it fuses hydrogen.",
+   "related": [
+    "life-cycle-of-stars"
+   ]
+  },
+  {
+   "id": "term-mantle",
+   "term": "Mantle",
+   "definition": "The layer between a world's core and its crust."
+  },
+  {
+   "id": "term-mare",
+   "term": "Mare",
+   "definition": "A dark plain of old lava on the Moon. The plural is maria.",
+   "related": [
+    "moon"
+   ]
+  },
+  {
+   "id": "term-meteor",
+   "term": "Meteor",
+   "definition": "A streak of light made by space dust burning up in our air.",
+   "related": [
+    "meteors-and-meteorites"
+   ]
+  },
+  {
+   "id": "term-meteorite",
+   "term": "Meteorite",
+   "definition": "A space rock that has landed on the ground.",
+   "related": [
+    "meteors-and-meteorites"
+   ]
+  },
+  {
+   "id": "term-meteoroid",
+   "term": "Meteoroid",
+   "definition": "A small piece of rock or dust travelling in space.",
+   "related": [
+    "meteors-and-meteorites"
+   ]
+  },
+  {
+   "id": "term-microgravity",
+   "term": "Microgravity",
+   "definition": "The floating condition felt while falling around Earth.",
+   "related": [
+    "living-in-space"
+   ]
+  },
+  {
+   "id": "term-moon",
+   "term": "Moon",
+   "definition": "A natural object that orbits a planet or smaller body."
+  },
+  {
+   "id": "term-nebula",
+   "term": "Nebula",
+   "definition": "A cloud of gas and dust in space.",
+   "related": [
+    "nebulas-explained"
+   ]
+  },
+  {
+   "id": "term-neutrino",
+   "term": "Neutrino",
+   "definition": "A tiny particle that passes through almost everything."
+  },
+  {
+   "id": "term-neutron-star",
+   "term": "Neutron star",
+   "definition": "The tiny, crushed core of an exploded star.",
+   "related": [
+    "neutron-stars"
+   ]
+  },
+  {
+   "id": "term-nova",
+   "term": "Nova",
+   "definition": "A sudden flare on a white dwarf that is taking gas from a partner star.",
+   "related": [
+    "t-coronae-borealis"
+   ]
+  },
+  {
+   "id": "term-nuclear-fusion",
+   "term": "Nuclear fusion",
+   "definition": "Joining small atomic nuclei into bigger ones, which powers stars.",
+   "related": [
+    "nuclear-fusion"
+   ]
+  },
+  {
+   "id": "term-oort-cloud",
+   "term": "Oort Cloud",
+   "definition": "A far shell of icy bodies thought to surround the solar system.",
+   "related": [
+    "oort-cloud"
+   ]
+  },
+  {
+   "id": "term-open-cluster",
+   "term": "Open cluster",
+   "definition": "A loose group of young stars born together.",
+   "related": [
+    "star-clusters-explained"
+   ]
+  },
+  {
+   "id": "term-orbit",
+   "term": "Orbit",
+   "definition": "The path that one object follows around another.",
+   "related": [
+    "gravity"
+   ]
+  },
+  {
+   "id": "term-parallax",
+   "term": "Parallax",
+   "definition": "The apparent shift of an object when you look from two places.",
+   "related": [
+    "measuring-distances"
+   ]
+  },
+  {
+   "id": "term-parsec",
+   "term": "Parsec",
+   "definition": "A distance of about 3.26 light-years.",
+   "related": [
+    "light-years"
+   ]
+  },
+  {
+   "id": "term-penumbra",
+   "term": "Penumbra",
+   "definition": "The lighter, outer part of a shadow."
+  },
+  {
+   "id": "term-perihelion",
+   "term": "Perihelion",
+   "definition": "The point in an orbit that is closest to the Sun."
+  },
+  {
+   "id": "term-photosphere",
+   "term": "Photosphere",
+   "definition": "The bright visible surface of the Sun.",
+   "related": [
+    "sun"
+   ]
+  },
+  {
+   "id": "term-planet",
+   "term": "Planet",
+   "definition": "A round body that orbits a star and has cleared its path.",
+   "related": [
+    "what-is-a-planet"
+   ]
+  },
+  {
+   "id": "term-planetary-nebula",
+   "term": "Planetary nebula",
+   "definition": "A shell of gas thrown off by a dying star. It has nothing to do with planets.",
+   "related": [
+    "nebulas-explained"
+   ]
+  },
+  {
+   "id": "term-plasma",
+   "term": "Plasma",
+   "definition": "A gas so hot that its atoms have split into charged particles."
+  },
+  {
+   "id": "term-precession",
+   "term": "Precession",
+   "definition": "The slow wobble of a spinning body's axis.",
+   "related": [
+    "precession"
+   ]
+  },
+  {
+   "id": "term-prograde",
+   "term": "Prograde",
+   "definition": "Moving in the usual direction, the same way that the Sun spins."
+  },
+  {
+   "id": "term-protostar",
+   "term": "Protostar",
+   "definition": "A star that is still forming.",
+   "related": [
+    "birth-of-stars"
+   ]
+  },
+  {
+   "id": "term-pulsar",
+   "term": "Pulsar",
+   "definition": "A spinning neutron star whose beams sweep past us.",
+   "related": [
+    "neutron-stars"
+   ]
+  },
+  {
+   "id": "term-quasar",
+   "term": "Quasar",
+   "definition": "The very bright centre of a distant galaxy, powered by a black hole.",
+   "related": [
+    "quasars"
+   ]
+  },
+  {
+   "id": "term-radiation",
+   "term": "Radiation",
+   "definition": "Energy that travels as waves or particles."
+  },
+  {
+   "id": "term-red-dwarf",
+   "term": "Red dwarf",
+   "definition": "A small, cool, long-lived star.",
+   "related": [
+    "red-dwarfs"
+   ]
+  },
+  {
+   "id": "term-red-giant",
+   "term": "Red giant",
+   "definition": "An old star that has swollen and cooled at the surface.",
+   "related": [
+    "life-cycle-of-stars"
+   ]
+  },
+  {
+   "id": "term-redshift",
+   "term": "Redshift",
+   "definition": "The stretching of light toward red as distant galaxies move away.",
+   "related": [
+    "redshift-and-expansion"
+   ]
+  },
+  {
+   "id": "term-regolith",
+   "term": "Regolith",
+   "definition": "Loose dust and broken rock on a world's surface."
+  },
+  {
+   "id": "term-resonance",
+   "term": "Resonance",
+   "definition": "A regular pattern in which orbits line up in whole-number steps."
+  },
+  {
+   "id": "term-retrograde",
+   "term": "Retrograde",
+   "definition": "Moving backward compared with the usual direction."
+  },
+  {
+   "id": "term-roche-limit",
+   "term": "Roche limit",
+   "definition": "The distance inside which tides can pull a loose moon apart.",
+   "related": [
+    "planetary-rings"
+   ]
+  },
+  {
+   "id": "term-rover",
+   "term": "Rover",
+   "definition": "A robot that drives on another world."
+  },
+  {
+   "id": "term-satellite",
+   "term": "Satellite",
+   "definition": "Anything that orbits a larger body. It can be natural or made by people.",
+   "related": [
+    "space-junk"
+   ]
+  },
+  {
+   "id": "term-shield-volcano",
+   "term": "Shield volcano",
+   "definition": "A wide, gently sloping volcano built by runny lava."
+  },
+  {
+   "id": "term-sidereal",
+   "term": "Sidereal",
+   "definition": "Measured against the stars and not the Sun."
+  },
+  {
+   "id": "term-singularity",
+   "term": "Singularity",
+   "definition": "The point where our equations for a black hole break down.",
+   "related": [
+    "black-holes"
+   ]
+  },
+  {
+   "id": "term-sol",
+   "term": "Sol",
+   "definition": "One day on Mars, 24 hours and 40 minutes.",
+   "related": [
+    "mars"
+   ]
+  },
+  {
+   "id": "term-solar-flare",
+   "term": "Solar flare",
+   "definition": "A sudden burst of energy on the Sun.",
+   "related": [
+    "solar-activity"
+   ]
+  },
+  {
+   "id": "term-solar-wind",
+   "term": "Solar wind",
+   "definition": "A stream of particles flowing out from the Sun.",
+   "related": [
+    "heliosphere"
+   ]
+  },
+  {
+   "id": "term-solstice",
+   "term": "Solstice",
+   "definition": "The longest or shortest day of the year.",
+   "related": [
+    "seasons"
+   ]
+  },
+  {
+   "id": "term-spectrum",
+   "term": "Spectrum",
+   "definition": "Light spread out into its colours, which reveals what things are made of."
+  },
+  {
+   "id": "term-spacetime",
+   "term": "Spacetime",
+   "definition": "Space and time treated as one thing that gravity can bend.",
+   "related": [
+    "relativity"
+   ]
+  },
+  {
+   "id": "term-star",
+   "term": "Star",
+   "definition": "A ball of hot gas that shines through nuclear fusion.",
+   "related": [
+    "nuclear-fusion"
+   ]
+  },
+  {
+   "id": "term-sunspot",
+   "term": "Sunspot",
+   "definition": "A cooler, darker patch on the Sun.",
+   "related": [
+    "solar-activity"
+   ]
+  },
+  {
+   "id": "term-supernova",
+   "term": "Supernova",
+   "definition": "The explosion of a star.",
+   "related": [
+    "supernovas"
+   ]
+  },
+  {
+   "id": "term-synodic",
+   "term": "Synodic",
+   "definition": "Measured from one line-up with the Sun to the next."
+  },
+  {
+   "id": "term-terminator",
+   "term": "Terminator",
+   "definition": "The line between day and night on a world."
+  },
+  {
+   "id": "term-tidal-heating",
+   "term": "Tidal heating",
+   "definition": "Heat made when gravity keeps squeezing a world.",
+   "related": [
+    "tidal-heating"
+   ]
+  },
+  {
+   "id": "term-tidal-locking",
+   "term": "Tidal locking",
+   "definition": "When a body always shows the same face to its partner.",
+   "related": [
+    "moon"
+   ]
+  },
+  {
+   "id": "term-transit",
+   "term": "Transit",
+   "definition": "When a smaller body crosses in front of a larger one.",
+   "related": [
+    "finding-exoplanets"
+   ]
+  },
+  {
+   "id": "term-trojan",
+   "term": "Trojan",
+   "definition": "An asteroid that shares a planet's orbit.",
+   "related": [
+    "jupiter-trojans"
+   ]
+  },
+  {
+   "id": "term-umbra",
+   "term": "Umbra",
+   "definition": "The dark inner part of a shadow, or of a sunspot.",
+   "related": [
+    "solar-and-lunar-eclipses"
+   ]
+  },
+  {
+   "id": "term-white-dwarf",
+   "term": "White dwarf",
+   "definition": "The small, hot remains of a star like the Sun.",
+   "related": [
+    "white-dwarfs"
+   ]
+  },
+  {
+   "id": "term-zenith",
+   "term": "Zenith",
+   "definition": "The point in the sky directly above you."
+  },
+  {
+   "id": "term-zodiac",
+   "term": "Zodiac",
+   "definition": "The band of constellations that the Sun seems to pass through in a year."
+  }
+ ]
+}

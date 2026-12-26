@@ -1,0 +1,24 @@
+# name|launch arguments, one screen a line
+map|-skipIntro -quiet
+inner|-skipIntro -quiet -link solarlenz://scale/0
+stars|-skipIntro -quiet -link solarlenz://scale/2
+galaxy|-skipIntro -quiet -link solarlenz://scale/3
+universe|-skipIntro -quiet -link solarlenz://scale/4
+saturnmap|-skipIntro -quiet -link solarlenz://map/saturn
+flat|-skipIntro -quiet -link solarlenz://flat
+earth|-skipIntro -quiet -late -link solarlenz://world/earth
+saturn|-skipIntro -quiet -late -link solarlenz://world/saturn
+lens|-skipIntro -quiet -link solarlenz://lens/jupiter
+learn|-skipIntro -quiet -link solarlenz://tab/learn
+journey|-skipIntro -quiet -link solarlenz://journey/moon-adventure
+atlas|-skipIntro -quiet -link solarlenz://tab/atlas
+search|-skipIntro -quiet -link solarlenz://tab/search
+answer|-skipIntro -quiet -ask how_big_is_saturn
+table|-skipIntro -quiet -room -link solarlenz://room/tabletop
+oneworld|-skipIntro -quiet -room -link solarlenz://room/oneWorld
+walk|-skipIntro -quiet -room -link solarlenz://room/scaleWalk
+sky|-skipIntro -quiet -room -link solarlenz://room/sky
+sun|-skipIntro -quiet -late -link solarlenz://world/sun
+pushed|-skipIntro -quiet -then solarlenz://world/saturn
+page|-skipIntro -quiet -link solarlenz://tab/atlas -then solarlenz://world/earth
+mars|-skipIntro -quiet -link solarlenz://lens/mars
