@@ -60,7 +60,7 @@ struct LensView: View {
                     }
                     .pickerStyle(.segmented)
                     HStack(spacing: Theme.Space.s) {
-                        Toggle("Whole world", isOn: $isWhole.animation(Theme.tap)).toggleStyle(.button).buttonStyle(.bordered).disabled(isGround)
+                        Toggle(isOn: $isWhole.animation(Theme.tap)) { Text("Whole").fixedSize() }.toggleStyle(.button).buttonStyle(.bordered).disabled(isGround).accessibilityLabel("Show the whole world")
                         Spacer()
                         tool("arrow.left", "Turn left") { control.send(.turn(-0.5)) }
                         tool("arrow.right", "Turn right") { control.send(.turn(0.5)) }
@@ -79,6 +79,6 @@ struct LensView: View {
         .onAppear { if !layers.contains(explorer.lensLayer), let l = layers.first { explorer.lensLayer = l } else if layers.isEmpty { isGround = hasGround } }
     }
     private func tool(_ symbol: String, _ label: String, _ act: @escaping () -> Void) -> some View {
-        Button(action: act) { Image(systemName: symbol).frame(width: 24, height: 24) }.buttonStyle(.bordered).accessibilityLabel(label)
+        Button(action: act) { Image(systemName: symbol).frame(width: 18, height: 24) }.buttonStyle(.bordered).accessibilityLabel(label)
     }
 }

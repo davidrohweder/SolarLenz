@@ -12,11 +12,13 @@ for spec in "$@"; do
   name="${spec%%|*}"; args="${spec#*|}"
   echo "$(date +%T) $name"
   limit 20 xcrun simctl terminate "$udid" "edu.psu.djr6005.-D-SolarSystem" >/dev/null 2>&1
+  began=$(date +%s)
   limit 40 xcrun simctl launch --stdout=/tmp/$name.log --stderr=/tmp/$name.err "$udid" "edu.psu.djr6005.-D-SolarSystem" $args >/dev/null || echo "LAUNCH FAILED $name"
+  echo "launch took $(( $(date +%s) - began )) s"
   sleep "${SHOT_WAIT:-6}"
   limit 30 xcrun simctl io "$udid" screenshot "shots/$name.png" >/dev/null 2>&1
+  xcrun simctl spawn "$udid" launchctl list 2>/dev/null | grep -q "djr6005" || { echo "NOT RUNNING $name"; tail -5 /tmp/$name.err; sleep 3; python3 tools/crash.py; }
   sips -s format jpeg -s formatOptions 62 --resampleWidth "${SHOT_WIDTH:-440}" "shots/$name.png" --out "shots/$name.jpg" >/dev/null
   echo "SHOT-BEGIN $name"; base64 -b 20000 -i "shots/$name.jpg"; echo "SHOT-END $name"
 done
-limit 40 xcrun simctl spawn "$udid" log show --last 5m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | tail -60
-ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -i solarlenz
+limit 40 xcrun simctl spawn "$udid" log show --last 5m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | cut -c1-300 | tail -70

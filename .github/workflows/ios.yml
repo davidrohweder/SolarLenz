@@ -30,6 +30,7 @@ jobs:
           xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
             -only-testing:SolarLenzTests -parallel-testing-enabled NO > test.log 2>&1 || FAILED=1
           grep -E "^VOICE|error:|Executed|Test Case.*(failed)" test.log | sort -u | cut -c1-600 | head -90
+          [ -z "$FAILED" ] || { python3 tools/crash.py; tail -15 test.log | cut -c1-400; }
           exit ${FAILED:-0}
       - name: Screens
         if: startsWith(matrix.part, 'screens')
@@ -42,4 +43,5 @@ jobs:
           xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
             -only-testing:SolarLenzUITests -parallel-testing-enabled NO > ui.log 2>&1 || FAILED=1
           grep -E "^AUDIT|error:|Executed|Test Case.*(failed|passed)" ui.log | sort -u | cut -c1-500 | head -90
+          python3 tools/crash.py
           exit ${FAILED:-0}
