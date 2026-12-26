@@ -1,0 +1,647 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "event-001",
+   "year": -13800000000,
+   "title": "The Big Bang",
+   "text": "Space, time and matter begin to expand from a hot, dense state.",
+   "related": [
+    "big-bang"
+   ]
+  },
+  {
+   "id": "event-002",
+   "year": -13500000000,
+   "title": "First galaxies",
+   "text": "The first stars and galaxies light up the dark.",
+   "related": [
+    "mom-z14"
+   ]
+  },
+  {
+   "id": "event-003",
+   "year": -4600000000,
+   "title": "The solar system forms",
+   "text": "A cloud of gas and dust collapses to make the Sun and planets.",
+   "related": [
+    "birth-of-the-solar-system"
+   ]
+  },
+  {
+   "id": "event-004",
+   "year": -4500000000,
+   "title": "The Moon forms",
+   "text": "A giant impact with the young Earth throws out the material that becomes the Moon.",
+   "related": [
+    "moon"
+   ]
+  },
+  {
+   "id": "event-005",
+   "year": -66000000,
+   "title": "The dinosaur-killing asteroid",
+   "text": "An asteroid about 10 kilometres wide strikes near today's Mexico.",
+   "related": [
+    "near-earth-objects"
+   ]
+  },
+  {
+   "id": "event-006",
+   "year": -270,
+   "title": "Earth circles the Sun, says Aristarchus",
+   "text": "A Greek astronomer suggests that the Sun is at the centre. The date is approximate.",
+   "related": [
+    "aristarchus"
+   ]
+  },
+  {
+   "id": "event-007",
+   "year": 964,
+   "title": "Andromeda written down",
+   "text": "Al-Sufi describes the Andromeda Galaxy as a small cloud.",
+   "related": [
+    "al-sufi"
+   ]
+  },
+  {
+   "id": "event-008",
+   "year": 1054,
+   "date": "1054-07-04",
+   "title": "A star explodes",
+   "text": "Chinese astronomers record the supernova that made the Crab Nebula.",
+   "related": [
+    "crab-nebula"
+   ]
+  },
+  {
+   "id": "event-009",
+   "year": 1543,
+   "title": "Copernicus publishes",
+   "text": "His book places the Sun at the centre of the planets.",
+   "related": [
+    "nicolaus-copernicus"
+   ]
+  },
+  {
+   "id": "event-010",
+   "year": 1609,
+   "title": "The telescope turns to the sky",
+   "text": "Galileo begins to study the Moon and planets.",
+   "related": [
+    "galileo-galilei"
+   ]
+  },
+  {
+   "id": "event-011",
+   "year": 1610,
+   "date": "1610-01-07",
+   "title": "Jupiter's moons",
+   "text": "Galileo sees small lights that circle Jupiter.",
+   "related": [
+    "jupiter"
+   ]
+  },
+  {
+   "id": "event-012",
+   "year": 1655,
+   "date": "1655-03-25",
+   "title": "Titan discovered",
+   "text": "Christiaan Huygens finds Saturn's largest moon.",
+   "related": [
+    "titan"
+   ]
+  },
+  {
+   "id": "event-013",
+   "year": 1687,
+   "title": "Newton explains gravity",
+   "text": "His Principia describes gravity and motion.",
+   "related": [
+    "isaac-newton"
+   ]
+  },
+  {
+   "id": "event-014",
+   "year": 1781,
+   "date": "1781-03-13",
+   "title": "Uranus discovered",
+   "text": "William Herschel finds the first planet unknown to the ancients.",
+   "related": [
+    "uranus"
+   ]
+  },
+  {
+   "id": "event-015",
+   "year": 1801,
+   "date": "1801-01-01",
+   "title": "Ceres discovered",
+   "text": "Giuseppe Piazzi finds the first asteroid.",
+   "related": [
+    "ceres"
+   ]
+  },
+  {
+   "id": "event-016",
+   "year": 1838,
+   "title": "First distance to a star",
+   "text": "Friedrich Bessel measures how far away 61 Cygni is.",
+   "related": [
+    "61-cygni"
+   ]
+  },
+  {
+   "id": "event-017",
+   "year": 1846,
+   "date": "1846-09-23",
+   "title": "Neptune discovered",
+   "text": "Found where mathematics said that it would be.",
+   "related": [
+    "neptune"
+   ]
+  },
+  {
+   "id": "event-018",
+   "year": 1912,
+   "title": "A cosmic measuring stick",
+   "text": "Henrietta Leavitt publishes the pattern that lets us measure galaxies.",
+   "related": [
+    "henrietta-leavitt"
+   ]
+  },
+  {
+   "id": "event-019",
+   "year": 1915,
+   "title": "General relativity",
+   "text": "Einstein describes gravity as curved space and time.",
+   "related": [
+    "relativity"
+   ]
+  },
+  {
+   "id": "event-020",
+   "year": 1924,
+   "title": "Other galaxies exist",
+   "text": "Edwin Hubble shows that Andromeda lies outside the Milky Way.",
+   "related": [
+    "andromeda-galaxy"
+   ]
+  },
+  {
+   "id": "event-021",
+   "year": 1926,
+   "date": "1926-03-16",
+   "title": "First liquid-fuel rocket",
+   "text": "Robert Goddard's rocket flies for about two and a half seconds.",
+   "related": [
+    "robert-goddard"
+   ]
+  },
+  {
+   "id": "event-022",
+   "year": 1929,
+   "title": "The universe is expanding",
+   "text": "Hubble shows that distant galaxies are moving away.",
+   "related": [
+    "redshift-and-expansion"
+   ]
+  },
+  {
+   "id": "event-023",
+   "year": 1930,
+   "date": "1930-02-18",
+   "title": "Pluto discovered",
+   "text": "Clyde Tombaugh spots a moving dot.",
+   "related": [
+    "pluto"
+   ]
+  },
+  {
+   "id": "event-024",
+   "year": 1957,
+   "date": "1957-10-04",
+   "title": "Sputnik",
+   "text": "The first artificial satellite reaches orbit.",
+   "related": [
+    "sputnik-1"
+   ]
+  },
+  {
+   "id": "event-025",
+   "year": 1961,
+   "date": "1961-04-12",
+   "title": "First person in space",
+   "text": "Yuri Gagarin circles Earth.",
+   "related": [
+    "vostok-1"
+   ]
+  },
+  {
+   "id": "event-026",
+   "year": 1963,
+   "date": "1963-06-16",
+   "title": "First woman in space",
+   "text": "Valentina Tereshkova orbits Earth 48 times.",
+   "related": [
+    "valentina-tereshkova"
+   ]
+  },
+  {
+   "id": "event-027",
+   "year": 1964,
+   "title": "The oldest light",
+   "text": "Penzias and Wilson pick up the afterglow of the Big Bang.",
+   "related": [
+    "cosmic-microwave-background"
+   ]
+  },
+  {
+   "id": "event-028",
+   "year": 1965,
+   "date": "1965-03-18",
+   "title": "First spacewalk",
+   "text": "Alexei Leonov floats outside for 12 minutes.",
+   "related": [
+    "alexei-leonov"
+   ]
+  },
+  {
+   "id": "event-029",
+   "year": 1967,
+   "date": "1967-11-28",
+   "title": "Pulsars found",
+   "text": "Jocelyn Bell Burnell notices a regular signal.",
+   "related": [
+    "psr-b1919-21"
+   ]
+  },
+  {
+   "id": "event-030",
+   "year": 1968,
+   "date": "1968-12-24",
+   "title": "Earthrise",
+   "text": "Apollo 8 sees Earth rise over the Moon.",
+   "related": [
+    "apollo-8"
+   ]
+  },
+  {
+   "id": "event-031",
+   "year": 1969,
+   "date": "1969-07-20",
+   "title": "First Moon landing",
+   "text": "Armstrong and Aldrin walk on the Moon.",
+   "related": [
+    "apollo-11"
+   ]
+  },
+  {
+   "id": "event-032",
+   "year": 1970,
+   "date": "1970-12-15",
+   "title": "First landing on another planet",
+   "text": "Venera 7 reaches the surface of Venus.",
+   "related": [
+    "venera"
+   ]
+  },
+  {
+   "id": "event-033",
+   "year": 1971,
+   "date": "1971-04-19",
+   "title": "First space station",
+   "text": "The Soviet Union launches Salyut 1.",
+   "related": [
+    "living-in-space"
+   ]
+  },
+  {
+   "id": "event-034",
+   "year": 1972,
+   "date": "1972-12-14",
+   "title": "Last footprints",
+   "text": "Apollo 17 leaves the Moon.",
+   "related": [
+    "apollo-17"
+   ]
+  },
+  {
+   "id": "event-035",
+   "year": 1977,
+   "date": "1977-09-05",
+   "title": "Voyager 1 sets off",
+   "text": "It is now the most distant spacecraft.",
+   "related": [
+    "voyager-1"
+   ]
+  },
+  {
+   "id": "event-036",
+   "year": 1979,
+   "date": "1979-03-08",
+   "title": "Volcanoes on Io",
+   "text": "Voyager 1 images show the first active volcano beyond Earth.",
+   "related": [
+    "io"
+   ]
+  },
+  {
+   "id": "event-037",
+   "year": 1986,
+   "date": "1986-01-24",
+   "title": "A visit to Uranus",
+   "text": "Voyager 2 flies past.",
+   "related": [
+    "uranus"
+   ]
+  },
+  {
+   "id": "event-038",
+   "year": 1987,
+   "date": "1987-02-24",
+   "title": "A nearby supernova",
+   "text": "A star explodes in the Large Magellanic Cloud.",
+   "related": [
+    "supernovas"
+   ]
+  },
+  {
+   "id": "event-039",
+   "year": 1989,
+   "date": "1989-08-25",
+   "title": "A visit to Neptune",
+   "text": "Voyager 2 passes Neptune and Triton.",
+   "related": [
+    "neptune"
+   ]
+  },
+  {
+   "id": "event-040",
+   "year": 1990,
+   "date": "1990-04-24",
+   "title": "Hubble launched",
+   "text": "A great telescope reaches orbit.",
+   "related": [
+    "hubble"
+   ]
+  },
+  {
+   "id": "event-041",
+   "year": 1992,
+   "title": "First planets beyond the Sun",
+   "text": "Two planets are confirmed around a pulsar.",
+   "related": [
+    "psr-b1257-12-c"
+   ]
+  },
+  {
+   "id": "event-042",
+   "year": 1994,
+   "date": "1994-07-16",
+   "title": "Comet hits Jupiter",
+   "text": "Pieces of Shoemaker-Levy 9 begin to strike.",
+   "related": [
+    "shoemaker-levy-9"
+   ]
+  },
+  {
+   "id": "event-043",
+   "year": 1995,
+   "date": "1995-10-06",
+   "title": "A planet around a Sun-like star",
+   "text": "51 Pegasi b is announced.",
+   "related": [
+    "51-pegasi-b"
+   ]
+  },
+  {
+   "id": "event-044",
+   "year": 1998,
+   "title": "The universe speeds up",
+   "text": "Distant supernovas reveal dark energy.",
+   "related": [
+    "dark-energy"
+   ]
+  },
+  {
+   "id": "event-045",
+   "year": 2000,
+   "date": "2000-11-02",
+   "title": "People move into the space station",
+   "text": "The first crew arrives, and people have lived there ever since.",
+   "related": [
+    "international-space-station"
+   ]
+  },
+  {
+   "id": "event-046",
+   "year": 2005,
+   "date": "2005-01-14",
+   "title": "Landing on Titan",
+   "text": "Huygens touches down.",
+   "related": [
+    "titan"
+   ]
+  },
+  {
+   "id": "event-047",
+   "year": 2006,
+   "date": "2006-08-24",
+   "title": "Pluto becomes a dwarf planet",
+   "text": "Astronomers vote on what a planet is.",
+   "related": [
+    "what-is-a-planet"
+   ]
+  },
+  {
+   "id": "event-048",
+   "year": 2012,
+   "date": "2012-08-25",
+   "title": "Into interstellar space",
+   "text": "Voyager 1 leaves the Sun's bubble.",
+   "related": [
+    "voyager-1"
+   ]
+  },
+  {
+   "id": "event-049",
+   "year": 2014,
+   "date": "2014-11-12",
+   "title": "Landing on a comet",
+   "text": "Philae touches down on Comet 67P.",
+   "related": [
+    "rosetta"
+   ]
+  },
+  {
+   "id": "event-050",
+   "year": 2015,
+   "date": "2015-07-14",
+   "title": "First look at Pluto",
+   "text": "New Horizons flies past.",
+   "related": [
+    "new-horizons"
+   ]
+  },
+  {
+   "id": "event-051",
+   "year": 2015,
+   "date": "2015-09-14",
+   "title": "Gravitational waves",
+   "text": "LIGO feels two black holes merge.",
+   "related": [
+    "gravitational-waves"
+   ]
+  },
+  {
+   "id": "event-052",
+   "year": 2017,
+   "date": "2017-10-19",
+   "title": "First interstellar visitor",
+   "text": "ʻOumuamua is discovered.",
+   "related": [
+    "oumuamua"
+   ]
+  },
+  {
+   "id": "event-053",
+   "year": 2019,
+   "date": "2019-01-03",
+   "title": "Far side of the Moon",
+   "text": "Chang'e 4 lands.",
+   "related": [
+    "change-4"
+   ]
+  },
+  {
+   "id": "event-054",
+   "year": 2019,
+   "date": "2019-04-10",
+   "title": "First picture of a black hole",
+   "text": "The Event Horizon Telescope shows M87*.",
+   "related": [
+    "m87-star"
+   ]
+  },
+  {
+   "id": "event-055",
+   "year": 2021,
+   "date": "2021-04-19",
+   "title": "First flight on another planet",
+   "text": "Ingenuity lifts off on Mars.",
+   "related": [
+    "ingenuity"
+   ]
+  },
+  {
+   "id": "event-056",
+   "year": 2021,
+   "date": "2021-12-25",
+   "title": "Webb launched",
+   "text": "The largest space telescope begins its journey.",
+   "related": [
+    "james-webb"
+   ]
+  },
+  {
+   "id": "event-057",
+   "year": 2022,
+   "date": "2022-09-26",
+   "title": "People move an asteroid",
+   "text": "DART hits Dimorphos.",
+   "related": [
+    "dart"
+   ]
+  },
+  {
+   "id": "event-058",
+   "year": 2023,
+   "date": "2023-08-23",
+   "title": "India lands on the Moon",
+   "text": "Chandrayaan-3 lands near the south pole.",
+   "related": [
+    "chandrayaan-3"
+   ]
+  },
+  {
+   "id": "event-059",
+   "year": 2023,
+   "date": "2023-09-24",
+   "title": "Bennu comes to Earth",
+   "text": "OSIRIS-REx drops off its sample.",
+   "related": [
+    "osiris-rex"
+   ]
+  },
+  {
+   "id": "event-060",
+   "year": 2025,
+   "date": "2025-06-23",
+   "title": "Rubin's first images",
+   "text": "A new observatory opens its eye.",
+   "related": [
+    "vera-rubin-observatory"
+   ]
+  },
+  {
+   "id": "event-061",
+   "year": 2025,
+   "date": "2025-07-01",
+   "title": "Third interstellar visitor",
+   "text": "3I/ATLAS is discovered.",
+   "related": [
+    "atlas-3i"
+   ]
+  },
+  {
+   "id": "event-062",
+   "year": 2026,
+   "date": "2026-04-01",
+   "title": "People return to the Moon's neighbourhood",
+   "text": "Artemis II carries four astronauts around the Moon.",
+   "related": [
+    "artemis-2"
+   ]
+  },
+  {
+   "id": "event-063",
+   "year": 2026,
+   "date": "2026-08-30",
+   "title": "Roman telescope launched",
+   "text": "A wide-eyed partner for Hubble and Webb.",
+   "related": [
+    "nancy-grace-roman-telescope"
+   ]
+  },
+  {
+   "id": "event-064",
+   "year": 2026,
+   "date": "2026-11-18",
+   "title": "One light-day away",
+   "text": "Voyager 1 is so far that light needs a whole day to reach it.",
+   "related": [
+    "voyager-1"
+   ]
+  },
+  {
+   "id": "event-065",
+   "year": 2026,
+   "date": "2026-11-21",
+   "title": "BepiColombo reaches Mercury",
+   "text": "Two orbiters arrive after eight years.",
+   "related": [
+    "bepicolombo"
+   ]
+  },
+  {
+   "id": "event-066",
+   "year": 2026,
+   "date": "2026-12-05",
+   "title": "A piece of a quasi-moon",
+   "text": "Tianwen-2 collects a sample of Kamoʻoalewa.",
+   "related": [
+    "tianwen-2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1463 @@
+{
+ "version": 1,
+ "visuals": {
+  "sun": {
+   "portrait": "portraits/sun.webp",
+   "map": "textures/sun_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "mercury": {
+   "portrait": "portraits/mercury.webp",
+   "map": "textures/mercury_color.jpg",
+   "normal": "textures/mercury_normal.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "venus": {
+   "portrait": "portraits/venus.webp",
+   "map": "textures/venus_color.jpg",
+   "surfaceMap": "textures/venus_surface.jpg",
+   "surfaceNormal": "textures/venus_surface_normal.jpg",
+   "surfacePortrait": "portraits/venus_surface.webp",
+   "label": "Artist’s illustration",
+   "note": "The cloud tops look almost blank to the eye; soft detail is drawn in"
+  },
+  "earth": {
+   "portrait": "portraits/earth.webp",
+   "map": "textures/earth_color.jpg",
+   "normal": "textures/earth_normal.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA Earth Observatory (Reto Stöckli)"
+  },
+  "mars": {
+   "portrait": "portraits/mars.webp",
+   "map": "textures/mars_color.jpg",
+   "normal": "textures/mars_normal.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "jupiter": {
+   "portrait": "portraits/jupiter.webp",
+   "map": "textures/jupiter_color.jpg",
+   "ring": "textures/jupiter_ring.png",
+   "model": "models/jupiter.usdz",
+   "label": "Made from spacecraft images",
+   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "saturn": {
+   "portrait": "portraits/saturn.webp",
+   "map": "textures/saturn_color.jpg",
+   "ring": "textures/saturn_ring.png",
+   "model": "models/saturn.usdz",
+   "label": "Made from spacecraft images",
+   "note": "Globe with rings, uses the same map as the texture",
+   "credit": "Solar System Scope (solarsystemscope.com) and Nestaeric, CC BY 4.0"
+  },
+  "uranus": {
+   "portrait": "portraits/uranus.webp",
+   "map": "textures/uranus_color.jpg",
+   "ring": "textures/uranus_ring.png",
+   "model": "models/uranus.usdz",
+   "label": "Made from spacecraft images",
+   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "neptune": {
+   "portrait": "portraits/neptune.webp",
+   "map": "textures/neptune_color.jpg",
+   "ring": "textures/neptune_ring.png",
+   "model": "models/neptune.usdz",
+   "label": "Made from spacecraft images",
+   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
+   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0"
+  },
+  "ceres": {
+   "portrait": "portraits/ceres.webp",
+   "map": "textures/ceres_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Small unseen areas are filled in",
+   "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+  },
+  "pluto": {
+   "portrait": "portraits/pluto.webp",
+   "map": "textures/pluto_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "The far south was in darkness during the flyby and is filled in",
+   "credit": "NASA/Johns Hopkins APL/SwRI"
+  },
+  "eris": {
+   "portrait": "portraits/eris.webp",
+   "map": "textures/eris_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "haumea": {
+   "portrait": "portraits/haumea.webp",
+   "map": "textures/haumea_color.jpg",
+   "model": "models/haumea.usdz",
+   "label": "Artist’s illustration",
+   "note": "Smooth shape from its measured proportions"
+  },
+  "makemake": {
+   "portrait": "portraits/makemake.webp",
+   "map": "textures/makemake_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "gonggong": {
+   "portrait": "portraits/gonggong.webp",
+   "map": "textures/gonggong_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "quaoar": {
+   "portrait": "portraits/quaoar.webp",
+   "map": "textures/quaoar_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "sedna": {
+   "portrait": "portraits/sedna.webp",
+   "map": "textures/sedna_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "orcus": {
+   "portrait": "portraits/orcus.webp",
+   "map": "textures/orcus_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "salacia": {
+   "portrait": "portraits/salacia.webp",
+   "map": "textures/salacia_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "moon": {
+   "portrait": "portraits/moon.webp",
+   "map": "textures/moon_color.jpg",
+   "normal": "textures/moon_normal.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA Scientific Visualization Studio"
+  },
+  "phobos": {
+   "portrait": "portraits/phobos.webp",
+   "map": "textures/phobos_color.jpg",
+   "model": "models/phobos.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL/USGS, P. Stooke"
+  },
+  "deimos": {
+   "portrait": "portraits/deimos.webp",
+   "map": "textures/deimos_color.jpg",
+   "model": "models/deimos.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL/USGS, P. Stooke"
+  },
+  "io": {
+   "portrait": "portraits/io.webp",
+   "map": "textures/io_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL/USGS"
+  },
+  "europa": {
+   "portrait": "portraits/europa.webp",
+   "map": "textures/europa_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Small unseen areas are filled in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "ganymede": {
+   "portrait": "portraits/ganymede.webp",
+   "map": "textures/ganymede_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL/USGS"
+  },
+  "callisto": {
+   "portrait": "portraits/callisto.webp",
+   "map": "textures/callisto_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Small unseen areas are filled in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "amalthea": {
+   "portrait": "portraits/amalthea.webp",
+   "model": "models/amalthea.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Stooke, NASA Planetary Data System"
+  },
+  "thebe": {
+   "portrait": "portraits/thebe.webp",
+   "model": "models/thebe.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Stooke, NASA Planetary Data System"
+  },
+  "metis": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "adrastea": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "himalia": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "mimas": {
+   "portrait": "portraits/mimas.webp",
+   "map": "textures/mimas_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute"
+  },
+  "enceladus": {
+   "portrait": "portraits/enceladus.webp",
+   "map": "textures/enceladus_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute"
+  },
+  "tethys": {
+   "portrait": "portraits/tethys.webp",
+   "map": "textures/tethys_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute"
+  },
+  "dione": {
+   "portrait": "portraits/dione.webp",
+   "map": "textures/dione_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute"
+  },
+  "rhea": {
+   "portrait": "portraits/rhea.webp",
+   "map": "textures/rhea_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute"
+  },
+  "titan": {
+   "portrait": "portraits/titan.webp",
+   "map": "textures/titan_color.jpg",
+   "surfaceMap": "textures/titan_surface.jpg",
+   "surfacePortrait": "portraits/titan_surface.webp",
+   "label": "Artist’s illustration",
+   "note": "The cloud tops look almost blank to the eye; soft detail is drawn in"
+  },
+  "hyperion": {
+   "portrait": "portraits/hyperion.webp",
+   "model": "models/hyperion.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "iapetus": {
+   "portrait": "portraits/iapetus.webp",
+   "map": "textures/iapetus_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute"
+  },
+  "phoebe": {
+   "portrait": "portraits/phoebe.webp",
+   "map": "textures/phoebe_color.jpg",
+   "model": "models/phoebe.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL/SSI"
+  },
+  "janus": {
+   "portrait": "portraits/janus.webp",
+   "model": "models/janus.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "epimetheus": {
+   "portrait": "portraits/epimetheus.webp",
+   "model": "models/epimetheus.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "pan": {
+   "portrait": "portraits/pan.webp",
+   "model": "models/pan.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "daphnis": {
+   "portrait": "portraits/daphnis.webp",
+   "model": "models/daphnis.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "atlas": {
+   "portrait": "portraits/atlas.webp",
+   "model": "models/atlas.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "prometheus": {
+   "portrait": "portraits/prometheus.webp",
+   "model": "models/prometheus.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "pandora": {
+   "portrait": "portraits/pandora.webp",
+   "model": "models/pandora.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Thomas et al., NASA Planetary Data System"
+  },
+  "miranda": {
+   "portrait": "portraits/miranda.webp",
+   "map": "textures/miranda_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Northern half was never lit during the only flyby, so it is painted in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "ariel": {
+   "portrait": "portraits/ariel.webp",
+   "map": "textures/ariel_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Northern half was never lit during the only flyby, so it is painted in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "umbriel": {
+   "portrait": "portraits/umbriel.webp",
+   "map": "textures/umbriel_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Northern half was never lit during the only flyby, so it is painted in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "titania": {
+   "portrait": "portraits/titania.webp",
+   "map": "textures/titania_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Northern half was never lit during the only flyby, so it is painted in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "oberon": {
+   "portrait": "portraits/oberon.webp",
+   "map": "textures/oberon_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "Northern half was never lit during the only flyby, so it is painted in",
+   "credit": "NASA/JPL/USGS"
+  },
+  "puck": {
+   "portrait": "portraits/puck.webp",
+   "map": "textures/puck_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "triton": {
+   "portrait": "portraits/triton.webp",
+   "map": "textures/triton_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "The dark north was never photographed and is a plain fill. The longitude origin was not checked independently",
+   "credit": "NASA/JPL-Caltech/Lunar and Planetary Institute"
+  },
+  "nereid": {
+   "portrait": "portraits/nereid.webp",
+   "map": "textures/nereid_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "proteus": {
+   "portrait": "portraits/proteus.webp",
+   "model": "models/proteus.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Stooke, NASA Planetary Data System"
+  },
+  "larissa": {
+   "portrait": "portraits/larissa.webp",
+   "model": "models/larissa.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "P. Stooke, NASA Planetary Data System"
+  },
+  "hippocamp": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "naiad": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "thalassa": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "despina": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "galatea": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "charon": {
+   "portrait": "portraits/charon.webp",
+   "map": "textures/charon_color.jpg",
+   "label": "Made from spacecraft images",
+   "note": "The far south was never photographed and is filled in",
+   "credit": "NASA/Johns Hopkins APL/SwRI/USGS"
+  },
+  "nix": {
+   "portrait": "portraits/nix.webp",
+   "model": "models/nix.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "Simon Porter, CC BY 4.0"
+  },
+  "hydra": {
+   "portrait": "portraits/hydra.webp",
+   "model": "models/hydra.usdz",
+   "label": "Measured shape, illustrated surface",
+   "note": "Measured shape, illustrated surface",
+   "credit": "Simon Porter, CC BY 4.0"
+  },
+  "kerberos": {
+   "portrait": "portraits/small-icy.webp",
+   "model": "models/small-icy.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "styx": {
+   "portrait": "portraits/small-icy.webp",
+   "model": "models/small-icy.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "dysnomia": {
+   "portrait": "portraits/dysnomia.webp",
+   "map": "textures/dysnomia_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "hiiaka": {
+   "portrait": "portraits/hiiaka.webp",
+   "map": "textures/hiiaka_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "namaka": {
+   "portrait": "portraits/small-icy.webp",
+   "model": "models/small-icy.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "dimorphos": {
+   "portrait": "portraits/dimorphos.webp",
+   "model": "models/dimorphos.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "dactyl": {
+   "portrait": "portraits/dactyl.webp",
+   "model": "models/dactyl.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "kamooalewa": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "vesta": {
+   "portrait": "portraits/vesta.webp",
+   "map": "textures/vesta_color.jpg",
+   "label": "Made from spacecraft images",
+   "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+  },
+  "pallas": {
+   "portrait": "portraits/pallas.webp",
+   "map": "textures/pallas_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "hygiea": {
+   "portrait": "portraits/hygiea.webp",
+   "map": "textures/hygiea_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Never photographed up close. Based on measured colour, brightness and size"
+  },
+  "eros": {
+   "portrait": "portraits/eros.webp",
+   "model": "models/eros.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA Visualization Technology Applications and Development"
+  },
+  "bennu": {
+   "portrait": "portraits/bennu.webp",
+   "model": "models/bennu.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA Visualization Technology Applications and Development"
+  },
+  "ryugu": {
+   "portrait": "portraits/ryugu.webp",
+   "model": "models/ryugu.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "itokawa": {
+   "portrait": "portraits/itokawa.webp",
+   "model": "models/itokawa.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "apophis": {
+   "portrait": "portraits/apophis.webp",
+   "model": "models/apophis.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "didymos": {
+   "portrait": "portraits/didymos.webp",
+   "model": "models/didymos.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "psyche": {
+   "portrait": "portraits/psyche.webp",
+   "model": "models/psyche.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "ida": {
+   "portrait": "portraits/ida.webp",
+   "model": "models/ida.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "lutetia": {
+   "portrait": "portraits/lutetia.webp",
+   "model": "models/lutetia.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "mathilde": {
+   "portrait": "portraits/mathilde.webp",
+   "model": "models/mathilde.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "donaldjohanson": {
+   "portrait": "portraits/small-dark.webp",
+   "model": "models/small-dark.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "dinkinesh": {
+   "portrait": "portraits/small-moon.webp",
+   "model": "models/small-moon.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "phaethon": {
+   "portrait": "portraits/small-dark.webp",
+   "model": "models/small-dark.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "chariklo": {
+   "portrait": "portraits/small-dark.webp",
+   "model": "models/small-dark.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "chiron": {
+   "portrait": "portraits/small-dark.webp",
+   "model": "models/small-dark.usdz",
+   "label": "Artist’s illustration",
+   "note": "Generic small body, for moons and asteroids with no shape of their own",
+   "shared": true
+  },
+  "arrokoth": {
+   "portrait": "portraits/arrokoth.webp",
+   "model": "models/arrokoth.usdz",
+   "label": "Made from spacecraft images",
+   "credit": "NASA Visualization Technology Applications and Development"
+  },
+  "halley": {
+   "portrait": "portraits/halley.webp",
+   "model": "models/halley.usdz",
+   "art": "art/halley.jpg",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "encke": {
+   "art": "art/encke.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "comet-67p": {
+   "portrait": "portraits/comet-67p.webp",
+   "model": "models/comet-67p.usdz",
+   "art": "art/comet-67p.jpg",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "hale-bopp": {
+   "art": "art/hale-bopp.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "tempel-1": {
+   "portrait": "portraits/tempel-1.webp",
+   "model": "models/tempel-1.usdz",
+   "art": "art/tempel-1.jpg",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "wild-2": {
+   "portrait": "portraits/wild-2.webp",
+   "model": "models/wild-2.usdz",
+   "art": "art/wild-2.jpg",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "shoemaker-levy-9": {
+   "art": "art/shoemaker-levy-9.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "swift-tuttle": {
+   "art": "art/swift-tuttle.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "neowise": {
+   "art": "art/neowise.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "tsuchinshan-atlas": {
+   "art": "art/tsuchinshan-atlas.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "oumuamua": {
+   "portrait": "portraits/oumuamua.webp",
+   "model": "models/oumuamua.usdz",
+   "label": "Artist’s illustration",
+   "note": "Shape sculpted from the published size and general form, not a measured shape model"
+  },
+  "borisov": {
+   "art": "art/borisov.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "atlas-3i": {
+   "art": "art/atlas-3i.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "asteroid-belt": {
+   "art": "art/asteroid-belt.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "jupiter-trojans": {
+   "art": "art/jupiter-trojans.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "kuiper-belt": {
+   "art": "art/kuiper-belt.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "scattered-disc": {
+   "art": "art/scattered-disc.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "heliosphere": {
+   "art": "art/heliosphere.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "oort-cloud": {
+   "art": "art/oort-cloud.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "proxima-centauri": {
+   "portrait": "portraits/star-m.webp",
+   "map": "textures/star-m_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "alpha-centauri-a": {
+   "portrait": "portraits/star-g.webp",
+   "map": "textures/star-g_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "alpha-centauri-b": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "barnards-star": {
+   "portrait": "portraits/star-m.webp",
+   "map": "textures/star-m_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "wolf-359": {
+   "portrait": "portraits/star-m.webp",
+   "map": "textures/star-m_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "sirius": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "procyon": {
+   "portrait": "portraits/star-f.webp",
+   "map": "textures/star-f_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "epsilon-eridani": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "tau-ceti": {
+   "portrait": "portraits/star-g.webp",
+   "map": "textures/star-g_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "61-cygni": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "altair": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "vega": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "fomalhaut": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "pollux": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "castor": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "arcturus": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "capella": {
+   "portrait": "portraits/star-g.webp",
+   "map": "textures/star-g_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "aldebaran": {
+   "portrait": "portraits/star-k.webp",
+   "map": "textures/star-k_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "regulus": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "algol": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "mizar": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "spica": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "canopus": {
+   "portrait": "portraits/star-f.webp",
+   "map": "textures/star-f_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "achernar": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "polaris": {
+   "portrait": "portraits/star-f.webp",
+   "map": "textures/star-f_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "antares": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "betelgeuse": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "rigel": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "deneb": {
+   "portrait": "portraits/star-a.webp",
+   "map": "textures/star-a_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "mira": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "eta-carinae": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "vy-canis-majoris": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "uy-scuti": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "r136a1": {
+   "portrait": "portraits/star-b.webp",
+   "map": "textures/star-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "t-coronae-borealis": {
+   "portrait": "portraits/star-red-supergiant.webp",
+   "map": "textures/star-red-supergiant_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "trappist-1": {
+   "portrait": "portraits/star-m.webp",
+   "map": "textures/star-m_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "51-pegasi": {
+   "portrait": "portraits/star-g.webp",
+   "map": "textures/star-g_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "luhman-16": {
+   "portrait": "portraits/luhman-16.webp",
+   "map": "textures/luhman-16_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "sirius-b": {
+   "portrait": "portraits/star-white-dwarf.webp",
+   "map": "textures/star-white-dwarf_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Typical surface for this kind of star",
+   "shared": true
+  },
+  "crab-pulsar": {
+   "art": "art/crab-pulsar.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "psr-b1919-21": {
+   "art": "art/psr-b1919-21.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "sgr-1806-20": {
+   "art": "art/sgr-1806-20.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "sagittarius-a-star": {
+   "art": "art/sagittarius-a-star.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "m87-star": {
+   "art": "art/m87-star.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "cygnus-x-1": {
+   "art": "art/cygnus-x-1.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "ton-618": {
+   "art": "art/ton-618.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "proxima-b": {
+   "portrait": "portraits/proxima-b.webp",
+   "map": "textures/proxima-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "barnard-b": {
+   "portrait": "portraits/barnard-b.webp",
+   "map": "textures/barnard-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1b": {
+   "portrait": "portraits/trappist-1b.webp",
+   "map": "textures/trappist-1b_color.jpg",
+   "emission": "textures/trappist-1b_emission.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1c": {
+   "portrait": "portraits/trappist-1c.webp",
+   "map": "textures/trappist-1c_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1d": {
+   "portrait": "portraits/trappist-1d.webp",
+   "map": "textures/trappist-1d_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1e": {
+   "portrait": "portraits/trappist-1e.webp",
+   "map": "textures/trappist-1e_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1f": {
+   "portrait": "portraits/trappist-1f.webp",
+   "map": "textures/trappist-1f_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1g": {
+   "portrait": "portraits/trappist-1g.webp",
+   "map": "textures/trappist-1g_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "trappist-1h": {
+   "portrait": "portraits/trappist-1h.webp",
+   "map": "textures/trappist-1h_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "51-pegasi-b": {
+   "portrait": "portraits/51-pegasi-b.webp",
+   "map": "textures/51-pegasi-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "55-cancri-e": {
+   "portrait": "portraits/55-cancri-e.webp",
+   "map": "textures/55-cancri-e_color.jpg",
+   "emission": "textures/55-cancri-e_emission.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "gj-1214-b": {
+   "portrait": "portraits/gj-1214-b.webp",
+   "map": "textures/gj-1214-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "lhs-1140-b": {
+   "portrait": "portraits/lhs-1140-b.webp",
+   "map": "textures/lhs-1140-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "k2-18-b": {
+   "portrait": "portraits/k2-18-b.webp",
+   "map": "textures/k2-18-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "toi-700-d": {
+   "portrait": "portraits/toi-700-d.webp",
+   "map": "textures/toi-700-d_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kepler-10b": {
+   "portrait": "portraits/kepler-10b.webp",
+   "map": "textures/kepler-10b_color.jpg",
+   "emission": "textures/kepler-10b_emission.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kepler-16b": {
+   "portrait": "portraits/kepler-16b.webp",
+   "map": "textures/kepler-16b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kepler-22b": {
+   "portrait": "portraits/kepler-22b.webp",
+   "map": "textures/kepler-22b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kepler-186f": {
+   "portrait": "portraits/kepler-186f.webp",
+   "map": "textures/kepler-186f_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kepler-452b": {
+   "portrait": "portraits/kepler-452b.webp",
+   "map": "textures/kepler-452b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "hd-189733-b": {
+   "portrait": "portraits/hd-189733-b.webp",
+   "map": "textures/hd-189733-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "hd-209458-b": {
+   "portrait": "portraits/hd-209458-b.webp",
+   "map": "textures/hd-209458-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "wasp-12b": {
+   "portrait": "portraits/wasp-12b.webp",
+   "map": "textures/wasp-12b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "wasp-39b": {
+   "portrait": "portraits/wasp-39b.webp",
+   "map": "textures/wasp-39b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "wasp-121b": {
+   "portrait": "portraits/wasp-121b.webp",
+   "map": "textures/wasp-121b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "kelt-9b": {
+   "portrait": "portraits/kelt-9b.webp",
+   "map": "textures/kelt-9b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "tres-2b": {
+   "portrait": "portraits/tres-2b.webp",
+   "map": "textures/tres-2b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "beta-pictoris-b": {
+   "portrait": "portraits/beta-pictoris-b.webp",
+   "map": "textures/beta-pictoris-b_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "hr-8799-e": {
+   "portrait": "portraits/hr-8799-e.webp",
+   "map": "textures/hr-8799-e_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "psr-b1257-12-c": {
+   "portrait": "portraits/psr-b1257-12-c.webp",
+   "map": "textures/psr-b1257-12-c_color.jpg",
+   "label": "Artist’s illustration",
+   "note": "Nobody has seen this world. Based on its measured size, temperature and star"
+  },
+  "orion-nebula": {
+   "art": "art/orion-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "crab-nebula": {
+   "art": "art/crab-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "ring-nebula": {
+   "art": "art/ring-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "eagle-nebula": {
+   "art": "art/eagle-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "horsehead-nebula": {
+   "art": "art/horsehead-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "carina-nebula": {
+   "art": "art/carina-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "helix-nebula": {
+   "art": "art/helix-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "cats-eye-nebula": {
+   "art": "art/cats-eye-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "tarantula-nebula": {
+   "art": "art/tarantula-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "lagoon-nebula": {
+   "art": "art/lagoon-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "trifid-nebula": {
+   "art": "art/trifid-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "rosette-nebula": {
+   "art": "art/rosette-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "veil-nebula": {
+   "art": "art/veil-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "north-america-nebula": {
+   "art": "art/north-america-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "dumbbell-nebula": {
+   "art": "art/dumbbell-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "butterfly-nebula": {
+   "art": "art/butterfly-nebula.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "pleiades": {
+   "art": "art/pleiades.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "hyades": {
+   "art": "art/hyades.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "beehive-cluster": {
+   "art": "art/beehive-cluster.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "double-cluster": {
+   "art": "art/double-cluster.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "omega-centauri": {
+   "art": "art/omega-centauri.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "m13": {
+   "art": "art/m13.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "47-tucanae": {
+   "art": "art/47-tucanae.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "milky-way": {
+   "art": "art/milky-way.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "andromeda-galaxy": {
+   "art": "art/andromeda-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "triangulum-galaxy": {
+   "art": "art/triangulum-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "large-magellanic-cloud": {
+   "art": "art/large-magellanic-cloud.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "small-magellanic-cloud": {
+   "art": "art/small-magellanic-cloud.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "sagittarius-dwarf": {
+   "art": "art/sagittarius-dwarf.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "m81": {
+   "art": "art/m81.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "m82": {
+   "art": "art/m82.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "centaurus-a": {
+   "art": "art/centaurus-a.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "m87": {
+   "art": "art/m87.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "whirlpool-galaxy": {
+   "art": "art/whirlpool-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "pinwheel-galaxy": {
+   "art": "art/pinwheel-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "sombrero-galaxy": {
+   "art": "art/sombrero-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "antennae-galaxies": {
+   "art": "art/antennae-galaxies.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "cartwheel-galaxy": {
+   "art": "art/cartwheel-galaxy.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "hoags-object": {
+   "art": "art/hoags-object.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "mom-z14": {
+   "art": "art/mom-z14.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "local-group": {
+   "art": "art/local-group.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "virgo-cluster": {
+   "art": "art/virgo-cluster.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "coma-cluster": {
+   "art": "art/coma-cluster.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "bullet-cluster": {
+   "art": "art/bullet-cluster.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "laniakea": {
+   "art": "art/laniakea.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "bootes-void": {
+   "art": "art/bootes-void.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "cosmic-web": {
+   "art": "art/cosmic-web.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "cosmic-microwave-background": {
+   "art": "art/cosmic-microwave-background.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  },
+  "observable-universe": {
+   "art": "art/observable-universe.jpg",
+   "label": "Artist’s illustration",
+   "note": "Drawn by a computer program from the known shape and colours of the object"
+  }
+ }
+}

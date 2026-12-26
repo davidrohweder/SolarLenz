@@ -88,6 +88,8 @@ nonisolated struct SpaceObject: Codable, Identifiable, Hashable, Sendable {
         var perCentury: Rates?
         var meanLongitudeDeg: Double?, longPerihelionDeg: Double?
         var perihelionAu: Double?, perihelionJD: Double?
+        /// Only "good" positions may be called "where it is now".
+        var positionAccuracy: String?
     }
     struct Sky: Codable, Hashable, Sendable {
         var raDeg: Double, decDeg: Double
@@ -98,7 +100,17 @@ nonisolated struct SpaceObject: Codable, Identifiable, Hashable, Sendable {
     struct Atmosphere: Codable, Hashable, Sendable { var note: String?; var gases: [Gas]? }
     struct Layer: Codable, Hashable, Sendable { var name: String; var outerRadiusFraction: Double; var note: String?; var color: String? }
     struct Ring: Codable, Hashable, Sendable { var name: String; var innerKm: Double; var outerKm: Double; var opacity: Double? }
-    struct Feature: Codable, Hashable, Sendable { var name: String; var type: String?; var latDeg: Double; var lonDeg: Double; var note: String? }
+    /// A named place on a surface.
+    struct Feature: Codable, Hashable, Identifiable, Sendable {
+        var id: String, name: String
+        var type: String?
+        /// Some storms drift, so they have a latitude only.
+        var latDeg: Double?, lonDeg: Double?
+        var aliases: [String]?
+        var diameterKm: Double?
+        var note: String?, noteImperial: String?
+        func text(miles: Bool) -> String? { miles ? noteImperial ?? note : note }
+    }
     struct Region: Codable, Hashable, Sendable { var innerAu: Double?; var outerAu: Double?; var shape: String? }
 
     var id: String
@@ -128,6 +140,12 @@ nonisolated struct SpaceObject: Codable, Identifiable, Hashable, Sendable {
     var rings: [Ring]?
     var features: [Feature]?
     var region: Region?
+    /// Ready sentences for spoken answers, by question: size, distance, year, day and so on.
+    var spokenFacts: [String: String]?, spokenFactsImperial: [String: String]?
+    var spokenImperial: String?
+
+    func spoken(miles: Bool) -> String { miles ? spokenImperial ?? spoken : spoken }
+    func spokenFact(_ key: String, miles: Bool) -> String? { (miles ? spokenFactsImperial?[key] : nil) ?? spokenFacts?[key] }
 
     /// Radius in kilometres, from whichever unit the content gives.
     var radiusKm: Double? {
@@ -156,15 +174,15 @@ nonisolated struct Mission: Codable, Identifiable, Hashable, Sendable {
     var id: String, name: String
     var agency: String?, launched: String?, ended: String?, status: String?, type: String?
     var targets: [String]?, crew: [String]?
-    var summary: String?, highlight: String?, asOf: String?
+    var summary: String?, highlight: String?, asOf: String?, spoken: String?
     var sources: [String]?
 }
 
 nonisolated struct Person: Codable, Identifiable, Hashable, Sendable {
     var id: String, name: String
-    var born: String?, died: String?, field: String?, summary: String?, related: [String]?
+    var born: String?, died: String?, field: String?, summary: String?, spoken: String?, related: [String]?
 
-    enum CodingKeys: String, CodingKey { case id, name, born, died, field, summary, related }
+    enum CodingKeys: String, CodingKey { case id, name, born, died, field, summary, spoken, related }
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         id = try c.decode(String.self, forKey: .id)
@@ -173,6 +191,7 @@ nonisolated struct Person: Codable, Identifiable, Hashable, Sendable {
         died = c.textOrNumber(.died)
         field = try? c.decode(String.self, forKey: .field)
         summary = try? c.decode(String.self, forKey: .summary)
+        spoken = try? c.decode(String.self, forKey: .spoken)
         related = try? c.decode([String].self, forKey: .related)
     }
 }
@@ -195,7 +214,7 @@ nonisolated struct TimelineEntry: Codable, Identifiable, Hashable, Sendable {
 
 nonisolated struct SkyEvent: Codable, Identifiable, Hashable, Sendable {
     var id: String
-    var type: String?, subtype: String?, date: String?, peak: String?, text: String?, name: String?
+    var type: String?, subtype: String?, date: String?, peak: String?, text: String?, name: String?, `where`: String?
 }
 
 nonisolated struct Lesson: Codable, Identifiable, Hashable, Sendable {
@@ -247,4 +266,5 @@ nonisolated struct MediaAsset: Codable, Hashable, Sendable {
     var path: String
     var id: String?, kind: String?, role: String?, basis: String?, source: String?, sourceUrl: String?
     var license: String?, credit: String?, changes: String?, note: String?
+    var innerKm: Double?, outerKm: Double?, loopStartFrame: Int64?, loopFrameCount: UInt32?
 }

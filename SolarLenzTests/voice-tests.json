@@ -1,0 +1,1103 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "say": "What is this?",
+   "pointedAt": "mars.olympus-mons",
+   "intent": [
+    "identify"
+   ],
+   "target": "mars.olympus-mons"
+  },
+  {
+   "say": "What's that?",
+   "pointedAt": "saturn",
+   "intent": [
+    "identify"
+   ],
+   "target": "saturn"
+  },
+  {
+   "say": "What am I looking at?",
+   "pointedAt": "moon.tycho",
+   "intent": [
+    "identify"
+   ],
+   "target": "moon.tycho"
+  },
+  {
+   "say": "How big is this?",
+   "pointedAt": "jupiter",
+   "intent": [
+    "attribute"
+   ],
+   "target": "jupiter",
+   "attribute": "size"
+  },
+  {
+   "say": "How far away is it?",
+   "current": "neptune",
+   "intent": [
+    "attribute"
+   ],
+   "target": "neptune",
+   "attribute": "distance"
+  },
+  {
+   "say": "How hot is it there?",
+   "current": "venus",
+   "intent": [
+    "attribute"
+   ],
+   "target": "venus",
+   "attribute": "temperature"
+  },
+  {
+   "say": "Show me Saturn",
+   "intent": [
+    "show"
+   ],
+   "target": "saturn"
+  },
+  {
+   "say": "Hey, can you show me the Great Red Spot?",
+   "intent": [
+    "show"
+   ],
+   "target": "jupiter.great-red-spot"
+  },
+  {
+   "say": "Take me to the Moon",
+   "intent": [
+    "travel"
+   ],
+   "target": "moon"
+  },
+  {
+   "say": "Fly to Olympus Mons",
+   "intent": [
+    "travel"
+   ],
+   "target": "mars.olympus-mons"
+  },
+  {
+   "say": "Go to Andromeda",
+   "intent": [
+    "travel"
+   ],
+   "target": "andromeda-galaxy"
+  },
+  {
+   "say": "How big is Mars?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "size"
+  },
+  {
+   "say": "How far is Mars?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "distance"
+  },
+  {
+   "say": "How long is a day on Venus?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "venus",
+   "attribute": "day"
+  },
+  {
+   "say": "How long is a year on Neptune?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "neptune",
+   "attribute": "year"
+  },
+  {
+   "say": "How hot is Mercury?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mercury",
+   "attribute": "temperature"
+  },
+  {
+   "say": "How cold is Pluto?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "pluto",
+   "attribute": "temperature"
+  },
+  {
+   "say": "How many moons does Jupiter have?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "jupiter",
+   "attribute": "moons"
+  },
+  {
+   "say": "Does Uranus have rings?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "uranus",
+   "attribute": "rings"
+  },
+  {
+   "say": "How much would I weigh on the Moon?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "moon",
+   "attribute": "weight"
+  },
+  {
+   "say": "How strong is gravity on Mars?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "gravity"
+  },
+  {
+   "say": "Can you breathe on Titan?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "titan",
+   "attribute": "atmosphere"
+  },
+  {
+   "say": "Who discovered Uranus?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "uranus",
+   "attribute": "discovery"
+  },
+  {
+   "say": "How old is the Earth?",
+   "intent": [
+    "answer",
+    "attribute"
+   ]
+  },
+  {
+   "say": "How old is the universe?",
+   "intent": [
+    "answer"
+   ],
+   "target": "big-bang"
+  },
+  {
+   "say": "How heavy is Jupiter?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "jupiter",
+   "attribute": "mass"
+  },
+  {
+   "say": "How far away is Proxima Centauri?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "proxima-centauri",
+   "attribute": "distance"
+  },
+  {
+   "say": "How big is Betelgeuse?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "betelgeuse",
+   "attribute": "size"
+  },
+  {
+   "say": "What is a black hole?",
+   "intent": [
+    "describe"
+   ],
+   "target": "black-holes"
+  },
+  {
+   "say": "What happens if you fall into a black hole?",
+   "intent": [
+    "answer"
+   ],
+   "target": "black-holes"
+  },
+  {
+   "say": "Will a black hole eat us?",
+   "intent": [
+    "answer"
+   ],
+   "target": "black-holes"
+  },
+  {
+   "say": "Tell me about Europa",
+   "intent": [
+    "describe"
+   ],
+   "target": "europa"
+  },
+  {
+   "say": "What is Io?",
+   "intent": [
+    "describe"
+   ],
+   "target": "io"
+  },
+  {
+   "say": "Who is Jocelyn Bell Burnell?",
+   "intent": [
+    "describe"
+   ],
+   "target": "jocelyn-bell-burnell"
+  },
+  {
+   "say": "Who was Galileo?",
+   "intent": [
+    "describe"
+   ],
+   "target": "galileo-galilei"
+  },
+  {
+   "say": "Tell me about Voyager 1",
+   "intent": [
+    "describe"
+   ],
+   "target": "voyager-1"
+  },
+  {
+   "say": "What is the James Webb Space Telescope?",
+   "intent": [
+    "describe"
+   ],
+   "target": "james-webb"
+  },
+  {
+   "say": "Where is Voyager 1?",
+   "intent": [
+    "answer"
+   ],
+   "target": "voyager-1"
+  },
+  {
+   "say": "Compare Earth and Mars",
+   "intent": [
+    "compare"
+   ],
+   "target": "earth",
+   "other": "mars"
+  },
+  {
+   "say": "Is Jupiter bigger than Saturn?",
+   "intent": [
+    "compare"
+   ],
+   "target": "jupiter",
+   "other": "saturn"
+  },
+  {
+   "say": "Difference between a comet and an asteroid",
+   "intent": [
+    "answer",
+    "describe"
+   ],
+   "target": "comets-explained"
+  },
+  {
+   "say": "Put Jupiter in my room",
+   "intent": [
+    "placeAR"
+   ],
+   "target": "jupiter"
+  },
+  {
+   "say": "Show Saturn in AR",
+   "intent": [
+    "placeAR"
+   ],
+   "target": "saturn"
+  },
+  {
+   "say": "Place the Moon on the table",
+   "intent": [
+    "placeAR"
+   ],
+   "target": "moon"
+  },
+  {
+   "say": "What's inside the Sun?",
+   "intent": [
+    "inside"
+   ],
+   "target": "sun"
+  },
+  {
+   "say": "Show me the layers of Earth",
+   "intent": [
+    "inside"
+   ],
+   "target": "earth"
+  },
+  {
+   "say": "Quiz me",
+   "intent": [
+    "quiz"
+   ]
+  },
+  {
+   "say": "Quiz me on Mars",
+   "intent": [
+    "quiz"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "Give me a tour",
+   "intent": [
+    "lesson"
+   ]
+  },
+  {
+   "say": "Teach me about black holes",
+   "intent": [
+    "lesson"
+   ],
+   "target": "black-holes"
+  },
+  {
+   "say": "Make it simpler",
+   "current": "mars",
+   "intent": [
+    "level"
+   ]
+  },
+  {
+   "say": "Tell me more",
+   "current": "mars",
+   "intent": [
+    "more"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "Say that again",
+   "current": "mars",
+   "intent": [
+    "repeat"
+   ]
+  },
+  {
+   "say": "Stop",
+   "intent": [
+    "stop"
+   ]
+  },
+  {
+   "say": "Go back",
+   "intent": [
+    "navigate"
+   ]
+  },
+  {
+   "say": "Zoom in",
+   "intent": [
+    "zoom"
+   ]
+  },
+  {
+   "say": "Speed up time",
+   "intent": [
+    "timeControl"
+   ]
+  },
+  {
+   "say": "Why is the sky blue?",
+   "intent": [
+    "answer"
+   ],
+   "target": "day-and-night"
+  },
+  {
+   "say": "Why do stars twinkle?",
+   "intent": [
+    "answer"
+   ],
+   "target": "why-stars-twinkle"
+  },
+  {
+   "say": "Why is Mars red?",
+   "intent": [
+    "answer"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "Why do we have seasons?",
+   "intent": [
+    "answer"
+   ],
+   "target": "seasons"
+  },
+  {
+   "say": "Why does the Moon change shape?",
+   "intent": [
+    "answer"
+   ],
+   "target": "moon-phases"
+  },
+  {
+   "say": "Is Pluto a planet?",
+   "intent": [
+    "answer"
+   ],
+   "target": "what-is-a-planet"
+  },
+  {
+   "say": "Why isn't Pluto a planet?",
+   "intent": [
+    "answer",
+    "describe"
+   ]
+  },
+  {
+   "say": "How many planets are there?",
+   "intent": [
+    "answer"
+   ],
+   "target": "what-is-a-planet"
+  },
+  {
+   "say": "What is the biggest planet?",
+   "intent": [
+    "answer"
+   ],
+   "target": "jupiter"
+  },
+  {
+   "say": "What's the hottest planet?",
+   "intent": [
+    "answer"
+   ],
+   "target": "venus"
+  },
+  {
+   "say": "Which planet has the most moons?",
+   "intent": [
+    "answer"
+   ],
+   "target": "saturn"
+  },
+  {
+   "say": "What are the planets in order?",
+   "intent": [
+    "answer"
+   ],
+   "target": "tour-of-the-planets"
+  },
+  {
+   "say": "What is the closest star?",
+   "intent": [
+    "answer"
+   ],
+   "target": "proxima-centauri"
+  },
+  {
+   "say": "Are aliens real?",
+   "intent": [
+    "answer"
+   ],
+   "target": "life-in-the-universe"
+  },
+  {
+   "say": "Is there life on Mars?",
+   "intent": [
+    "answer"
+   ],
+   "target": "life-in-the-universe"
+  },
+  {
+   "say": "Is there water on Mars?",
+   "intent": [
+    "answer"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "Could we live on Mars?",
+   "intent": [
+    "answer"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "When is the next solar eclipse?",
+   "intent": [
+    "describe",
+    "answer"
+   ],
+   "target": "solar-and-lunar-eclipses"
+  },
+  {
+   "say": "What was before the big bang?",
+   "intent": [
+    "answer"
+   ],
+   "target": "big-bang"
+  },
+  {
+   "say": "How did the solar system form?",
+   "intent": [
+    "answer"
+   ],
+   "target": "birth-of-the-solar-system"
+  },
+  {
+   "say": "What are Saturn's rings made of?",
+   "intent": [
+    "describe",
+    "answer"
+   ]
+  },
+  {
+   "say": "Will an asteroid hit Earth?",
+   "intent": [
+    "answer"
+   ],
+   "target": "near-earth-objects"
+  },
+  {
+   "say": "What killed the dinosaurs?",
+   "intent": [
+    "answer"
+   ],
+   "target": "near-earth-objects"
+  },
+  {
+   "say": "How do rockets work?",
+   "intent": [
+    "answer"
+   ],
+   "target": "rockets-and-orbits"
+  },
+  {
+   "say": "How do astronauts sleep?",
+   "intent": [
+    "answer"
+   ],
+   "target": "living-in-space"
+  },
+  {
+   "say": "Can you hear in space?",
+   "intent": [
+    "answer"
+   ],
+   "target": "what-space-is-like"
+  },
+  {
+   "say": "How long does it take to get to Mars?",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "How fast is light?",
+   "intent": [
+    "answer"
+   ],
+   "target": "light-years"
+  },
+  {
+   "say": "What is dark matter?",
+   "intent": [
+    "answer"
+   ],
+   "target": "dark-matter"
+  },
+  {
+   "say": "How will the universe end?",
+   "intent": [
+    "answer"
+   ],
+   "target": "fate-of-the-universe"
+  },
+  {
+   "say": "Who was the first person on the Moon?",
+   "intent": [
+    "answer"
+   ],
+   "target": "neil-armstrong"
+  },
+  {
+   "say": "Was the moon landing real?",
+   "intent": [
+    "answer"
+   ],
+   "target": "apollo-11"
+  },
+  {
+   "say": "Are we going back to the Moon?",
+   "intent": [
+    "answer"
+   ],
+   "target": "artemis-4"
+  },
+  {
+   "say": "Tell me about the Sea of Tranquility",
+   "intent": [
+    "describe"
+   ],
+   "target": "moon.sea-of-tranquility"
+  },
+  {
+   "say": "Mare Imbrium",
+   "intent": [
+    "describe"
+   ],
+   "target": "moon.sea-of-rains"
+  },
+  {
+   "say": "What is Orion?",
+   "intent": [
+    "describe"
+   ],
+   "target": "constellation:ori"
+  },
+  {
+   "say": "Tell me about the Orion Nebula",
+   "intent": [
+    "describe"
+   ],
+   "target": "orion-nebula"
+  },
+  {
+   "say": "Show me the Seven Sisters",
+   "intent": [
+    "show"
+   ],
+   "target": "pleiades"
+  },
+  {
+   "say": "Find the North Star",
+   "intent": [
+    "show"
+   ],
+   "target": "polaris"
+  },
+  {
+   "say": "What is a pulsar?",
+   "intent": [
+    "describe"
+   ],
+   "target": "neutron-stars"
+  },
+  {
+   "say": "What is three I Atlas?",
+   "intent": [
+    "describe"
+   ],
+   "target": "atlas-3i"
+  },
+  {
+   "say": "What are the Pillars of Creation?",
+   "intent": [
+    "describe"
+   ],
+   "target": "eagle-nebula"
+  },
+  {
+   "say": "Tell me about the Milky Way",
+   "intent": [
+    "describe"
+   ],
+   "target": "milky-way"
+  },
+  {
+   "say": "Show landing sites on the Moon",
+   "intent": [
+    "features"
+   ],
+   "target": "moon"
+  },
+  {
+   "say": "How do we find exoplanets?",
+   "intent": [
+    "answer"
+   ],
+   "target": "finding-exoplanets"
+  },
+  {
+   "say": "What's the farthest galaxy?",
+   "intent": [
+    "describe",
+    "answer"
+   ],
+   "target": "mom-z14"
+  },
+  {
+   "say": "How many stars are in the Milky Way?",
+   "intent": [
+    "answer"
+   ],
+   "target": "milky-way"
+  },
+  {
+   "say": "Tell me about Atlas",
+   "intent": [
+    "describe"
+   ],
+   "target": "atlas"
+  },
+  {
+   "say": "What can I say?",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "Banana sandwich",
+   "intent": [
+    "notUnderstood"
+   ]
+  },
+  {
+   "say": "What's the temperature on Mars?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "temperature"
+  },
+  {
+   "say": "How wide is Saturn?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "saturn",
+   "attribute": "size"
+  },
+  {
+   "say": "What is the distance to Sirius?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "sirius",
+   "attribute": "distance"
+  },
+  {
+   "say": "Please take me to Pluto",
+   "intent": [
+    "travel"
+   ],
+   "target": "pluto"
+  },
+  {
+   "say": "I want to see the Crab Nebula",
+   "intent": [
+    "show"
+   ],
+   "target": "crab-nebula"
+  },
+  {
+   "say": "Let me see Titan",
+   "intent": [
+    "show"
+   ],
+   "target": "titan"
+  },
+  {
+   "say": "Tell me about Jupiter's moon Io",
+   "intent": [
+    "describe"
+   ],
+   "target": "io"
+  },
+  {
+   "say": "What is Valles Marineris?",
+   "intent": [
+    "describe"
+   ],
+   "target": "mars.valles-marineris"
+  },
+  {
+   "say": "Where is Tycho?",
+   "intent": [
+    "show"
+   ],
+   "target": "moon.tycho"
+  },
+  {
+   "say": "Who was Carl Sagan?",
+   "intent": [
+    "describe"
+   ],
+   "target": "carl-sagan"
+  },
+  {
+   "say": "What did Hubble discover?",
+   "intent": [
+    "describe"
+   ],
+   "target": "hubble"
+  },
+  {
+   "say": "How old is the Sun?",
+   "intent": [
+    "answer",
+    "attribute"
+   ],
+   "target": "sun"
+  },
+  {
+   "say": "How hot is the Sun?",
+   "intent": [
+    "answer",
+    "attribute"
+   ],
+   "target": "sun"
+  },
+  {
+   "say": "Does Mars have moons?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "moons"
+  },
+  {
+   "say": "Does the Moon have air?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "moon",
+   "attribute": "atmosphere"
+  },
+  {
+   "say": "How long does it take Jupiter to go around the Sun?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "jupiter",
+   "attribute": "year"
+  },
+  {
+   "say": "How fast does Jupiter spin?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "jupiter",
+   "attribute": "day"
+  },
+  {
+   "say": "Could I breathe on Mars?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars",
+   "attribute": "atmosphere"
+  },
+  {
+   "say": "What is the biggest star?",
+   "intent": [
+    "answer"
+   ],
+   "target": "vy-canis-majoris"
+  },
+  {
+   "say": "What is the smallest planet?",
+   "intent": [
+    "answer"
+   ],
+   "target": "mercury"
+  },
+  {
+   "say": "Which planets can I see without a telescope?",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "Why does Saturn have rings?",
+   "intent": [
+    "answer"
+   ],
+   "target": "planetary-rings"
+  },
+  {
+   "say": "Why is Venus so hot?",
+   "intent": [
+    "answer"
+   ],
+   "target": "greenhouse-effect"
+  },
+  {
+   "say": "What are the northern lights?",
+   "intent": [
+    "describe",
+    "answer"
+   ],
+   "target": "solar-activity"
+  },
+  {
+   "say": "What is a light year?",
+   "intent": [
+    "answer"
+   ],
+   "target": "light-years"
+  },
+  {
+   "say": "What is the speed of light?",
+   "intent": [
+    "describe",
+    "answer"
+   ],
+   "target": "light-years"
+  },
+  {
+   "say": "When will Halley's Comet come back?",
+   "intent": [
+    "describe"
+   ],
+   "target": "halley"
+  },
+  {
+   "say": "Has anyone been to Mars?",
+   "intent": [
+    "answer"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "What's that bright star?",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "What is this crater?",
+   "pointedAt": "moon.copernicus",
+   "intent": [
+    "identify",
+    "describe"
+   ],
+   "target": "moon.copernicus"
+  },
+  {
+   "say": "And how big is it?",
+   "current": "mars.gale-crater",
+   "intent": [
+    "attribute"
+   ],
+   "target": "mars.gale-crater",
+   "attribute": "size"
+  },
+  {
+   "say": "How many moons does it have?",
+   "current": "saturn",
+   "intent": [
+    "attribute"
+   ],
+   "target": "saturn",
+   "attribute": "moons"
+  },
+  {
+   "say": "Who discovered it?",
+   "current": "pluto",
+   "intent": [
+    "attribute"
+   ],
+   "target": "pluto",
+   "attribute": "discovery"
+  },
+  {
+   "say": "Why is it red?",
+   "current": "mars",
+   "intent": [
+    "describe"
+   ],
+   "target": "mars"
+  },
+  {
+   "say": "What is the Webb telescope looking at?",
+   "intent": [
+    "describe"
+   ],
+   "target": "james-webb"
+  },
+  {
+   "say": "Is Mars bigger than Earth?",
+   "intent": [
+    "compare"
+   ],
+   "target": "mars",
+   "other": "earth"
+  },
+  {
+   "say": "Which is hotter, Venus or Mercury?",
+   "intent": [
+    "compare"
+   ],
+   "target": "venus",
+   "other": "mercury"
+  },
+  {
+   "say": "Tell me a fact",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "How many Earths fit in the Sun?",
+   "intent": [
+    "answer"
+   ]
+  },
+  {
+   "say": "What is Beetlejuice?",
+   "intent": [
+    "describe"
+   ],
+   "target": "betelgeuse"
+  },
+  {
+   "say": "How far is the Andromeda Galaxy?",
+   "intent": [
+    "attribute"
+   ],
+   "target": "andromeda-galaxy",
+   "attribute": "distance"
+  },
+  {
+   "say": "Take me to the center of the galaxy",
+   "intent": [
+    "travel"
+   ]
+  },
+  {
+   "say": "Where did the Moon come from?",
+   "intent": [
+    "show",
+    "describe"
+   ],
+   "target": "moon"
+  },
+  {
+   "say": "What is TRAPPIST-1e?",
+   "intent": [
+    "describe"
+   ],
+   "target": "trappist-1e"
+  }
+ ]
+}

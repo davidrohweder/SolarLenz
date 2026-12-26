@@ -1,0 +1,224 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "solar-eclipse-2027-02-06",
+   "type": "solarEclipse",
+   "subtype": "annular",
+   "date": "2027-02-06",
+   "where": "Chile, Argentina, the Atlantic, West Africa",
+   "text": "A ring of sunlight stays visible for up to 7 minutes 51 seconds."
+  },
+  {
+   "id": "solar-eclipse-2027-08-02",
+   "type": "solarEclipse",
+   "subtype": "total",
+   "date": "2027-08-02",
+   "where": "Southern Spain, North Africa, Egypt, Saudi Arabia, Yemen",
+   "text": "Totality lasts up to 6 minutes 23 seconds, longest near Luxor in Egypt."
+  },
+  {
+   "id": "lunar-eclipse-2028-01-12",
+   "type": "lunarEclipse",
+   "subtype": "partial",
+   "date": "2028-01-12",
+   "text": "Only a tiny part of the Moon enters Earth's dark shadow."
+  },
+  {
+   "id": "solar-eclipse-2028-01-26",
+   "type": "solarEclipse",
+   "subtype": "annular",
+   "date": "2028-01-26",
+   "where": "Ecuador, Peru, Brazil, Portugal, Spain",
+   "text": "A ring eclipse lasting up to 10 minutes 27 seconds."
+  },
+  {
+   "id": "lunar-eclipse-2028-07-06",
+   "type": "lunarEclipse",
+   "subtype": "partial",
+   "date": "2028-07-06",
+   "text": "Part of the Moon passes through Earth's dark shadow."
+  },
+  {
+   "id": "solar-eclipse-2028-07-22",
+   "type": "solarEclipse",
+   "subtype": "total",
+   "date": "2028-07-22",
+   "where": "Australia, including Sydney, and New Zealand",
+   "text": "Totality lasts up to 5 minutes 10 seconds."
+  },
+  {
+   "id": "lunar-eclipse-2028-12-31",
+   "type": "lunarEclipse",
+   "subtype": "total",
+   "date": "2028-12-31",
+   "where": "Eastern Europe, Asia, Australia",
+   "text": "A red Moon for about 71 minutes on New Year's Eve."
+  },
+  {
+   "id": "solar-eclipse-2029-01-14",
+   "type": "solarEclipse",
+   "subtype": "partial",
+   "date": "2029-01-14",
+   "where": "North and Central America",
+   "text": "Part of the Sun is covered."
+  },
+  {
+   "id": "solar-eclipse-2029-06-12",
+   "type": "solarEclipse",
+   "subtype": "partial",
+   "date": "2029-06-12",
+   "where": "Northern Europe, the Arctic, Alaska, Canada",
+   "text": "Part of the Sun is covered."
+  },
+  {
+   "id": "lunar-eclipse-2029-06-26",
+   "type": "lunarEclipse",
+   "subtype": "total",
+   "date": "2029-06-26",
+   "text": "The whole Moon passes through Earth's dark shadow."
+  },
+  {
+   "id": "solar-eclipse-2029-07-11",
+   "type": "solarEclipse",
+   "subtype": "partial",
+   "date": "2029-07-11",
+   "where": "Southern Chile and Argentina",
+   "text": "Part of the Sun is covered."
+  },
+  {
+   "id": "solar-eclipse-2029-12-05",
+   "type": "solarEclipse",
+   "subtype": "partial",
+   "date": "2029-12-05",
+   "where": "Far southern South America, Antarctica",
+   "text": "Part of the Sun is covered."
+  },
+  {
+   "id": "lunar-eclipse-2029-12-20",
+   "type": "lunarEclipse",
+   "subtype": "total",
+   "date": "2029-12-20",
+   "text": "The whole Moon passes through Earth's dark shadow."
+  },
+  {
+   "id": "solar-eclipse-2030-06-01",
+   "type": "solarEclipse",
+   "subtype": "annular",
+   "date": "2030-06-01",
+   "where": "North Africa, Greece, Turkey, Russia, China, Japan",
+   "text": "A ring eclipse lasting up to 5 minutes 21 seconds."
+  },
+  {
+   "id": "lunar-eclipse-2030-06-15",
+   "type": "lunarEclipse",
+   "subtype": "partial",
+   "date": "2030-06-15",
+   "text": "About half of the Moon is covered by Earth's dark shadow."
+  },
+  {
+   "id": "solar-eclipse-2030-11-25",
+   "type": "solarEclipse",
+   "subtype": "total",
+   "date": "2030-11-25",
+   "where": "Namibia, Botswana, South Africa, Australia",
+   "text": "Totality lasts up to 3 minutes 44 seconds."
+  },
+  {
+   "id": "solar-eclipse-2031-05-21",
+   "type": "solarEclipse",
+   "subtype": "annular",
+   "date": "2031-05-21",
+   "where": "Southern Africa, India, Malaysia, Indonesia",
+   "text": "A ring eclipse lasting up to 5 minutes 26 seconds."
+  },
+  {
+   "id": "solar-eclipse-2031-11-14",
+   "type": "solarEclipse",
+   "subtype": "hybrid",
+   "date": "2031-11-14",
+   "where": "Pacific Ocean, Panama",
+   "text": "Total in some places and ring-shaped in others."
+  },
+  {
+   "id": "meteor-shower-quadrantids",
+   "type": "meteorShower",
+   "subtype": "Quadrantids",
+   "peak": "01-03",
+   "where": "Northern half of Earth",
+   "text": "A short, sharp shower that can reach about 100 meteors an hour under perfect skies."
+  },
+  {
+   "id": "meteor-shower-lyrids",
+   "type": "meteorShower",
+   "subtype": "Lyrids",
+   "peak": "04-22",
+   "where": "Best in the north",
+   "text": "About 18 meteors an hour, with a surprise outburst now and then."
+  },
+  {
+   "id": "meteor-shower-eta-aquariids",
+   "type": "meteorShower",
+   "subtype": "Eta Aquariids",
+   "peak": "05-06",
+   "where": "Best in the south",
+   "text": "Fast meteors from Halley's Comet, about 50 an hour."
+  },
+  {
+   "id": "meteor-shower-southern-delta-aquariids",
+   "type": "meteorShower",
+   "subtype": "Southern Delta Aquariids",
+   "peak": "07-30",
+   "where": "Best in the south",
+   "text": "About 25 faint meteors an hour."
+  },
+  {
+   "id": "meteor-shower-perseids",
+   "type": "meteorShower",
+   "subtype": "Perseids",
+   "peak": "08-12",
+   "where": "Best in the north",
+   "text": "A favourite summer shower, with about 100 meteors an hour under perfect skies."
+  },
+  {
+   "id": "meteor-shower-orionids",
+   "type": "meteorShower",
+   "subtype": "Orionids",
+   "peak": "10-21",
+   "where": "Everywhere",
+   "text": "Fast meteors from Halley's Comet, about 20 an hour."
+  },
+  {
+   "id": "meteor-shower-taurids",
+   "type": "meteorShower",
+   "subtype": "Taurids",
+   "peak": "11-05",
+   "where": "Everywhere",
+   "text": "Only a few an hour, but some are bright fireballs from Comet Encke."
+  },
+  {
+   "id": "meteor-shower-leonids",
+   "type": "meteorShower",
+   "subtype": "Leonids",
+   "peak": "11-17",
+   "where": "Everywhere",
+   "text": "Usually about 15 an hour, with rare storms of thousands."
+  },
+  {
+   "id": "meteor-shower-geminids",
+   "type": "meteorShower",
+   "subtype": "Geminids",
+   "peak": "12-14",
+   "where": "Everywhere, best in the north",
+   "text": "The richest shower of the year, with up to 150 meteors an hour under perfect skies."
+  },
+  {
+   "id": "meteor-shower-ursids",
+   "type": "meteorShower",
+   "subtype": "Ursids",
+   "peak": "12-22",
+   "where": "Northern half of Earth",
+   "text": "A quiet shower near the winter solstice, about 10 an hour."
+  }
+ ]
+}

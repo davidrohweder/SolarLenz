@@ -1,0 +1,1777 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "nuclear-fusion",
+   "title": "How stars shine",
+   "category": "Stars",
+   "aliases": [
+    "fusion",
+    "why does the sun shine",
+    "how does the sun work",
+    "what is the sun made of"
+   ],
+   "spoken": "Stars shine because hydrogen in their cores is squeezed until it fuses into helium. That releases enormous energy, which slowly travels out and leaves as light.",
+   "text": {
+    "explorer": "Deep inside a star, tiny bits of gas are squashed together. When they join up, they give out light and heat.",
+    "student": "A star's core is so hot and crowded that hydrogen nuclei fuse into helium. The helium weighs slightly less, and the missing mass becomes energy.",
+    "expert": "Low-mass stars use mainly the proton-proton chain and hotter stars the CNO cycle, whose rate depends steeply on temperature. Outward pressure balances gravity in hydrostatic equilibrium."
+   },
+   "related": [
+    "sun",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "solar-activity",
+   "title": "Sunspots, flares and auroras",
+   "category": "The Sun",
+   "aliases": [
+    "aurora",
+    "northern lights",
+    "southern lights",
+    "solar flare",
+    "solar storm",
+    "space weather",
+    "sunspots",
+    "coronal mass ejection",
+    "what causes the northern lights"
+   ],
+   "spoken": "Auroras happen when charged particles from the Sun are guided by Earth's magnetic field into the upper air near the poles, where they make gases glow green, red and purple.",
+   "text": {
+    "explorer": "The Sun sometimes throws out bits of itself. When they reach Earth, the sky near the poles can glow green and pink!",
+    "student": "Sunspots are cooler, magnetic patches on the Sun. Flares and eruptions near them can send particles to Earth, causing auroras and sometimes trouble for satellites and power lines.",
+    "expert": "Green aurora at 557.7 nanometres comes from atomic oxygen near 100 to 150 kilometres up. The strongest recorded storm was the Carrington Event of 1859. The storm of May 2024 was the strongest in two decades."
+   },
+   "related": [
+    "sun",
+    "magnetic-fields",
+    "parker-solar-probe"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "life-cycle-of-stars",
+   "title": "The life and death of stars",
+   "category": "Stars",
+   "aliases": [
+    "how do stars die",
+    "what happens when a star dies",
+    "red giant",
+    "will the sun explode",
+    "when will the sun die",
+    "star life cycle"
+   ],
+   "spoken": "Stars are born in clouds of gas, shine for millions or billions of years, and then die. Small stars like the Sun fade into white dwarfs. The heaviest ones explode and leave neutron stars or black holes.",
+   "text": {
+    "explorer": "Stars are born, grow old and die. Our Sun has billions of years left, so don't worry! It is too small to explode.",
+    "student": "A star's mass decides its fate. The Sun will become a red giant in about five billion years, then a white dwarf. Stars over about eight times its mass explode as supernovas.",
+    "expert": "Main-sequence lifetime falls steeply with mass, roughly as mass to the power of minus 2.5. Core collapse follows iron core growth past about 1.4 solar masses."
+   },
+   "related": [
+    "sun",
+    "white-dwarfs",
+    "neutron-stars",
+    "black-holes",
+    "supernovas",
+    "betelgeuse"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "birth-of-stars",
+   "title": "How stars are born",
+   "category": "Stars",
+   "aliases": [
+    "star formation",
+    "stellar nursery",
+    "where do stars come from",
+    "how are stars made"
+   ],
+   "spoken": "Stars are born when part of a cold cloud of gas and dust collapses under its own gravity. The middle gets hotter and denser until fusion begins.",
+   "text": {
+    "explorer": "Stars are born inside big, cold clouds. Gravity squeezes the cloud into a ball until it lights up!",
+    "student": "Clumps in giant clouds collapse and spin into discs with a young star in the centre. Planets can form from the leftover disc.",
+    "expert": "Collapse begins when a clump exceeds its Jeans mass. Magnetic fields, turbulence and feedback keep efficiency low, at a few percent per free-fall time or less."
+   },
+   "related": [
+    "orion-nebula",
+    "eagle-nebula",
+    "nuclear-fusion",
+    "birth-of-the-solar-system"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "red-dwarfs",
+   "title": "Red dwarfs",
+   "category": "Stars",
+   "aliases": [
+    "red dwarf",
+    "smallest stars",
+    "most common stars"
+   ],
+   "spoken": "Red dwarfs are small, cool, dim stars. They are the most common kind, about three out of four stars, and they can live for trillions of years.",
+   "text": {
+    "explorer": "Red dwarfs are little red stars that live for a super long time.",
+    "student": "They burn fuel so slowly that none has ever died of old age. You can't see any of them without a telescope.",
+    "expert": "M dwarfs below about 0.35 solar masses are fully convective and mix their hydrogen. Their flares may strip the air from close-in planets."
+   },
+   "related": [
+    "proxima-centauri",
+    "trappist-1",
+    "barnards-star"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "white-dwarfs",
+   "title": "White dwarfs",
+   "category": "Stars",
+   "aliases": [
+    "white dwarf",
+    "dead star"
+   ],
+   "spoken": "A white dwarf is the small, hot core left behind when a star like the Sun dies. It has about the mass of the Sun in a ball the size of Earth.",
+   "text": {
+    "explorer": "When a star like our Sun gets old, it leaves behind a tiny, hot, glowing ball.",
+    "student": "White dwarfs no longer make energy, so they slowly cool over billions of years. A teaspoon of one weighs several tonnes.",
+    "expert": "Electron degeneracy pressure supports them up to the Chandrasekhar limit of about 1.4 solar masses. Accretion past that point can trigger a type Ia supernova."
+   },
+   "related": [
+    "sirius-b",
+    "ring-nebula",
+    "life-cycle-of-stars",
+    "subrahmanyan-chandrasekhar"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "neutron-stars",
+   "title": "Neutron stars and pulsars",
+   "category": "Stars",
+   "aliases": [
+    "neutron star",
+    "pulsar",
+    "magnetar",
+    "densest star"
+   ],
+   "spoken": "A neutron star is the crushed core of an exploded star. It is only about 20 kilometres wide but heavier than the Sun, and some spin hundreds of times a second.",
+   "text": {
+    "explorer": "A neutron star is as small as a city but heavier than the Sun! A spoonful would weigh as much as a mountain.",
+    "student": "Some neutron stars send out beams that sweep past us like a lighthouse. We call those pulsars.",
+    "expert": "Maximum masses lie near 2.2 to 2.3 solar masses, constrained by NICER radii and the merger GW170817. The fastest known pulsar spins 716 times a second."
+   },
+   "related": [
+    "crab-pulsar",
+    "psr-b1919-21",
+    "sgr-1806-20",
+    "supernovas",
+    "gravitational-waves"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ],
+   "spokenImperial": "A neutron star is the crushed core of an exploded star. It is only about 12 miles wide but heavier than the Sun, and some spin hundreds of times a second."
+  },
+  {
+   "id": "black-holes",
+   "title": "Black holes",
+   "category": "Stars",
+   "aliases": [
+    "black hole",
+    "event horizon",
+    "what happens if you fall into a black hole",
+    "spaghettification",
+    "singularity",
+    "can a black hole eat earth",
+    "will a black hole eat us"
+   ],
+   "spoken": "A black hole is a place where gravity is so strong that nothing can escape, not even light. Many form when very heavy stars collapse. None is close enough to threaten Earth.",
+   "text": {
+    "explorer": "A black hole pulls so hard that even light can't get out. They are very far away, so we are safe!",
+    "student": "The edge is called the event horizon. Black holes don't suck things in like vacuum cleaners: if the Sun became one, Earth would keep orbiting just the same.",
+    "expert": "A non-rotating hole has a horizon radius of about 3 kilometres per solar mass. Tidal forces at the horizon are weaker for larger holes, so you could cross a supermassive one's horizon intact."
+   },
+   "facts": [
+    "The nearest known black hole, Gaia BH1, is about 1,560 light-years away.",
+    "Time runs slower near a black hole, as seen from far away.",
+    "Falling into a small one would stretch you like spaghetti. Scientists really call this spaghettification."
+   ],
+   "related": [
+    "sagittarius-a-star",
+    "m87-star",
+    "cygnus-x-1",
+    "stephen-hawking",
+    "gravitational-waves"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "supernovas",
+   "title": "Exploding stars",
+   "category": "Stars",
+   "aliases": [
+    "supernova",
+    "star explosion",
+    "exploding star",
+    "nova",
+    "what is a supernova"
+   ],
+   "spoken": "A supernova is the explosion of a star. For a few weeks it can outshine a whole galaxy, and it scatters elements that later become new stars, planets and people.",
+   "text": {
+    "explorer": "Sometimes a giant star goes BOOM! It makes some of the stuff that you are made of.",
+    "student": "Very heavy stars explode when their cores collapse. White dwarfs can explode too, if they gain too much mass. Oxygen, iron and many other elements spread out this way.",
+    "expert": "Core-collapse events release about 10 to the power 46 joules, 99 percent as neutrinos. Type Ia supernovas are standardisable candles that revealed cosmic acceleration."
+   },
+   "related": [
+    "crab-nebula",
+    "betelgeuse",
+    "neutron-stars",
+    "dark-energy",
+    "ingredients-of-life"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "brown-dwarfs",
+   "title": "Brown dwarfs",
+   "category": "Stars",
+   "aliases": [
+    "brown dwarf",
+    "failed star"
+   ],
+   "spoken": "Brown dwarfs are bigger than planets but too small to shine like stars. They glow faintly with leftover heat.",
+   "text": {
+    "explorer": "A brown dwarf is a not-quite star. It is too small to light up properly.",
+    "student": "They weigh between about 13 and 80 times as much as Jupiter. Some have clouds of hot minerals.",
+    "expert": "Above about 13 Jupiter masses they can fuse deuterium; sustained hydrogen fusion needs about 75 to 80. The coldest known, WISE 0855, is below freezing."
+   },
+   "related": [
+    "luhman-16",
+    "red-dwarfs"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "double-stars",
+   "title": "Double stars",
+   "category": "Stars",
+   "aliases": [
+    "binary star",
+    "binary stars",
+    "two suns",
+    "star pairs"
+   ],
+   "spoken": "Many stars come in pairs or larger groups that orbit each other. Nearly half of Sun-like stars have at least one partner, but our Sun travels alone.",
+   "text": {
+    "explorer": "Lots of stars have a best friend that they dance around with!",
+    "student": "Watching two stars orbit lets astronomers weigh them. Some planets orbit both stars at once.",
+    "expert": "Multiplicity rises with mass, from about a quarter of M dwarfs to most O stars. Mass transfer in close pairs drives novae, X-ray binaries and mergers."
+   },
+   "related": [
+    "castor",
+    "algol",
+    "kepler-16b"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "variable-stars",
+   "title": "Stars that change brightness",
+   "category": "Stars",
+   "aliases": [
+    "variable star",
+    "cepheid",
+    "pulsating star"
+   ],
+   "spoken": "Variable stars change in brightness. Some swell and shrink, some are blocked by a partner, and some erupt.",
+   "text": {
+    "explorer": "Some stars get brighter and dimmer, like a slow night light.",
+    "student": "Cepheid stars pulse in a regular way: the longer the pulse, the brighter the star. That makes them handy for measuring distances.",
+    "expert": "The kappa mechanism in the helium ionisation zone drives pulsation of stars in the instability strip."
+   },
+   "related": [
+    "mira",
+    "algol",
+    "polaris",
+    "henrietta-leavitt"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "why-stars-twinkle",
+   "title": "Why stars twinkle",
+   "category": "The night sky",
+   "aliases": [
+    "why do stars twinkle",
+    "twinkling",
+    "how to tell a planet from a star"
+   ],
+   "spoken": "Stars twinkle because their light bends as it passes through moving air above us. In space, stars shine steadily. Planets usually don't twinkle, which is a handy way to tell them apart.",
+   "text": {
+    "explorer": "The stars aren't really twinkling. Our wobbly air makes them look that way!",
+    "student": "Stars are so far away that they look like single points, so moving air easily shifts their light. Planets look like tiny discs, and their light averages out.",
+    "expert": "Scintillation comes from refractive-index changes in turbulent air. Large observatories correct for it using adaptive optics with laser guide stars."
+   },
+   "related": [
+    "sirius",
+    "telescopes"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "finding-your-way-around-the-sky",
+   "title": "Finding your way around the night sky",
+   "category": "The night sky",
+   "aliases": [
+    "how to find the north star",
+    "find polaris",
+    "stargazing",
+    "constellations",
+    "how do i find constellations",
+    "big dipper",
+    "plough",
+    "southern cross",
+    "which way is north"
+   ],
+   "spoken": "In the north, find the Big Dipper. The two stars at the end of its bowl point to Polaris, the North Star. In the south, the Southern Cross points toward the south pole of the sky.",
+   "text": {
+    "explorer": "Look for the Big Dipper, which is shaped like a saucepan. It helps you find the North Star!",
+    "student": "Constellations are 88 official areas of the sky. Give your eyes 20 minutes to get used to the dark, and use a red light to read a map.",
+    "expert": "The Big Dipper is an asterism in Ursa Major, not a constellation. Dubhe and Merak point to Polaris at about five times their separation. The stars rise about four minutes earlier each day."
+   },
+   "related": [
+    "polaris",
+    "precession"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "precession",
+   "title": "Earth's slow wobble",
+   "category": "Earth and Moon",
+   "aliases": [
+    "precession",
+    "axial precession",
+    "will the north star change",
+    "wobble"
+   ],
+   "spoken": "Earth wobbles like a spinning top, once every 26,000 years. That slowly changes which star is the North Star.",
+   "text": {
+    "explorer": "Earth wobbles very slowly, like a spinning top that is getting tired.",
+    "student": "Because of the wobble, Vega will be near the north pole of the sky in about 12,000 years. It also moved the zodiac dates away from where the Sun really is.",
+    "expert": "The Sun and Moon pull on Earth's equatorial bulge and cause a precession of about 50.3 arcseconds a year."
+   },
+   "related": [
+    "polaris",
+    "vega",
+    "seasons"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "day-and-night",
+   "title": "Day and night",
+   "category": "Earth and Moon",
+   "aliases": [
+    "why is there day and night",
+    "why does the sun set",
+    "sunrise",
+    "sunset",
+    "why is the sky blue",
+    "why is the sky dark at night",
+    "how long is a day",
+    "sidereal day"
+   ],
+   "spoken": "We have day and night because Earth spins once every 24 hours. When your side faces the Sun, it is day. The Sun isn't moving around us, we are turning.",
+   "text": {
+    "explorer": "Earth spins like a slow merry-go-round. When we face the Sun, it is day. When we turn away, it is night!",
+    "student": "Earth turns from west to east, so the Sun seems to rise in the east. By day, air scatters blue light the most, which makes the sky look blue.",
+    "expert": "The rotation period relative to the stars is 23 hours 56 minutes 4 seconds. The extra four minutes bring the Sun back to the same place as Earth moves along its orbit."
+   },
+   "related": [
+    "earth",
+    "seasons"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "seasons",
+   "title": "Why we have seasons",
+   "category": "Earth and Moon",
+   "aliases": [
+    "why do we have seasons",
+    "summer",
+    "winter",
+    "solstice",
+    "equinox",
+    "what causes seasons"
+   ],
+   "spoken": "We have seasons because Earth is tilted. When your half of the planet leans toward the Sun, days are longer and light is stronger, so it is summer. It is not about being closer to the Sun.",
+   "text": {
+    "explorer": "Earth leans over a little. When your part leans toward the Sun, it is summer. When it leans away, it is winter!",
+    "student": "The tilt is about 23.4 degrees. When it is summer in the north, it is winter in the south. Earth is actually closest to the Sun in January.",
+    "expert": "Orbital eccentricity is only 0.017, changing sunlight by about 7 percent over a year. Slow changes in tilt, eccentricity and precession, the Milankovitch cycles, pace the ice ages."
+   },
+   "related": [
+    "earth",
+    "uranus",
+    "day-and-night"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "tides",
+   "title": "Ocean tides",
+   "category": "Earth and Moon",
+   "aliases": [
+    "tide",
+    "why are there tides",
+    "high tide",
+    "low tide",
+    "how does the moon cause tides"
+   ],
+   "spoken": "Tides happen because the Moon's gravity, helped by the Sun, stretches the oceans. As Earth turns, most coasts pass through two high tides a day.",
+   "text": {
+    "explorer": "The Moon pulls on the sea and makes it go up and down at the beach!",
+    "student": "The Moon pulls harder on the near side of Earth than on the far side. That difference makes two bulges of water. When Sun and Moon line up, tides are bigger, and we call them spring tides.",
+    "expert": "Tidal acceleration falls as the cube of distance, so the Sun's effect is about 46 percent of the Moon's. Friction slows Earth's spin and moves the Moon outward by 3.8 centimetres a year."
+   },
+   "related": [
+    "moon",
+    "earth",
+    "tidal-heating"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "moon-phases",
+   "title": "Phases of the Moon",
+   "category": "Earth and Moon",
+   "aliases": [
+    "why does the moon change shape",
+    "full moon",
+    "new moon",
+    "crescent",
+    "lunar phases",
+    "blue moon",
+    "supermoon",
+    "dark side of the moon"
+   ],
+   "spoken": "The Moon seems to change shape because we see different amounts of its sunlit half as it goes around Earth. The full cycle takes about 29 and a half days.",
+   "text": {
+    "explorer": "The Sun lights up half of the Moon. Sometimes we see all of the bright half, and sometimes just a slice.",
+    "student": "At full Moon we see the whole lit side. At new Moon the lit side faces away. The far side gets just as much sunlight as the near side, so it isn't really a dark side.",
+    "expert": "The synodic month averages 29.53 days. Libration lets us see about 59 percent of the surface over time."
+   },
+   "related": [
+    "moon",
+    "solar-and-lunar-eclipses"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "solar-and-lunar-eclipses",
+   "title": "Eclipses",
+   "category": "Earth and Moon",
+   "aliases": [
+    "eclipse",
+    "solar eclipse",
+    "lunar eclipse",
+    "blood moon",
+    "when is the next eclipse",
+    "next solar eclipse",
+    "next lunar eclipse",
+    "total eclipse"
+   ],
+   "spoken": "In a solar eclipse, the Moon passes in front of the Sun. In a lunar eclipse, the Moon moves through Earth's shadow and often turns red. The next total solar eclipse is on 2 August 2027.",
+   "text": {
+    "explorer": "Sometimes the Moon covers the Sun and the day goes dark! Never look at the Sun without special glasses.",
+    "student": "The Sun is 400 times wider than the Moon but also about 400 times farther away, so they look the same size. Eclipses don't happen every month, because the Moon's orbit is tilted by five degrees.",
+    "expert": "Eclipses need the syzygy to happen close to a lunar node and repeat in the 18-year Saros cycle. In about 600 million years the Moon will be too far away for total solar eclipses."
+   },
+   "related": [
+    "sun",
+    "moon",
+    "moon-phases"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "greenhouse-effect",
+   "title": "The greenhouse effect",
+   "category": "Planets",
+   "aliases": [
+    "global warming",
+    "why is venus so hot",
+    "climate change",
+    "carbon dioxide"
+   ],
+   "spoken": "Some gases in a planet's air let sunlight in but slow the heat from leaving. That is the greenhouse effect. It keeps Earth warm enough for life, and it makes Venus hotter than an oven.",
+   "text": {
+    "explorer": "Some gases act like a blanket around a planet and keep it cosy, or much too hot!",
+    "student": "Without any greenhouse effect, Earth's average would be about minus 18 degrees Celsius instead of plus 15. People have raised carbon dioxide by about half since the 1700s, and the planet is warming.",
+    "expert": "Greenhouse gases absorb thermal infrared and re-emit it from higher, colder layers, reducing outgoing radiation. Doubling carbon dioxide adds about 3.7 to 3.9 watts per square metre."
+   },
+   "related": [
+    "venus",
+    "earth"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "magnetic-fields",
+   "title": "Magnetic shields",
+   "category": "Planets",
+   "aliases": [
+    "magnetosphere",
+    "magnetic field",
+    "van allen belts",
+    "why does a compass point north"
+   ],
+   "spoken": "Some worlds have a magnetic field made by moving metal or salty fluid inside them. Earth's field steers away much of the wind of particles from the Sun.",
+   "text": {
+    "explorer": "Earth is like a giant magnet. Its invisible shield helps to protect us.",
+    "student": "Moving liquid iron in Earth's core makes the field that turns a compass. Jupiter's is far stronger. Mars lost its field long ago.",
+    "expert": "Dynamos need a conducting fluid, energy to stir it and rotation. Earth's field has reversed many times, most recently about 780,000 years ago."
+   },
+   "related": [
+    "earth",
+    "jupiter",
+    "ganymede",
+    "solar-activity"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "planetary-rings",
+   "title": "Planets with rings",
+   "category": "Planets",
+   "aliases": [
+    "rings",
+    "which planets have rings",
+    "what are rings made of",
+    "why does saturn have rings"
+   ],
+   "spoken": "Rings are huge numbers of small pieces of ice and rock circling a planet. Saturn's are the brightest, but Jupiter, Uranus and Neptune have rings too, and so do some small worlds.",
+   "text": {
+    "explorer": "Rings are made of lots of icy bits and rocks. Four planets have them!",
+    "student": "Close to a planet, tides stop pieces from clumping into a moon. That zone ends at the Roche limit. Haumea, Quaoar, Chariklo and Chiron have rings as well.",
+    "expert": "Resonances with moons shape gaps, edges and waves. Quaoar's rings lie beyond the classical Roche limit, which challenges the simple picture."
+   },
+   "related": [
+    "saturn",
+    "quaoar",
+    "chariklo"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "ice-giants",
+   "title": "Ice giants and gas giants",
+   "category": "Planets",
+   "aliases": [
+    "gas giant",
+    "ice giant",
+    "rocky planets",
+    "terrestrial planets",
+    "types of planets",
+    "can you land on jupiter",
+    "what are the types of planets"
+   ],
+   "spoken": "Our solar system has four small rocky planets, two gas giants, Jupiter and Saturn, and two ice giants, Uranus and Neptune. The giants have no solid surface to land on.",
+   "text": {
+    "explorer": "Four planets are rocky, like Earth. Four are giants made of gas and icy stuff, and you couldn't stand on them!",
+    "student": "Gas giants are mostly hydrogen and helium. Ice giants hold more water, ammonia and methane. The word ice is confusing, because inside they are hot fluids.",
+    "expert": "Beyond the snow line, solid ice let cores grow quickly and capture gas. Uranus and Neptune may have run out of time or gas, which left them with only 10 to 20 percent hydrogen and helium."
+   },
+   "related": [
+    "uranus",
+    "neptune",
+    "jupiter",
+    "saturn"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "what-is-a-planet",
+   "title": "What makes a planet",
+   "category": "Planets",
+   "aliases": [
+    "definition of a planet",
+    "why is pluto not a planet",
+    "is pluto a planet",
+    "dwarf planet",
+    "how many planets are there",
+    "how many planets"
+   ],
+   "spoken": "Our solar system has eight planets. A planet orbits the Sun, is round, and has cleared other objects from its path. Pluto fails the last test, so it is a dwarf planet.",
+   "text": {
+    "explorer": "There are eight planets! Pluto is called a dwarf planet now.",
+    "student": "The rule was agreed in 2006 by the International Astronomical Union. It officially recognises five dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris. There are probably many more.",
+    "expert": "The clearing criterion can be made quantitative with Margot's or Stern and Levison's discriminants, which separate the eight planets from the rest by orders of magnitude. The definition does not formally cover exoplanets."
+   },
+   "related": [
+    "pluto",
+    "eris",
+    "ceres"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "planet-nine",
+   "title": "Is there a ninth planet?",
+   "category": "Planets",
+   "aliases": [
+    "planet nine",
+    "planet x",
+    "planet 9",
+    "nibiru",
+    "hidden planet"
+   ],
+   "spoken": "Some astronomers suspect that a large hidden planet orbits far beyond Neptune, because some distant bodies move in similar ways. Nobody has found it. Nibiru, a planet said to threaten Earth, is a myth.",
+   "text": {
+    "explorer": "Maybe there is another big planet hiding far, far away. People are still looking!",
+    "student": "If it exists, it may weigh several times as much as Earth and take thousands of years to orbit. Others think that the pattern is just caused by where telescopes have looked.",
+    "expert": "Batygin and Brown proposed it in 2016 to explain clustering of extreme trans-Neptunian orbits. The Rubin Observatory survey, which began in 2026, should test much of the predicted range."
+   },
+   "related": [
+    "sedna",
+    "vera-rubin-observatory",
+    "neptune"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "tidal-heating",
+   "title": "Heat from squeezing",
+   "category": "Planets",
+   "aliases": [
+    "tidal heating",
+    "why does io have volcanoes"
+   ],
+   "spoken": "When a moon's distance from its planet keeps changing, gravity squeezes it again and again. That makes heat, enough to melt rock on Io and keep oceans liquid under ice.",
+   "text": {
+    "explorer": "Bend a paper clip back and forth and it gets warm. Gravity does that to some moons!",
+    "student": "Io, Europa and Ganymede tug on each other in step, so their orbits stay slightly oval and the squeezing never stops.",
+    "expert": "Dissipation scales with eccentricity squared and strongly with orbital frequency, and depends on the ratio k2 over Q of the moon."
+   },
+   "related": [
+    "io",
+    "europa",
+    "enceladus",
+    "tides"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "volcanoes-in-space",
+   "title": "Volcanoes on other worlds",
+   "category": "Planets",
+   "aliases": [
+    "volcanoes",
+    "biggest volcano",
+    "tallest volcano",
+    "tallest mountain in the solar system",
+    "ice volcano",
+    "cryovolcano"
+   ],
+   "spoken": "Other worlds have volcanoes too. Mars has the tallest one known, Olympus Mons. Io has the most active ones, and some icy moons erupt water or ice.",
+   "text": {
+    "explorer": "Other worlds have volcanoes! Some of them shoot out ice instead of fire.",
+    "student": "Olympus Mons is about 22 kilometres high. Venus has more volcanoes than any other planet. Enceladus sprays water from its south pole.",
+    "expert": "Low Martian gravity and the absence of plate motion let lava pile up in one place for over a billion years."
+   },
+   "related": [
+    "mars",
+    "io",
+    "venus",
+    "enceladus"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "ocean-worlds",
+   "title": "Hidden oceans",
+   "category": "Life",
+   "aliases": [
+    "ocean worlds",
+    "is there water in space",
+    "water on other planets",
+    "is there water on other planets",
+    "which moons have oceans"
+   ],
+   "spoken": "Several icy moons probably hide salty oceans under their surfaces, including Europa, Enceladus and Ganymede. Together they may hold far more water than Earth.",
+   "text": {
+    "explorer": "Some moons have secret oceans under thick ice!",
+    "student": "The evidence comes from magnetic readings, wobbles and water plumes. These oceans are among the best places to look for life beyond Earth.",
+    "expert": "Enceladus has a confirmed global ocean from its libration. Europa and Ganymede have strong magnetic evidence; Callisto, Dione, Mimas, Triton and Pluto are candidates."
+   },
+   "related": [
+    "europa",
+    "enceladus",
+    "ganymede",
+    "titan"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "life-in-the-universe",
+   "title": "Is there life beyond Earth?",
+   "category": "Life",
+   "aliases": [
+    "aliens",
+    "are aliens real",
+    "is there life on other planets",
+    "is there life on mars",
+    "extraterrestrial life",
+    "are we alone",
+    "ufo",
+    "have we found aliens"
+   ],
+   "spoken": "We don't know yet. Nobody has found confirmed life beyond Earth, but scientists are looking on Mars, on icy moons, and in the air of planets around other stars.",
+   "text": {
+    "explorer": "Nobody has found aliens yet. But space is huge, and scientists are looking everywhere!",
+    "student": "Life as we know it needs liquid water, energy and certain chemicals. Mars once had all three, and Europa and Enceladus may have them now.",
+    "expert": "Potential biosignatures, such as the Cheyava Falls rock on Mars and the disputed gas on K2-18 b, all have possible non-biological explanations. A confirmed claim would need several independent lines of evidence."
+   },
+   "related": [
+    "mars",
+    "europa",
+    "enceladus",
+    "k2-18-b",
+    "search-for-intelligent-life",
+    "habitable-zone"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "search-for-intelligent-life",
+   "title": "Listening for signals",
+   "category": "Life",
+   "aliases": [
+    "seti",
+    "alien signals",
+    "fermi paradox",
+    "drake equation",
+    "wow signal",
+    "where is everybody",
+    "golden record"
+   ],
+   "spoken": "Astronomers have listened for signals from other civilisations since 1960. So far, none has been confirmed.",
+   "text": {
+    "explorer": "Scientists use giant dishes to listen for messages from space. So far, it is quiet.",
+    "student": "The puzzle of why we see nobody in such a big galaxy is called the Fermi paradox. The two Voyager spacecraft carry golden records with sounds of Earth, just in case.",
+    "expert": "The Drake equation organises what we don't know but can't give a number. Searches so far cover only a tiny part of the possible frequencies, directions and times."
+   },
+   "related": [
+    "frank-drake",
+    "jill-tarter",
+    "voyager-1",
+    "m13"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "ingredients-of-life",
+   "title": "We are made of star stuff",
+   "category": "Life",
+   "aliases": [
+    "star stuff",
+    "stardust",
+    "where do elements come from",
+    "are we made of stardust",
+    "where does gold come from"
+   ],
+   "spoken": "Most of the atoms in your body, apart from hydrogen, were made inside stars. When those stars died, they spread the atoms through space. You really are made of stardust.",
+   "text": {
+    "explorer": "You are made of stardust! The bits inside you were cooked up in stars long ago.",
+    "student": "Stars make carbon and oxygen. Exploding stars spread iron. Colliding neutron stars make much of the gold.",
+    "expert": "Hydrogen, helium and a trace of lithium date from the Big Bang. The kilonova of GW170817 confirmed r-process production of heavy elements."
+   },
+   "related": [
+    "supernovas",
+    "bennu",
+    "carl-sagan"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "habitable-zone",
+   "title": "The habitable zone",
+   "category": "Exoplanets",
+   "aliases": [
+    "goldilocks zone",
+    "habitable planet",
+    "which planets could support life",
+    "earth like planets",
+    "could we live on another planet"
+   ],
+   "spoken": "The habitable zone is the range of distances from a star where a planet could have liquid water on its surface. It is not too hot and not too cold.",
+   "text": {
+    "explorer": "It is like Goldilocks's porridge: not too hot, not too cold, just right for water!",
+    "student": "Being in the zone does not mean that a planet has water or life. It also needs the right air. Venus and Mars sit near the edges of our Sun's zone.",
+    "expert": "Conservative limits for the Sun run from about 0.95 to 1.67 astronomical units. Stellar activity, atmosphere and geology all matter, and oceans under ice lie outside this concept."
+   },
+   "related": [
+    "earth",
+    "trappist-1e",
+    "proxima-b",
+    "toi-700-d"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "finding-exoplanets",
+   "title": "How we find distant planets",
+   "category": "Exoplanets",
+   "aliases": [
+    "exoplanet",
+    "exoplanets",
+    "how many exoplanets are there",
+    "how do we find exoplanets",
+    "transit method",
+    "planets around other stars",
+    "other solar systems"
+   ],
+   "spoken": "Exoplanets are planets around other stars. As of December 2026, 6,488 have been confirmed. Most were found when they passed in front of their star and dimmed its light.",
+   "text": {
+    "explorer": "There are planets around other stars! We find them when a star blinks a tiny bit, because a planet goes past.",
+    "student": "Astronomers also look for stars that wobble as planets tug on them. A few planets have been photographed directly.",
+    "expert": "Transits give radius, and radial velocity gives minimum mass; together they give density. Gaia's fourth data release in December 2026 opened large-scale discovery by astrometry."
+   },
+   "related": [
+    "51-pegasi-b",
+    "kepler-telescope",
+    "tess",
+    "gaia",
+    "trappist-1"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "kinds-of-exoplanets",
+   "title": "Super-Earths and mini-Neptunes",
+   "category": "Exoplanets",
+   "aliases": [
+    "super earth",
+    "mini neptune",
+    "types of exoplanets",
+    "hycean"
+   ],
+   "spoken": "The most common planets found so far are bigger than Earth and smaller than Neptune. Our own solar system has nothing like them.",
+   "text": {
+    "explorer": "Lots of planets out there are in-between sizes that we don't have here.",
+    "student": "Super-Earths are probably rocky. Mini-Neptunes have thick, light atmospheres.",
+    "expert": "A gap in the size distribution near 1.8 Earth radii suggests that starlight or core heat strips the atmospheres of some planets."
+   },
+   "related": [
+    "gj-1214-b",
+    "lhs-1140-b",
+    "k2-18-b"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "hot-jupiters",
+   "title": "Hot Jupiters",
+   "category": "Exoplanets",
+   "aliases": [
+    "hot jupiter"
+   ],
+   "spoken": "Hot Jupiters are giant planets that circle very close to their stars, often in just a few days. They are roasting hot.",
+   "text": {
+    "explorer": "These giant planets are super close to their stars, so they are super hot!",
+    "student": "They were a surprise, because giants should form far from a star. They probably moved inward later.",
+    "expert": "They orbit about one percent of Sun-like stars or fewer. Migration through the disc and high-eccentricity tidal migration are the main explanations."
+   },
+   "related": [
+    "51-pegasi-b",
+    "wasp-12b",
+    "kelt-9b"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "near-earth-objects",
+   "title": "Asteroids that come near Earth",
+   "category": "Small worlds",
+   "aliases": [
+    "near earth asteroid",
+    "will an asteroid hit earth",
+    "is an asteroid going to hit earth",
+    "will an asteroid hit us",
+    "asteroid impact",
+    "killer asteroid",
+    "2024 yr4",
+    "what killed the dinosaurs",
+    "dinosaurs"
+   ],
+   "spoken": "Many asteroids come near Earth, and astronomers track them. No known large asteroid is on course to hit us in the next hundred years.",
+   "text": {
+    "explorer": "Scientists watch space rocks all the time. No big one is coming to hit us!",
+    "student": "A big asteroid did hit Earth 66 million years ago and wiped out most dinosaurs. NASA has found over 95 percent of near-Earth asteroids wider than one kilometre, and none is a threat this century.",
+    "expert": "Fewer than half of those larger than 140 metres have been found. The NEO Surveyor space telescope, planned for launch in 2027, should help close the gap."
+   },
+   "related": [
+    "bennu",
+    "apophis",
+    "planetary-defense"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "planetary-defense",
+   "title": "Protecting Earth from asteroids",
+   "category": "Small worlds",
+   "aliases": [
+    "planetary defence",
+    "stop an asteroid",
+    "how do we stop an asteroid"
+   ],
+   "spoken": "In 2022, NASA proved that we can push an asteroid. The DART spacecraft hit Dimorphos and changed its orbit by about half an hour.",
+   "text": {
+    "explorer": "We practised bumping a space rock out of the way, and it worked!",
+    "student": "Finding asteroids early matters most. With years of warning, a small nudge is enough to make one miss Earth.",
+    "expert": "DART delivered a momentum enhancement factor of about 3.6. Other ideas include gravity tractors and, as a last resort, nuclear standoff explosions."
+   },
+   "related": [
+    "dart",
+    "hera",
+    "dimorphos",
+    "near-earth-objects"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "meteors-and-meteorites",
+   "title": "Shooting stars",
+   "category": "Small worlds",
+   "aliases": [
+    "meteor",
+    "meteorite",
+    "shooting star",
+    "meteor shower",
+    "falling star",
+    "what is a shooting star",
+    "difference between meteor and meteorite"
+   ],
+   "spoken": "A shooting star is not a star. It is a bit of space dust or rock burning up as it hits our air. If a piece lands on the ground, it is called a meteorite.",
+   "text": {
+    "explorer": "A shooting star is a tiny bit of space dust that glows as it zips into our air. Make a wish!",
+    "student": "Meteor showers happen when Earth passes through dust left by a comet or asteroid. Good ones include the Perseids in August and the Geminids in December.",
+    "expert": "In space the object is a meteoroid. Typical shower meteors are sand-grain to pea sized, entering at 11 to 72 kilometres a second."
+   },
+   "related": [
+    "phaethon",
+    "swift-tuttle",
+    "halley",
+    "vesta"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "comets-explained",
+   "title": "What comets are",
+   "category": "Small worlds",
+   "aliases": [
+    "comet",
+    "what is a comet",
+    "comet tail",
+    "dirty snowball",
+    "difference between a comet and an asteroid"
+   ],
+   "spoken": "A comet is a ball of ice, dust and rock. When it nears the Sun, the ice turns to gas and makes a glowing cloud and tails millions of kilometres long.",
+   "text": {
+    "explorer": "A comet is like a dirty snowball. When it gets near the Sun, it grows a long, glowing tail!",
+    "student": "Comets often have two tails, one of dust and one of gas. The gas tail always points away from the Sun, even when the comet is moving away.",
+    "expert": "Asteroids are mostly rocky and comets icy, but the two overlap. Short-period comets come mainly from the scattered disc, long-period ones from the Oort Cloud."
+   },
+   "related": [
+    "halley",
+    "comet-67p",
+    "oort-cloud"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "interstellar-visitors",
+   "title": "Visitors from other stars",
+   "category": "Small worlds",
+   "aliases": [
+    "interstellar object",
+    "interstellar comet",
+    "is 3i atlas an alien",
+    "objects from another solar system"
+   ],
+   "spoken": "Three objects from other star systems have been seen passing through ours: ʻOumuamua in 2017, Borisov in 2019 and 3I/ATLAS in 2025. All of them can be explained as natural.",
+   "text": {
+    "explorer": "Three space rocks have visited us from other stars!",
+    "student": "We can tell because they move too fast for the Sun's gravity to hold them. They leave and never return.",
+    "expert": "An eccentricity above one that planetary encounters cannot explain marks an interstellar origin. The Rubin Observatory may find several more in the coming decade."
+   },
+   "related": [
+    "oumuamua",
+    "borisov",
+    "atlas-3i"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "birth-of-the-solar-system",
+   "title": "How the solar system formed",
+   "category": "Planets",
+   "aliases": [
+    "how did the solar system form",
+    "how was earth made",
+    "how old is the solar system",
+    "how old is the earth",
+    "where did earth come from",
+    "protoplanetary disc"
+   ],
+   "spoken": "The solar system formed about 4.6 billion years ago from a spinning cloud of gas and dust. The Sun formed in the middle, and the planets grew from the leftover disc.",
+   "text": {
+    "explorer": "Long ago, there was a giant cloud of dust and gas. It squashed together to make the Sun and all the planets.",
+    "student": "Near the Sun only rock and metal could stay solid, so small rocky planets formed there. Farther out, ice helped giant planets to grow.",
+    "expert": "The oldest solids, calcium-aluminium-rich inclusions, date to 4.567 billion years ago. Growth through pebble accretion and the streaming instability helps explain how giant cores formed within a few million years."
+   },
+   "related": [
+    "sun",
+    "earth",
+    "birth-of-stars",
+    "bennu"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "gravity",
+   "title": "Gravity",
+   "category": "How the universe works",
+   "aliases": [
+    "what is gravity",
+    "why do planets orbit",
+    "why don't planets fall into the sun",
+    "why do things fall",
+    "how much would i weigh",
+    "weightless",
+    "why do astronauts float",
+    "lagrange point"
+   ],
+   "spoken": "Gravity is the pull between things that have mass. It keeps your feet on the ground, the Moon around Earth, and the planets around the Sun.",
+   "text": {
+    "explorer": "Gravity pulls things together. It is why a ball comes down when you throw it up!",
+    "student": "Planets are always falling toward the Sun, but they also move sideways so fast that they keep missing it. That is what an orbit is. Astronauts float because they and their ship fall together.",
+    "expert": "Newton described gravity as a force falling with the square of distance. Einstein described it as curved spacetime, which explains Mercury's extra perihelion shift of 43 arcseconds per century."
+   },
+   "related": [
+    "isaac-newton",
+    "albert-einstein",
+    "relativity",
+    "rockets-and-orbits"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "relativity",
+   "title": "Einstein's relativity",
+   "category": "How the universe works",
+   "aliases": [
+    "relativity",
+    "time dilation",
+    "does time slow down in space",
+    "spacetime",
+    "e equals m c squared",
+    "time travel",
+    "can we time travel",
+    "wormhole",
+    "wormholes"
+   ],
+   "spoken": "Einstein showed that space and time are linked. Moving fast or being in strong gravity makes time run slower. The clocks on GPS satellites have to be corrected for it every day.",
+   "text": {
+    "explorer": "Time doesn't always tick at the same speed! If you flew super fast, you would come home a little younger than your friends.",
+    "student": "Heavy objects bend space and time, and that bending is what we feel as gravity. Wormholes are allowed on paper, but nobody has ever seen one.",
+    "expert": "GPS clocks gain about 38 microseconds a day net: 45 from weaker gravity minus 7 from speed. Predictions confirmed so far include light bending, frame dragging, gravitational waves and black hole shadows."
+   },
+   "related": [
+    "albert-einstein",
+    "black-holes",
+    "gravitational-waves",
+    "gravity"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "gravitational-waves",
+   "title": "Ripples in space",
+   "category": "How the universe works",
+   "aliases": [
+    "gravitational wave",
+    "ligo waves",
+    "colliding black holes"
+   ],
+   "spoken": "Gravitational waves are ripples in space itself, made when very heavy things like black holes collide. They were first detected in 2015.",
+   "text": {
+    "explorer": "When two black holes crash, space itself wobbles like jelly!",
+    "student": "The first signal came from two black holes over a billion light-years away. It changed the length of a four-kilometre detector by far less than the width of a proton.",
+    "expert": "LIGO, Virgo and KAGRA have now logged a few hundred candidate mergers. ESA's LISA, planned for the mid-2030s, will listen for much heavier black holes."
+   },
+   "related": [
+    "ligo",
+    "black-holes",
+    "neutron-stars"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "light-years",
+   "title": "Light-years and the speed of light",
+   "category": "How the universe works",
+   "aliases": [
+    "light year",
+    "light-year",
+    "what is a light year",
+    "speed of light",
+    "how fast is light",
+    "astronomical unit",
+    "parsec",
+    "can we travel faster than light",
+    "looking back in time"
+   ],
+   "spoken": "A light-year is a distance, not a time. It is how far light travels in one year, about 9.5 trillion kilometres. Light moves at almost 300,000 kilometres every second.",
+   "text": {
+    "explorer": "Light is the fastest thing there is. A light-year is how far it goes in a whole year. That is super far!",
+    "student": "When you look at a star 100 light-years away, you see it as it was 100 years ago. Looking far away is looking back in time.",
+    "expert": "One light-year is 9.4607 trillion kilometres, or 63,241 astronomical units. One parsec is 3.26 light-years. Nothing with mass can reach the speed of light."
+   },
+   "related": [
+    "measuring-distances",
+    "interstellar-travel"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ],
+   "spokenImperial": "A light-year is a distance, not a time. It is how far light travels in one year, about 5.9 trillion miles. Light moves at almost 190,000 miles every second."
+  },
+  {
+   "id": "measuring-distances",
+   "title": "How we measure distances in space",
+   "category": "How the universe works",
+   "aliases": [
+    "parallax",
+    "cosmic distance ladder",
+    "how do we know how far stars are",
+    "how do we measure distance in space"
+   ],
+   "spoken": "For near stars, astronomers measure how they shift as Earth goes around the Sun. That is called parallax. For farther ones, they compare how bright certain stars and explosions look with how bright they really are.",
+   "text": {
+    "explorer": "Hold up your thumb and close one eye, then the other. Your thumb jumps! We use that trick to measure stars.",
+    "student": "Distances are built up step by step, like the rungs of a ladder: radar for planets, parallax for stars, Cepheids for galaxies, supernovas for the farthest.",
+    "expert": "Gaia reaches parallax uncertainties of around 20 microarcseconds for bright stars. Local ladder measurements of the expansion rate disagree with the early-universe value, a problem called the Hubble tension."
+   },
+   "related": [
+    "61-cygni",
+    "gaia",
+    "henrietta-leavitt",
+    "small-magellanic-cloud"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "nebulas-explained",
+   "title": "Kinds of nebula",
+   "category": "Galaxies",
+   "aliases": [
+    "nebula",
+    "what is a nebula",
+    "nebulae",
+    "why are nebulas colorful",
+    "are nebula colors real"
+   ],
+   "spoken": "A nebula is a cloud of gas and dust in space. Some are places where stars are born, and others are left behind when stars die.",
+   "text": {
+    "explorer": "A nebula is a giant cloud in space. Some of them make baby stars!",
+    "student": "Some glow, some reflect starlight and some are dark. Pictures often use added colour to show different gases, so your eyes would see them as much paler.",
+    "expert": "Emission nebulae glow through recombination and forbidden lines, such as doubly ionised oxygen at 500.7 nanometres. Planetary nebulae have nothing to do with planets."
+   },
+   "related": [
+    "orion-nebula",
+    "ring-nebula",
+    "horsehead-nebula"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "star-clusters-explained",
+   "title": "Star clusters",
+   "category": "Galaxies",
+   "aliases": [
+    "star cluster",
+    "globular cluster",
+    "open cluster"
+   ],
+   "spoken": "Star clusters are groups of stars born together. Open clusters are young and loose. Globular clusters are old balls of up to millions of stars.",
+   "text": {
+    "explorer": "Stars sometimes live in big groups, like families.",
+    "student": "Because the stars in a cluster are the same age and distance, astronomers use them to learn how stars grow old.",
+    "expert": "The point where a cluster's stars leave the main sequence gives its age. The oldest Galactic globulars are about 12 to 13 billion years old."
+   },
+   "related": [
+    "pleiades",
+    "omega-centauri",
+    "m13"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "galaxies-explained",
+   "title": "What galaxies are",
+   "category": "Galaxies",
+   "aliases": [
+    "galaxy",
+    "what is a galaxy",
+    "how many galaxies are there",
+    "spiral galaxy",
+    "elliptical galaxy",
+    "will andromeda hit us",
+    "milky way andromeda collision",
+    "how many stars are there"
+   ],
+   "spoken": "A galaxy is a huge collection of stars, gas, dust and dark matter held together by gravity. There are at least hundreds of billions of them.",
+   "text": {
+    "explorer": "A galaxy is a giant city of stars. There are more galaxies than you could ever count!",
+    "student": "Some galaxies are spirals like ours, some are smooth ovals, and others have odd shapes. Galaxies grow by merging. Ours may or may not merge with Andromeda billions of years from now.",
+    "expert": "The mass function falls steeply above a few times 10 to the power 10 solar masses in stars, which is attributed to supernova feedback at the low end and black hole feedback at the high end."
+   },
+   "related": [
+    "milky-way",
+    "andromeda-galaxy",
+    "whirlpool-galaxy",
+    "m87"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "quasars",
+   "title": "Quasars",
+   "category": "Galaxies",
+   "aliases": [
+    "quasar",
+    "brightest thing in the universe",
+    "active galaxy",
+    "blazar"
+   ],
+   "spoken": "A quasar is the blazing centre of a distant galaxy, powered by gas falling toward a giant black hole. Quasars are the brightest long-lasting things in the universe.",
+   "text": {
+    "explorer": "A quasar is super, super bright. It shines because a giant black hole is having a big meal!",
+    "student": "The gas heats up as it swirls in, and it can outshine all the galaxy's stars together. Most quasars are very far away, so we see them as they were long ago.",
+    "expert": "Accretion turns about 6 to 40 percent of rest mass into energy, compared with 0.7 percent for hydrogen fusion. Quasar activity peaked about 10 billion years ago."
+   },
+   "related": [
+    "ton-618",
+    "centaurus-a",
+    "black-holes"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "dark-matter",
+   "title": "Dark matter",
+   "category": "The universe",
+   "aliases": [
+    "what is dark matter",
+    "invisible matter"
+   ],
+   "spoken": "Dark matter is invisible stuff that we notice only through its gravity. There is about five times as much of it as ordinary matter, and nobody knows yet what it is.",
+   "text": {
+    "explorer": "There is lots of invisible stuff in space. We can't see it, but we can tell that it is there because it pulls on things.",
+    "student": "Galaxies spin too fast to be held together by the stars and gas we can see. Something unseen must be adding gravity.",
+    "expert": "Rotation curves, lensing, the microwave background and structure growth all agree on about 27 percent of the cosmic energy budget. Direct searches have found no particle so far."
+   },
+   "related": [
+    "vera-rubin",
+    "bullet-cluster",
+    "coma-cluster",
+    "euclid"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "dark-energy",
+   "title": "Dark energy",
+   "category": "The universe",
+   "aliases": [
+    "what is dark energy",
+    "is the universe expanding faster",
+    "accelerating universe"
+   ],
+   "spoken": "Dark energy is the name for whatever is making the universe expand faster and faster. It makes up about 68 percent of the universe, and we don't know what it is.",
+   "text": {
+    "explorer": "Something is pushing space to grow faster and faster. It is one of the biggest mysteries!",
+    "student": "In 1998, two teams studying distant supernovas found that the expansion is speeding up. That discovery won a Nobel Prize in 2011.",
+    "expert": "The simplest model is a cosmological constant. Results from DESI in 2024 and 2025 hint that dark energy may be weakening over time, but this is not yet confirmed."
+   },
+   "related": [
+    "redshift-and-expansion",
+    "euclid",
+    "nancy-grace-roman-telescope",
+    "supernovas"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "big-bang",
+   "title": "The Big Bang",
+   "category": "The universe",
+   "aliases": [
+    "how did the universe begin",
+    "how did the universe start",
+    "how old is the universe",
+    "what was before the big bang",
+    "what came before the big bang",
+    "origin of the universe"
+   ],
+   "spoken": "The Big Bang is how our universe began, about 13.8 billion years ago. Everything was incredibly hot and close together, and space has been expanding ever since.",
+   "text": {
+    "explorer": "A very long time ago, the whole universe was tiny and super hot. Then it started to grow, and it is still growing!",
+    "student": "It was not an explosion in space. Space itself stretched, everywhere at once. Nobody knows what, if anything, came before.",
+    "expert": "Key evidence includes the expansion, the microwave background and the abundances of light elements made in the first few minutes. Inflation is a leading but unproven idea about the first instant."
+   },
+   "related": [
+    "cosmic-microwave-background",
+    "observable-universe",
+    "georges-lemaitre",
+    "redshift-and-expansion"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "redshift-and-expansion",
+   "title": "The expanding universe",
+   "category": "The universe",
+   "aliases": [
+    "redshift",
+    "red shift",
+    "expanding universe",
+    "hubble constant",
+    "what is the universe expanding into",
+    "hubble's law",
+    "does the universe have an edge"
+   ],
+   "spoken": "The universe is expanding, so distant galaxies move away from us. Their light gets stretched and looks redder, which is called redshift. Space isn't expanding into anything that we know of.",
+   "text": {
+    "explorer": "Imagine raisins in a cake that is rising. As it grows, all the raisins move apart. Galaxies do that too!",
+    "student": "The farther a galaxy is, the faster it moves away. Edwin Hubble showed this in 1929. There is no centre and no known edge.",
+    "expert": "The expansion rate is about 67 kilometres per second per megaparsec from the early universe but about 73 from the local distance ladder, an unresolved disagreement."
+   },
+   "related": [
+    "edwin-hubble",
+    "big-bang",
+    "mom-z14",
+    "dark-energy"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "fate-of-the-universe",
+   "title": "How the universe might end",
+   "category": "The universe",
+   "aliases": [
+    "how will the universe end",
+    "end of the universe",
+    "heat death",
+    "big rip",
+    "big crunch",
+    "will the universe end"
+   ],
+   "spoken": "Nobody is sure how the universe will end. The leading idea is that it will keep expanding and slowly grow cold and dark, trillions of years from now.",
+   "text": {
+    "explorer": "The universe will keep going for a super, super long time. No need to worry!",
+    "student": "In the far future stars will run out of fuel. If dark energy changes, the universe could end in another way, such as shrinking again.",
+    "expert": "With a cosmological constant, the last stars fade after about 100 trillion years, and black holes evaporate over 10 to the power 67 years and beyond."
+   },
+   "related": [
+    "dark-energy",
+    "big-bang",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "what-space-is-like",
+   "title": "What space is like",
+   "category": "Living in space",
+   "aliases": [
+    "is there sound in space",
+    "can you hear in space",
+    "how cold is space",
+    "temperature of space",
+    "where does space begin",
+    "why is space black",
+    "karman line",
+    "is space cold",
+    "what happens without a spacesuit",
+    "what does space smell like"
+   ],
+   "spoken": "Space is almost empty, very dark and silent, because there is no air to carry sound. By the most common rule, it begins about 100 kilometres above your head.",
+   "text": {
+    "explorer": "Shhh! Space is silent, because there is no air. If you shouted, nobody would hear you.",
+    "student": "Far from any star it is about minus 270 degrees Celsius. Near Earth, things in sunlight get hot and things in shade get cold. Without a suit, a person would pass out in about 15 seconds.",
+    "expert": "The background temperature is 2.725 kelvin. Heat leaves only by radiation, so spacecraft often struggle to stay cool. Astronauts report a smell like seared metal on suits after spacewalks."
+   },
+   "related": [
+    "living-in-space",
+    "cosmic-microwave-background"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ],
+   "spokenImperial": "Space is almost empty, very dark and silent, because there is no air to carry sound. By the most common rule, it begins about 62 miles above your head."
+  },
+  {
+   "id": "living-in-space",
+   "title": "Living in space",
+   "category": "Living in space",
+   "aliases": [
+    "astronaut",
+    "how do astronauts sleep",
+    "how do astronauts go to the toilet",
+    "what do astronauts eat",
+    "how do astronauts eat",
+    "space station life",
+    "how do i become an astronaut",
+    "microgravity"
+   ],
+   "spoken": "Astronauts live on space stations where everything floats. They sleep in bags fixed to the wall, exercise about two hours a day, and use a toilet that works with suction.",
+   "text": {
+    "explorer": "Astronauts float all day! They sleep in sleeping bags stuck to the wall so they don't drift away.",
+    "student": "Without exercise, bones and muscles grow weak. Most urine and sweat is cleaned and turned back into drinking water.",
+    "expert": "Weight-bearing bones can lose around 1 to 1.5 percent of their density a month without countermeasures. The longest single flight is 437 days, by Valeri Polyakov."
+   },
+   "related": [
+    "international-space-station",
+    "tiangong",
+    "what-space-is-like"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "rockets-and-orbits",
+   "title": "How rockets reach space",
+   "category": "Living in space",
+   "aliases": [
+    "rocket",
+    "how do rockets work",
+    "how fast do rockets go",
+    "orbit",
+    "escape velocity",
+    "gravity assist",
+    "slingshot"
+   ],
+   "spoken": "A rocket throws hot gas out of the back, and that pushes it forward. To stay in orbit near Earth, it must reach about 28,000 kilometres an hour.",
+   "text": {
+    "explorer": "Let go of a blown-up balloon and it zooms away. Rockets work in the same way!",
+    "student": "Rockets carry their own oxygen, so they work where there is no air. Most drop empty stages to save weight. Spacecraft can also use a planet's gravity as a slingshot.",
+    "expert": "The rocket equation links velocity change to exhaust speed and mass ratio. Low Earth orbit needs roughly 9.4 kilometres per second, including losses."
+   },
+   "related": [
+    "gravity",
+    "konstantin-tsiolkovsky",
+    "voyager-2",
+    "apollo-11"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ],
+   "spokenImperial": "A rocket throws hot gas out of the back, and that pushes it forward. To stay in orbit near Earth, it must reach about 17,000 miles an hour."
+  },
+  {
+   "id": "telescopes",
+   "title": "How telescopes work",
+   "category": "Living in space",
+   "aliases": [
+    "telescope",
+    "how do telescopes work",
+    "best telescope for beginners",
+    "why put telescopes in space",
+    "infrared",
+    "radio telescope",
+    "invisible light"
+   ],
+   "spoken": "A telescope gathers light with a big lens or mirror, so you can see faint and distant things. Some collect light that our eyes can't see, such as radio waves, infrared and X-rays.",
+   "text": {
+    "explorer": "A telescope is like a giant eye that catches lots of light.",
+    "student": "Space telescopes avoid our blurry air and see kinds of light that the air blocks. To start stargazing, a pair of binoculars works very well.",
+    "expert": "Light-gathering power grows with the square of the aperture, and the sharpest detail scales with wavelength over aperture. Interferometers link dishes to imitate one telescope as wide as the gap between them."
+   },
+   "related": [
+    "hubble",
+    "james-webb",
+    "vera-rubin-observatory",
+    "galileo-galilei"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "space-junk",
+   "title": "Space junk",
+   "category": "Living in space",
+   "aliases": [
+    "space debris",
+    "satellites",
+    "how many satellites are there",
+    "what is a satellite",
+    "starlink",
+    "that moving light in the sky"
+   ],
+   "spoken": "Space junk is old rockets, broken satellites and bits of metal circling Earth. Tens of thousands of pieces are tracked, because even a small one can do damage.",
+   "text": {
+    "explorer": "There is rubbish in space too! People are working on ways to clean it up.",
+    "student": "A steady light gliding across the night sky is usually a satellite. Thousands now orbit, and most belong to internet networks such as Starlink.",
+    "expert": "Collisions at around 10 kilometres per second make more fragments. A runaway chain of them is called Kessler syndrome."
+   },
+   "related": [
+    "international-space-station",
+    "rockets-and-orbits"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "interstellar-travel",
+   "title": "Travelling to the stars",
+   "category": "Living in space",
+   "aliases": [
+    "how long would it take to get to another star",
+    "how long to get to alpha centauri",
+    "can we go to another star",
+    "warp drive",
+    "how long does it take to get to mars",
+    "how long does it take to get to the moon",
+    "how long to get to pluto"
+   ],
+   "spoken": "The stars are very far away. At Voyager 1's speed, reaching the nearest one would take more than 70,000 years. For comparison, the Moon takes about three days and Mars about seven months.",
+   "text": {
+    "explorer": "The next star is so far that it would take a spaceship thousands and thousands of years!",
+    "student": "New Horizons, one of the fastest craft ever launched, took nine and a half years to reach Pluto. No engine we have today could take people to another star.",
+    "expert": "Breakthrough Starshot studied gram-scale sails pushed by lasers to 20 percent of light speed, which would take about 20 years, but the engineering problems are unsolved."
+   },
+   "related": [
+    "proxima-centauri",
+    "voyager-1",
+    "light-years"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ]
+  },
+  {
+   "id": "size-of-space",
+   "title": "How big everything is",
+   "category": "How the universe works",
+   "aliases": [
+    "how big is the universe",
+    "how big is space",
+    "how big is the solar system",
+    "scale of the solar system",
+    "how many earths fit in the sun",
+    "biggest planet",
+    "smallest planet",
+    "biggest star",
+    "biggest thing in space"
+   ],
+   "spoken": "Space is mostly emptiness. If the Sun were a basketball, Earth would be a small bead about 26 metres away, and the nearest star would be another ball about 7,000 kilometres off.",
+   "text": {
+    "explorer": "Space is bigger than you can imagine! If the Sun were a ball, Earth would be a tiny bead far across the playground.",
+    "student": "App views have to shrink the distances or make the planets bigger, or else you couldn't see them. The solar system out to Neptune is about nine billion kilometres across.",
+    "expert": "With a 24-centimetre Sun, Earth is 2.2 millimetres across at 26 metres, Neptune 8.5 millimetres at about 775 metres, and Proxima about 6,900 kilometres away."
+   },
+   "related": [
+    "observable-universe",
+    "sun",
+    "light-years"
+   ],
+   "sources": [
+    "nasa-science",
+    "wikipedia-topics"
+   ],
+   "spokenImperial": "Space is mostly emptiness. If the Sun were a basketball, Earth would be a small bead about 85.3 feet away, and the nearest star would be another ball about 4,300 miles off."
+  }
+ ]
+}

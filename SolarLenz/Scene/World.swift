@@ -81,21 +81,6 @@ final class World {
         root.components.set(CollisionComponent(shapes: [.generateSphere(radius: 1)]))
     }
 
-    /// Which of the drawn star surfaces suits a star without its own.
-    private var starTexture: String {
-        if object.kind == .whiteDwarf || object.kind == .neutronStar { return "star-white-dwarf" }
-        if object.kind == .brownDwarf { return "luhman-16" }
-        if (object.physical?.radiusSolar ?? 1) > 100, (object.physical?.temperatureK ?? 6000) < 4500 { return "star-red-supergiant" }
-        return switch object.physical?.temperatureK ?? 5800 {
-        case 10_000...: "star-b"
-        case 7_400...: "star-a"
-        case 6_000...: "star-f"
-        case 5_200...: "star-g"
-        case 3_800...: "star-k"
-        default: "star-m"
-        }
-    }
-
     private struct Air { var color: SIMD3<Float>; var strength: Float; var soft: Float }
     private var airStyle: Air? {
         switch object.id {
@@ -117,7 +102,7 @@ final class World {
         isLoaded = true
         let library = MaterialLibrary.shared, media = MediaStore.shared
         let id = object.id
-        if let url = media.model(id), !isRound, let model = try? await Entity(contentsOf: url) {
+        if !isRound, let url = media.model(id), let model = try? await Entity(contentsOf: url) {
             // Measured shapes, such as comets that spacecraft have visited. Fit the longest side to the globe's width.
             let box = model.visualBounds(relativeTo: nil)
             let size = max(box.extents.x, box.extents.y, box.extents.z)
@@ -135,7 +120,6 @@ final class World {
 
         var color: TextureResource?
         if let url = media.texture(id, "color") { color = await library.texture(url) }
-        if color == nil, isStar, let url = media.texture(starTexture, "color") { color = await library.texture(url) }
         if color == nil {
             let hex = object.color, banded = (object.radiusKm ?? 0) > 20_000
             color = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }
@@ -145,7 +129,6 @@ final class World {
         set("ThermalMap", await library.texture("heat-\(id)") { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) })
 
         if isStar {
-            if id != "sun" { try? m.setParameter(name: "Tint", value: .simd3Float(UIColor(hex: object.color).components * 1.1)) }
             try? m.setParameter(name: "EdgeColor", value: .simd3Float(UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25)))
         } else {
             let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
@@ -205,14 +188,13 @@ final class World {
         guard let list = object.rings, !list.isEmpty, let radius = object.radiusKm, var m = await MaterialLibrary.shared.shader("Rings") else { return }
         // Saturn's far, faint rings would dwarf the planet; show what a telescope shows.
         let shown = list.filter { $0.outerKm < radius * 2.6 }
-        let picture = MediaStore.shared.texture(object.id, "ring")
+        let media = MediaStore.shared, picture = media.texture(object.id, "ring")
         let span = shown.isEmpty ? list : shown
         var inner = span.map(\.innerKm).min()!, outer = span.map(\.outerKm).max()!
         var t: TextureResource?
         if let picture {
             t = await MaterialLibrary.shared.texture(picture)
-            // The picture covers the main rings, from the inside of D to the outside of F.
-            if object.id == "saturn" { (inner, outer) = (74_500, 140_220) }
+            if let a = media.visual(object.id)?.ring.flatMap(media.asset), let i = a.innerKm, let o = a.outerKm { (inner, outer) = (i, o) }
         }
         if t == nil {
             let hex = object.id == "saturn" ? "#E8D9B4" : "#B9B2AA"

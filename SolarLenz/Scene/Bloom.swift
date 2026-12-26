@@ -39,8 +39,20 @@ final class Bloom {
         return context.device.makeTexture(descriptor: d)
     }
 
+    /// The filters can't write to sRGB textures, so write the same bytes through a plain view.
+    private static func writable(_ t: MTLTexture) -> MTLTexture {
+        let plain: MTLPixelFormat? = switch t.pixelFormat {
+        case .bgra8Unorm_srgb: .bgra8Unorm
+        case .rgba8Unorm_srgb: .rgba8Unorm
+        case .bgr10_xr_srgb: .bgr10_xr
+        case .bgra10_xr_srgb: .bgra10_xr
+        default: nil
+        }
+        return plain.flatMap(t.makeTextureView(pixelFormat:)) ?? t
+    }
+
     private func draw(_ context: ARView.PostProcessContext) {
-        let source = context.sourceColorTexture, target = context.compatibleTargetTexture!, buffer = context.commandBuffer
+        let source = context.sourceColorTexture, target = Self.writable(context.targetColorTexture), buffer = context.commandBuffer
         if full?.width != source.width || full?.height != source.height {
             small = texture(context, divide: 4)
             bright = texture(context, divide: 4)

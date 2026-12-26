@@ -1,0 +1,1097 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "quiz-001",
+   "level": "explorer",
+   "about": "sun",
+   "question": "What is the Sun?",
+   "choices": [
+    "A comet",
+    "A planet",
+    "A star",
+    "A moon"
+   ],
+   "answer": 2,
+   "explain": "The Sun is a star. It looks big because it is much closer than any other star."
+  },
+  {
+   "id": "quiz-002",
+   "level": "explorer",
+   "about": "mars",
+   "question": "Which planet is called the Red Planet?",
+   "choices": [
+    "Venus",
+    "Jupiter",
+    "Neptune",
+    "Mars"
+   ],
+   "answer": 3,
+   "explain": "Rusty dust makes Mars look red."
+  },
+  {
+   "id": "quiz-003",
+   "level": "explorer",
+   "about": "jupiter",
+   "question": "Which planet is the biggest?",
+   "choices": [
+    "Saturn",
+    "Jupiter",
+    "Uranus",
+    "Earth"
+   ],
+   "answer": 1,
+   "explain": "All the other planets could fit inside Jupiter."
+  },
+  {
+   "id": "quiz-004",
+   "level": "explorer",
+   "about": "saturn",
+   "question": "What are Saturn's rings mostly made of?",
+   "choices": [
+    "Cloud",
+    "Fire",
+    "Ice",
+    "Gold"
+   ],
+   "answer": 2,
+   "explain": "The rings are billions of pieces of ice with some rock."
+  },
+  {
+   "id": "quiz-005",
+   "level": "explorer",
+   "about": "earth",
+   "question": "How many moons does Earth have?",
+   "choices": [
+    "None",
+    "One",
+    "Two",
+    "Five"
+   ],
+   "answer": 1,
+   "explain": "We have just one natural moon."
+  },
+  {
+   "id": "quiz-006",
+   "level": "explorer",
+   "about": "mercury",
+   "question": "Which planet is closest to the Sun?",
+   "choices": [
+    "Earth",
+    "Mars",
+    "Mercury",
+    "Venus"
+   ],
+   "answer": 2,
+   "explain": "Mercury zips around the Sun in 88 days."
+  },
+  {
+   "id": "quiz-007",
+   "level": "explorer",
+   "about": "venus",
+   "question": "Which planet is the hottest?",
+   "choices": [
+    "Mercury",
+    "Jupiter",
+    "Mars",
+    "Venus"
+   ],
+   "answer": 3,
+   "explain": "Thick air traps heat on Venus."
+  },
+  {
+   "id": "quiz-008",
+   "level": "explorer",
+   "about": "neptune",
+   "question": "Which planet is farthest from the Sun?",
+   "choices": [
+    "Mars",
+    "Neptune",
+    "Saturn",
+    "Uranus"
+   ],
+   "answer": 1,
+   "explain": "Neptune takes 165 years to go around once."
+  },
+  {
+   "id": "quiz-009",
+   "level": "explorer",
+   "about": "moon",
+   "question": "Why can footprints last so long on the Moon?",
+   "choices": [
+    "The ground is made of metal",
+    "Astronauts wash them",
+    "There is no wind or rain",
+    "It is always night"
+   ],
+   "answer": 2,
+   "explain": "With no weather, almost nothing wipes them away."
+  },
+  {
+   "id": "quiz-010",
+   "level": "explorer",
+   "about": "apollo-11",
+   "question": "Who was the first person to walk on the Moon?",
+   "choices": [
+    "Yuri Gagarin",
+    "Sally Ride",
+    "Buzz Aldrin",
+    "Neil Armstrong"
+   ],
+   "answer": 3,
+   "explain": "He stepped out on 20 July 1969."
+  },
+  {
+   "id": "quiz-011",
+   "level": "explorer",
+   "about": "pluto",
+   "question": "What shape can you see on Pluto?",
+   "choices": [
+    "A fish",
+    "A heart",
+    "A star",
+    "A square"
+   ],
+   "answer": 1,
+   "explain": "The heart is made of frozen nitrogen and other ices."
+  },
+  {
+   "id": "quiz-012",
+   "level": "explorer",
+   "about": "comets-explained",
+   "question": "What is a comet made of?",
+   "choices": [
+    "Glass",
+    "Lava",
+    "Wood",
+    "Ice, dust and rock"
+   ],
+   "answer": 3,
+   "explain": "People call comets dirty snowballs."
+  },
+  {
+   "id": "quiz-013",
+   "level": "explorer",
+   "about": "day-and-night",
+   "question": "Why do we have day and night?",
+   "choices": [
+    "Clouds cover the sky",
+    "The Moon blocks the Sun",
+    "Earth spins",
+    "The Sun goes out"
+   ],
+   "answer": 2,
+   "explain": "When your side faces the Sun, it is day."
+  },
+  {
+   "id": "quiz-014",
+   "level": "explorer",
+   "about": "io",
+   "question": "What does Io have lots of?",
+   "choices": [
+    "Trees",
+    "Cities",
+    "Volcanoes",
+    "Oceans"
+   ],
+   "answer": 2,
+   "explain": "Io is the most volcanic world we know."
+  },
+  {
+   "id": "quiz-015",
+   "level": "explorer",
+   "about": "uranus",
+   "question": "What is special about how Uranus spins?",
+   "choices": [
+    "It never spins",
+    "It spins upside down every day",
+    "It spins the fastest",
+    "It is tipped on its side"
+   ],
+   "answer": 3,
+   "explain": "It rolls around the Sun like a ball."
+  },
+  {
+   "id": "quiz-016",
+   "level": "explorer",
+   "about": "polaris",
+   "question": "Which way does the North Star show you?",
+   "choices": [
+    "North",
+    "South",
+    "Up",
+    "Home"
+   ],
+   "answer": 0,
+   "explain": "Polaris sits almost above the North Pole."
+  },
+  {
+   "id": "quiz-017",
+   "level": "explorer",
+   "about": "milky-way",
+   "question": "What is the name of our galaxy?",
+   "choices": [
+    "The Milky Way",
+    "Orion",
+    "Andromeda",
+    "The Whirlpool"
+   ],
+   "answer": 0,
+   "explain": "Our Sun is one of its many billions of stars."
+  },
+  {
+   "id": "quiz-018",
+   "level": "explorer",
+   "about": "international-space-station",
+   "question": "How do astronauts sleep on the space station?",
+   "choices": [
+    "They never sleep",
+    "In bags fixed to the wall",
+    "In bunk beds",
+    "On the floor"
+   ],
+   "answer": 1,
+   "explain": "If they weren't fastened, they would float around."
+  },
+  {
+   "id": "quiz-019",
+   "level": "explorer",
+   "about": "meteors-and-meteorites",
+   "question": "What is a shooting star?",
+   "choices": [
+    "A firework",
+    "A bit of space dust burning up",
+    "A rocket",
+    "A falling star"
+   ],
+   "answer": 1,
+   "explain": "It glows as it rushes through our air."
+  },
+  {
+   "id": "quiz-020",
+   "level": "explorer",
+   "about": "what-space-is-like",
+   "question": "Can you hear sounds in space?",
+   "choices": [
+    "Only music",
+    "Yes, very loud ones",
+    "Only at night",
+    "No, because there is no air"
+   ],
+   "answer": 3,
+   "explain": "Sound needs something like air to travel through."
+  },
+  {
+   "id": "quiz-021",
+   "level": "explorer",
+   "about": "size-of-space",
+   "question": "How many planets are in our solar system?",
+   "choices": [
+    "Eight",
+    "Nine",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 0,
+   "explain": "Pluto is now called a dwarf planet."
+  },
+  {
+   "id": "quiz-022",
+   "level": "explorer",
+   "about": "enceladus",
+   "question": "What does Enceladus squirt into space?",
+   "choices": [
+    "Lava",
+    "Water",
+    "Paint",
+    "Sand"
+   ],
+   "answer": 1,
+   "explain": "The water comes from an ocean below the ice."
+  },
+  {
+   "id": "quiz-023",
+   "level": "explorer",
+   "about": "black-holes",
+   "question": "What can escape from inside a black hole?",
+   "choices": [
+    "Sound",
+    "Light",
+    "A rocket",
+    "Nothing"
+   ],
+   "answer": 3,
+   "explain": "Even light can't get out."
+  },
+  {
+   "id": "quiz-024",
+   "level": "explorer",
+   "about": "seasons",
+   "question": "What makes summer and winter?",
+   "choices": [
+    "The Sun gets hotter",
+    "Earth is tilted",
+    "The Moon moves",
+    "Earth gets closer to the Sun"
+   ],
+   "answer": 1,
+   "explain": "When your part leans toward the Sun, it is summer."
+  },
+  {
+   "id": "quiz-025",
+   "level": "explorer",
+   "about": "ingenuity",
+   "question": "What was Ingenuity?",
+   "choices": [
+    "A space telescope",
+    "A helicopter on Mars",
+    "A submarine",
+    "A moon buggy"
+   ],
+   "answer": 1,
+   "explain": "It flew 72 times."
+  },
+  {
+   "id": "quiz-026",
+   "level": "explorer",
+   "about": "ganymede",
+   "question": "What is the biggest moon in the solar system?",
+   "choices": [
+    "Io",
+    "Our Moon",
+    "Titan",
+    "Ganymede"
+   ],
+   "answer": 3,
+   "explain": "It is even bigger than the planet Mercury."
+  },
+  {
+   "id": "quiz-027",
+   "level": "student",
+   "about": "jupiter",
+   "question": "What are Jupiter and Saturn mostly made of?",
+   "choices": [
+    "Hydrogen and helium",
+    "Oxygen and iron",
+    "Water and rock",
+    "Carbon dioxide"
+   ],
+   "answer": 0,
+   "explain": "They are gas giants, made of the same gases as the Sun."
+  },
+  {
+   "id": "quiz-028",
+   "level": "student",
+   "about": "venus",
+   "question": "Why is Venus hotter than Mercury?",
+   "choices": [
+    "Its thick carbon dioxide air traps heat",
+    "It is closer to the Sun",
+    "It has more volcanoes",
+    "It spins faster"
+   ],
+   "answer": 0,
+   "explain": "This is a runaway greenhouse effect."
+  },
+  {
+   "id": "quiz-029",
+   "level": "student",
+   "about": "light-years",
+   "question": "What does a light-year measure?",
+   "choices": [
+    "Brightness",
+    "Time",
+    "Speed",
+    "Distance"
+   ],
+   "answer": 3,
+   "explain": "It is how far light travels in a year, about 9.5 trillion kilometres."
+  },
+  {
+   "id": "quiz-030",
+   "level": "student",
+   "about": "solar-and-lunar-eclipses",
+   "question": "What happens in a solar eclipse?",
+   "choices": [
+    "Earth's shadow falls on the Moon",
+    "The Moon passes in front of the Sun",
+    "The Sun stops shining",
+    "Venus blocks the Sun"
+   ],
+   "answer": 1,
+   "explain": "Earth's shadow on the Moon is a lunar eclipse."
+  },
+  {
+   "id": "quiz-031",
+   "level": "student",
+   "about": "tides",
+   "question": "What mainly causes ocean tides?",
+   "choices": [
+    "Ocean currents",
+    "The wind",
+    "Earth's heat",
+    "The Moon's gravity"
+   ],
+   "answer": 3,
+   "explain": "The Sun helps too, with a little under half of the effect."
+  },
+  {
+   "id": "quiz-032",
+   "level": "student",
+   "about": "titan",
+   "question": "What fills the lakes on Titan?",
+   "choices": [
+    "Liquid methane and ethane",
+    "Lava",
+    "Water",
+    "Liquid nitrogen"
+   ],
+   "answer": 0,
+   "explain": "Titan is too cold for liquid water on its surface."
+  },
+  {
+   "id": "quiz-033",
+   "level": "student",
+   "about": "europa",
+   "question": "Why are scientists excited about Europa?",
+   "choices": [
+    "It has a breathable atmosphere",
+    "It has trees",
+    "It probably has an ocean under its ice",
+    "It has the tallest volcano"
+   ],
+   "answer": 2,
+   "explain": "A salty ocean could have the conditions for life."
+  },
+  {
+   "id": "quiz-034",
+   "level": "student",
+   "about": "mars",
+   "question": "What is the tallest volcano known on any planet?",
+   "choices": [
+    "Mauna Kea",
+    "Mount Everest",
+    "Olympus Mons",
+    "Maat Mons"
+   ],
+   "answer": 2,
+   "explain": "It stands about 22 kilometres high."
+  },
+  {
+   "id": "quiz-035",
+   "level": "student",
+   "about": "life-cycle-of-stars",
+   "question": "What will the Sun become at the end of its life?",
+   "choices": [
+    "A black hole",
+    "A supernova",
+    "A white dwarf",
+    "A neutron star"
+   ],
+   "answer": 2,
+   "explain": "First it will swell into a red giant."
+  },
+  {
+   "id": "quiz-036",
+   "level": "student",
+   "about": "supernovas",
+   "question": "What can a very massive star leave behind when it explodes?",
+   "choices": [
+    "A planet",
+    "A comet",
+    "A neutron star or black hole",
+    "A white dwarf only"
+   ],
+   "answer": 2,
+   "explain": "It depends on how heavy the core is."
+  },
+  {
+   "id": "quiz-037",
+   "level": "student",
+   "about": "proxima-centauri",
+   "question": "Which star is closest to the Sun?",
+   "choices": [
+    "Proxima Centauri",
+    "Polaris",
+    "Sirius",
+    "Betelgeuse"
+   ],
+   "answer": 0,
+   "explain": "It is about 4.2 light-years away."
+  },
+  {
+   "id": "quiz-038",
+   "level": "student",
+   "about": "finding-exoplanets",
+   "question": "How were most known exoplanets found?",
+   "choices": [
+    "By radio messages",
+    "By photographs",
+    "By visiting them",
+    "By a star dimming as a planet crosses it"
+   ],
+   "answer": 3,
+   "explain": "This is called the transit method."
+  },
+  {
+   "id": "quiz-039",
+   "level": "student",
+   "about": "dart",
+   "question": "What did the DART mission do?",
+   "choices": [
+    "Changed an asteroid's orbit",
+    "Landed on Mars",
+    "Photographed a black hole",
+    "Collected Moon rocks"
+   ],
+   "answer": 0,
+   "explain": "It shortened the orbit of Dimorphos by about 32 minutes."
+  },
+  {
+   "id": "quiz-040",
+   "level": "student",
+   "about": "what-is-a-planet",
+   "question": "Why is Pluto not counted as a planet?",
+   "choices": [
+    "It has not cleared its orbit of other objects",
+    "It has no moons",
+    "It doesn't orbit the Sun",
+    "It is not round"
+   ],
+   "answer": 0,
+   "explain": "It is round and orbits the Sun, but shares its zone with many bodies."
+  },
+  {
+   "id": "quiz-041",
+   "level": "student",
+   "about": "asteroid-belt",
+   "question": "Where is the main asteroid belt?",
+   "choices": [
+    "Between Mars and Jupiter",
+    "Beyond Neptune",
+    "Between Earth and Mars",
+    "Around Saturn"
+   ],
+   "answer": 0,
+   "explain": "The Kuiper Belt lies beyond Neptune."
+  },
+  {
+   "id": "quiz-042",
+   "level": "student",
+   "about": "big-bang",
+   "question": "About how old is the universe?",
+   "choices": [
+    "100 billion years",
+    "1 billion years",
+    "13.8 billion years",
+    "4.6 billion years"
+   ],
+   "answer": 2,
+   "explain": "The solar system is 4.6 billion years old."
+  },
+  {
+   "id": "quiz-043",
+   "level": "student",
+   "about": "voyager-2",
+   "question": "Which spacecraft has visited Uranus and Neptune?",
+   "choices": [
+    "Juno",
+    "Cassini",
+    "Voyager 2",
+    "Voyager 1"
+   ],
+   "answer": 2,
+   "explain": "It is still the only one."
+  },
+  {
+   "id": "quiz-044",
+   "level": "student",
+   "about": "moon",
+   "question": "Why do we always see the same side of the Moon?",
+   "choices": [
+    "The other side is dark",
+    "Earth blocks it",
+    "It spins once for each orbit",
+    "It doesn't spin"
+   ],
+   "answer": 2,
+   "explain": "This is called tidal locking."
+  },
+  {
+   "id": "quiz-045",
+   "level": "student",
+   "about": "gravity",
+   "question": "Why do astronauts float in orbit?",
+   "choices": [
+    "They and their ship are falling together",
+    "They hold their breath",
+    "The ship has magnets",
+    "There is no gravity there"
+   ],
+   "answer": 0,
+   "explain": "Gravity at the space station is still about 90 percent as strong as on the ground."
+  },
+  {
+   "id": "quiz-046",
+   "level": "student",
+   "about": "andromeda-galaxy",
+   "question": "What is the nearest large galaxy to ours?",
+   "choices": [
+    "The Whirlpool",
+    "The Sombrero",
+    "Centaurus A",
+    "Andromeda"
+   ],
+   "answer": 3,
+   "explain": "It is two and a half million light-years away."
+  },
+  {
+   "id": "quiz-047",
+   "level": "student",
+   "about": "nebulas-explained",
+   "question": "What is a nebula?",
+   "choices": [
+    "A cloud of gas and dust",
+    "A type of planet",
+    "A small galaxy",
+    "A broken moon"
+   ],
+   "answer": 0,
+   "explain": "Many nebulae are places where stars are born."
+  },
+  {
+   "id": "quiz-048",
+   "level": "student",
+   "about": "solar-activity",
+   "question": "What causes auroras?",
+   "choices": [
+    "Volcano smoke",
+    "Particles from the Sun hitting the upper air",
+    "City lights",
+    "Moonlight on ice"
+   ],
+   "answer": 1,
+   "explain": "Earth's magnetic field guides them toward the poles."
+  },
+  {
+   "id": "quiz-049",
+   "level": "student",
+   "about": "james-webb",
+   "question": "What kind of light does the Webb telescope mainly see?",
+   "choices": [
+    "Infrared",
+    "X-rays",
+    "Radio waves",
+    "Gamma rays"
+   ],
+   "answer": 0,
+   "explain": "Infrared shows cool, dusty and very distant things."
+  },
+  {
+   "id": "quiz-050",
+   "level": "student",
+   "about": "habitable-zone",
+   "question": "What is a star's habitable zone?",
+   "choices": [
+    "Where water could be liquid on a planet",
+    "The hottest region",
+    "Where aliens live",
+    "The edge of the system"
+   ],
+   "answer": 0,
+   "explain": "It doesn't mean that a planet there has life."
+  },
+  {
+   "id": "quiz-051",
+   "level": "student",
+   "about": "kepler-16b",
+   "question": "What would be special about the sky on Kepler-16b?",
+   "choices": [
+    "It has rings of fire",
+    "It has no stars",
+    "It is always green",
+    "It has two suns"
+   ],
+   "answer": 3,
+   "explain": "The planet orbits a pair of stars."
+  },
+  {
+   "id": "quiz-052",
+   "level": "student",
+   "about": "greenhouse-effect",
+   "question": "What would Earth be like without any greenhouse effect?",
+   "choices": [
+    "Much hotter",
+    "Just the same",
+    "Covered in lava",
+    "Mostly frozen"
+   ],
+   "answer": 3,
+   "explain": "The average would be about minus 18 degrees Celsius."
+  },
+  {
+   "id": "quiz-053",
+   "level": "student",
+   "about": "triton",
+   "question": "What is unusual about Triton's orbit?",
+   "choices": [
+    "It never moves",
+    "It goes around backward",
+    "It crosses Saturn's",
+    "It is square"
+   ],
+   "answer": 1,
+   "explain": "This suggests that Neptune captured it."
+  },
+  {
+   "id": "quiz-054",
+   "level": "student",
+   "about": "cassini-huygens",
+   "question": "Why did Cassini end by diving into Saturn?",
+   "choices": [
+    "To land on the rings",
+    "By accident",
+    "It ran into a comet",
+    "To protect moons that might support life"
+   ],
+   "answer": 3,
+   "explain": "Scientists didn't want to carry germs to Enceladus or Titan."
+  },
+  {
+   "id": "quiz-055",
+   "level": "student",
+   "about": "artemis-2",
+   "question": "What did the Artemis II crew do in April 2026?",
+   "choices": [
+    "Landed on Mars",
+    "Built a Moon base",
+    "Repaired Hubble",
+    "Flew around the Moon"
+   ],
+   "answer": 3,
+   "explain": "They were the first people to travel there since 1972."
+  },
+  {
+   "id": "quiz-056",
+   "level": "student",
+   "about": "sirius",
+   "question": "Why does Sirius look so bright?",
+   "choices": [
+    "It is a planet",
+    "It is the hottest star",
+    "It is the largest star",
+    "It is close and gives out a lot of light"
+   ],
+   "answer": 3,
+   "explain": "It is only 8.6 light-years away."
+  },
+  {
+   "id": "quiz-057",
+   "level": "student",
+   "about": "day-and-night",
+   "question": "Why is the daytime sky blue?",
+   "choices": [
+    "Space is blue",
+    "It reflects the sea",
+    "The Sun is blue",
+    "Air scatters blue light the most"
+   ],
+   "answer": 3,
+   "explain": "At sunset light crosses more air, so more blue is lost and we see red."
+  },
+  {
+   "id": "quiz-058",
+   "level": "student",
+   "about": "bennu",
+   "question": "What did scientists find in the Bennu sample?",
+   "choices": [
+    "Building blocks of life",
+    "Liquid water",
+    "Gold bars",
+    "Living microbes"
+   ],
+   "answer": 0,
+   "explain": "They found amino acids and other carbon-rich molecules, but no life."
+  },
+  {
+   "id": "quiz-059",
+   "level": "expert",
+   "about": "sun",
+   "question": "Which process supplies most of the Sun's energy?",
+   "choices": [
+    "The proton-proton chain",
+    "The CNO cycle",
+    "Gravitational contraction",
+    "The triple-alpha process"
+   ],
+   "answer": 0,
+   "explain": "The CNO cycle gives only about 1 percent."
+  },
+  {
+   "id": "quiz-060",
+   "level": "expert",
+   "about": "mercury",
+   "question": "What is Mercury's spin-orbit resonance?",
+   "choices": [
+    "1:1",
+    "2:1",
+    "3:2",
+    "5:2"
+   ],
+   "answer": 2,
+   "explain": "It spins three times for every two orbits."
+  },
+  {
+   "id": "quiz-061",
+   "level": "expert",
+   "about": "dark-energy",
+   "question": "Roughly what share of the universe is dark energy?",
+   "choices": [
+    "68 percent",
+    "5 percent",
+    "27 percent",
+    "95 percent"
+   ],
+   "answer": 0,
+   "explain": "Dark matter is about 27 percent and ordinary matter about 5."
+  },
+  {
+   "id": "quiz-062",
+   "level": "expert",
+   "about": "jupiter",
+   "question": "What do Juno's measurements suggest about Jupiter's core?",
+   "choices": [
+    "It is hollow",
+    "It is dilute and spread out",
+    "It is a small solid ball of iron",
+    "It is made of helium"
+   ],
+   "answer": 1,
+   "explain": "Heavy elements are mixed far out into the hydrogen."
+  },
+  {
+   "id": "quiz-063",
+   "level": "expert",
+   "about": "white-dwarfs",
+   "question": "What is the Chandrasekhar limit?",
+   "choices": [
+    "About 0.08 solar masses",
+    "About 8 solar masses",
+    "About 1.4 solar masses",
+    "About 3 solar masses"
+   ],
+   "answer": 2,
+   "explain": "Above it, electron degeneracy pressure can't support a white dwarf."
+  },
+  {
+   "id": "quiz-064",
+   "level": "expert",
+   "about": "io",
+   "question": "Which resonance keeps Io's orbit eccentric?",
+   "choices": [
+    "5:2 with Himalia",
+    "4:2:1 with Europa and Ganymede",
+    "3:2 with Callisto",
+    "1:1 with Amalthea"
+   ],
+   "answer": 1,
+   "explain": "This Laplace resonance keeps tidal heating going."
+  },
+  {
+   "id": "quiz-065",
+   "level": "expert",
+   "about": "redshift-and-expansion",
+   "question": "What is the Hubble tension?",
+   "choices": [
+    "A force between galaxies",
+    "A fault in the Hubble telescope",
+    "Stress in spacetime near black holes",
+    "Two ways to measure expansion disagree"
+   ],
+   "answer": 3,
+   "explain": "The values are about 67 and 73 kilometres per second per megaparsec."
+  },
+  {
+   "id": "quiz-066",
+   "level": "expert",
+   "about": "quaoar",
+   "question": "Why are Quaoar's rings surprising?",
+   "choices": [
+    "They are brighter than Saturn's",
+    "They lie outside the Roche limit",
+    "They spin backward",
+    "They are made of iron"
+   ],
+   "answer": 1,
+   "explain": "Material there would normally gather into a moon."
+  },
+  {
+   "id": "quiz-067",
+   "level": "expert",
+   "about": "bullet-cluster",
+   "question": "What does the Bullet Cluster show?",
+   "choices": [
+    "Black holes can merge",
+    "Most mass is separated from the hot gas",
+    "Galaxies can't collide",
+    "Dark energy is weakening"
+   ],
+   "answer": 1,
+   "explain": "Lensing shows where the unseen mass is."
+  },
+  {
+   "id": "quiz-068",
+   "level": "expert",
+   "about": "cosmic-microwave-background",
+   "question": "What is the temperature of the cosmic microwave background?",
+   "choices": [
+    "2.725 kelvin",
+    "27 kelvin",
+    "273 kelvin",
+    "0 kelvin"
+   ],
+   "answer": 0,
+   "explain": "It is a near-perfect blackbody."
+  },
+  {
+   "id": "quiz-069",
+   "level": "expert",
+   "about": "planetary-rings",
+   "question": "What creates the outer edge of Saturn's B ring?",
+   "choices": [
+    "The solar wind",
+    "A 2:1 resonance with Mimas",
+    "Saturn's magnetic field",
+    "The gravity of Titan"
+   ],
+   "answer": 1,
+   "explain": "Ring particles there orbit twice for each orbit of Mimas."
+  },
+  {
+   "id": "quiz-070",
+   "level": "expert",
+   "about": "kinds-of-exoplanets",
+   "question": "What is the radius gap?",
+   "choices": [
+    "A gap in Saturn's rings",
+    "A shortage of planets near 1.8 Earth radii",
+    "An error in Kepler data",
+    "The distance between stars"
+   ],
+   "answer": 1,
+   "explain": "Loss of atmosphere probably causes it."
+  },
+  {
+   "id": "quiz-071",
+   "level": "expert",
+   "about": "enceladus",
+   "question": "Which finding points to hot vents inside Enceladus?",
+   "choices": [
+    "A strong magnetic field",
+    "Radio bursts",
+    "Molecular hydrogen in the plume",
+    "Lava on the surface"
+   ],
+   "answer": 2,
+   "explain": "Hydrogen and silica grains suggest hot water meeting rock."
+  },
+  {
+   "id": "quiz-072",
+   "level": "expert",
+   "about": "gravitational-waves",
+   "question": "What was the source of GW170817?",
+   "choices": [
+    "A supernova",
+    "Two galaxies",
+    "Two neutron stars merging",
+    "Two white dwarfs"
+   ],
+   "answer": 2,
+   "explain": "It was seen in light too, and showed where heavy elements are made."
+  },
+  {
+   "id": "quiz-073",
+   "level": "expert",
+   "about": "relativity",
+   "question": "By how much do GPS clocks gain each day overall?",
+   "choices": [
+    "About 7 seconds",
+    "About 38 microseconds",
+    "They lose 45 microseconds",
+    "About 1 minute"
+   ],
+   "answer": 1,
+   "explain": "Weaker gravity adds 45 microseconds and speed takes away 7."
+  },
+  {
+   "id": "quiz-074",
+   "level": "expert",
+   "about": "venus",
+   "question": "What does the high deuterium ratio on Venus suggest?",
+   "choices": [
+    "It is young",
+    "It has an ocean today",
+    "It was hit by a comet",
+    "It lost a lot of water"
+   ],
+   "answer": 3,
+   "explain": "Light hydrogen escapes more easily than deuterium."
+  },
+  {
+   "id": "quiz-075",
+   "level": "expert",
+   "about": "atlas-3i",
+   "question": "How do we know that 3I/ATLAS came from outside the solar system?",
+   "choices": [
+    "It is larger than Pluto",
+    "It is made of metal",
+    "Its orbit is strongly hyperbolic",
+    "It sent a signal"
+   ],
+   "answer": 2,
+   "explain": "Its eccentricity is about 6.1."
+  },
+  {
+   "id": "quiz-076",
+   "level": "expert",
+   "about": "k2-18-b",
+   "question": "What is the status of the dimethyl sulfide claim for K2-18 b?",
+   "choices": [
+    "Weak and disputed",
+    "Confirmed",
+    "Withdrawn as fraud",
+    "Confirmed by a lander"
+   ],
+   "answer": 0,
+   "explain": "Independent studies did not find a significant signal."
+  },
+  {
+   "id": "quiz-077",
+   "level": "expert",
+   "about": "sagittarius-a-star",
+   "question": "How was the mass of Sagittarius A* measured?",
+   "choices": [
+    "By weighing its light",
+    "From its colour",
+    "By tracking stars orbiting it",
+    "By sending a probe"
+   ],
+   "answer": 2,
+   "explain": "The star S2 completes an orbit in about 16 years."
+  },
+  {
+   "id": "quiz-078",
+   "level": "expert",
+   "about": "seasons",
+   "question": "What paces the ice ages?",
+   "choices": [
+    "Lunar eclipses",
+    "Sunspots",
+    "Meteor showers",
+    "Slow changes in Earth's orbit and tilt"
+   ],
+   "answer": 3,
+   "explain": "These are the Milankovitch cycles."
+  }
+ ]
+}

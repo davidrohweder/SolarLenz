@@ -38,7 +38,7 @@ nonisolated enum Theme {
         "jupiter": .init(fieldHex: "#D9A878", inkHex: "#2A1608", glowHex: "#EBC7A2"),
         "saturn": .init(fieldHex: "#DCC07A", inkHex: "#261C06", glowHex: "#EFDCA6"),
         "uranus": .init(fieldHex: "#9FDDE0", inkHex: "#06282B", glowHex: "#B9ECEE"),
-        "neptune": .init(fieldHex: "#2B4BD1", inkHex: "#FFFFFF", glowHex: "#A3B5FF"),
+        "neptune": .init(fieldHex: "#8FB4F0", inkHex: "#071A3A", glowHex: "#B5CEFF"),
         "pluto": .init(fieldHex: "#D8B9A4", inkHex: "#2B1A10", glowHex: "#EACFBD"),
         "stars": .init(fieldHex: "#F4EBDD", inkHex: "#1B1710", glowHex: "#FFF6E8"),
         "nebula": .init(fieldHex: "#7A2E5C", inkHex: "#FFFFFF", glowHex: "#F2A9D2"),

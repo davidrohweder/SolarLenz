@@ -2,11 +2,12 @@ import Foundation
 
 /// A record of any type, for search results and links.
 nonisolated enum Record: Hashable, Identifiable, Sendable {
-    case object(SpaceObject), topic(Topic), mission(Mission), person(Person), term(GlossaryTerm), constellation(Constellation), event(TimelineEntry)
+    case object(SpaceObject), feature(SpaceObject.Feature, on: SpaceObject), topic(Topic), mission(Mission), person(Person), term(GlossaryTerm), constellation(Constellation), event(TimelineEntry)
 
     var id: String {
         switch self {
         case .object(let x): x.id
+        case .feature(let x, _): x.id
         case .topic(let x): x.id
         case .mission(let x): x.id
         case .person(let x): x.id
@@ -18,6 +19,7 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
     var title: String {
         switch self {
         case .object(let x): x.name
+        case .feature(let x, _): x.name
         case .topic(let x): x.title
         case .mission(let x): x.name
         case .person(let x): x.name
@@ -29,6 +31,7 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
     var kindLabel: String {
         switch self {
         case .object(let x): x.kind.label
+        case .feature(let x, let on): "\(Say.sentence(x.type ?? "place")) on \(on.nameInSentence)"
         case .topic: "Topic"
         case .mission: "Mission"
         case .person: "Person"
@@ -41,6 +44,7 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
     var line: String {
         switch self {
         case .object(let x): x.tagline
+        case .feature(let x, _): x.note ?? ""
         case .topic(let x): x.spoken ?? x.text.student
         case .mission(let x): x.highlight ?? x.summary ?? ""
         case .person(let x): x.summary ?? x.field ?? ""
@@ -53,9 +57,10 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
     var spoken: String {
         switch self {
         case .object(let x): x.spoken
+        case .feature(let x, _): "\(x.name). \(x.note ?? "")"
         case .topic(let x): x.spoken ?? x.text.explorer
-        case .mission(let x): x.summary ?? x.highlight ?? x.name
-        case .person(let x): x.summary ?? x.name
+        case .mission(let x): x.spoken ?? x.summary ?? x.name
+        case .person(let x): x.spoken ?? x.summary ?? x.name
         case .term(let x): "\(x.term): \(x.definition)"
         case .constellation(let x): x.spoken ?? x.name
         case .event(let x): x.text ?? x.title
@@ -65,12 +70,14 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
         switch self {
         case .object(let x): x.aliases ?? []
         case .topic(let x): x.aliases ?? []
+        case .feature(let x, _): x.aliases ?? []
         default: []
         }
     }
     var sourceIDs: [String] {
         switch self {
         case .object(let x): x.sources ?? []
+        case .feature(_, let on): on.sources ?? []
         case .topic(let x): x.sources ?? []
         case .mission(let x): x.sources ?? []
         default: []
@@ -105,12 +112,17 @@ nonisolated final class ContentStore: Sendable {
     let constellations: [Constellation]
     let sources: [String: Source]
     let answers: [ReadyAnswer]
+    /// Extra spoken names for records, from search-index.json.
+    let terms: [String: [String]]
     let problems: [String]
     private let byID: [String: Record]
     private let childIDs: [String: [SpaceObject]]
 
     /// A question the content already answers word for word.
-    struct ReadyAnswer: Sendable, Hashable { var questions: [String]; var answer: String; var ref: String? }
+    struct ReadyAnswer: Sendable, Hashable {
+        var questions: [String], answer: String, answerImperial: String?, ref: String?
+        func text(miles: Bool) -> String { miles ? answerImperial ?? answer : answer }
+    }
 
     init(folder: URL) {
         var problems: [String] = []
@@ -133,6 +145,15 @@ nonisolated final class ContentStore: Sendable {
         glossary = items("glossary.json", GlossaryTerm.self)
         constellations = items("constellations.json", Constellation.self)
         sources = Dictionary(items("sources.json", Source.self).map { ($0.id, $0) }) { a, _ in a }
+        struct Terms: Codable { var id: String; var type: String?; var terms: [String]? }
+        terms = Dictionary(items("search-index.json", Terms.self).map { t in
+            let id = switch t.type {
+            case "term": t.id.hasPrefix("term-") ? t.id : "term-" + t.id
+            case "constellation": "constellation-" + t.id.replacingOccurrences(of: "constellation:", with: "")
+            default: t.id
+            }
+            return (id, t.terms ?? [])
+        }) { $0 + $1 }
         answers = Self.readAnswers(folder.appending(path: "voice.json"))
 
         var index: [String: Record] = [:]
@@ -140,6 +161,7 @@ nonisolated final class ContentStore: Sendable {
         for t in topics where index[t.id] == nil { index[t.id] = .topic(t) }
         for m in missions where index[m.id] == nil { index[m.id] = .mission(m) }
         for p in people where index[p.id] == nil { index[p.id] = .person(p) }
+        for o in objects { for f in o.features ?? [] { index[f.id] = .feature(f, on: o) } }
         byID = index
         childIDs = Dictionary(grouping: objects.filter { $0.parent != nil }) { $0.parent! }
             .mapValues { $0.sorted { ($0.order ?? 999, $0.name) < ($1.order ?? 999, $1.name) } }
@@ -167,11 +189,8 @@ nonisolated final class ContentStore: Sendable {
         guard let data = try? Data(contentsOf: url), let root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
               let list = root["answers"] as? [[String: Any]] else { return [] }
         return list.compactMap { a in
-            var questions = a["questions"] as? [String] ?? []
-            if let q = a["question"] as? String { questions.append(q) }
-            if let q = a["ask"] as? [String] { questions += q }
-            guard let text = (a["answer"] ?? a["spoken"] ?? a["say"]) as? String, !questions.isEmpty else { return nil }
-            return ReadyAnswer(questions: questions, answer: text, ref: (a["ref"] ?? a["about"]) as? String ?? (a["related"] as? [String])?.first)
+            guard let questions = a["questions"] as? [String], let text = a["answer"] as? String else { return nil }
+            return ReadyAnswer(questions: questions, answer: text, answerImperial: a["answerImperial"] as? String, ref: a["ref"] as? String)
         }
     }
 
@@ -188,7 +207,7 @@ nonisolated final class ContentStore: Sendable {
     func sourceLabels(_ ids: [String]) -> [String] { ids.compactMap { sources[$0]?.label } }
 
     var allRecords: [Record] {
-        objects.map(Record.object) + topics.map(Record.topic) + missions.map(Record.mission) + people.map(Record.person)
+        objects.map(Record.object) + objects.flatMap { o in (o.features ?? []).map { Record.feature($0, on: o) } } + topics.map(Record.topic) + missions.map(Record.mission) + people.map(Record.person)
             + glossary.map(Record.term) + constellations.map(Record.constellation) + timeline.map(Record.event)
     }
 }

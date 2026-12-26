@@ -1,0 +1,5772 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "proxima-centauri",
+   "kind": "star",
+   "name": "Proxima Centauri",
+   "aliases": [
+    "proxima",
+    "nearest star",
+    "closest star"
+   ],
+   "tagline": "The closest star to the Sun",
+   "spoken": "Proxima Centauri is the closest star to our Sun, about 4.2 light-years away. It is a small red dwarf, too dim to see without a telescope.",
+   "color": "#E8663A",
+   "summary": {
+    "explorer": "This is the nearest star to our Sun. Even so, the fastest spacecraft would take thousands of years to get there!",
+    "student": "Proxima is a red dwarf with about one eighth of the Sun's mass. At least one planet, Proxima b, orbits in its habitable zone.",
+    "expert": "Proxima is an M5.5Ve flare star, gravitationally bound to Alpha Centauri A and B with a period of roughly 550,000 years."
+   },
+   "physical": {
+    "radiusSolar": 0.154,
+    "massSolar": 0.122,
+    "luminositySolar": 0.0016,
+    "temperatureK": 2990,
+    "spectralType": "M5.5Ve",
+    "ageGyr": 4.85
+   },
+   "sky": {
+    "raDeg": 217.429,
+    "decDeg": -62.68,
+    "distanceLy": 4.246,
+    "magnitude": 11.13,
+    "constellation": "cen"
+   },
+   "discovery": {
+    "by": "Robert Innes",
+    "year": 1915
+   },
+   "related": [
+    "proxima-b",
+    "alpha-centauri-a",
+    "red-dwarfs",
+    "interstellar-travel"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Proxima Centauri is about 15 percent as wide as the Sun.",
+    "distance": "Proxima Centauri is about 4.25 light-years away.",
+    "temperature": "The surface of Proxima Centauri is about 2,700 degrees Celsius.",
+    "discovery": "Proxima Centauri was discovered in 1915 by Robert Innes.",
+    "age": "Proxima Centauri is about 4.85 billion years old.",
+    "mass": "Proxima Centauri has about 12 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Proxima Centauri is about 4,890 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "alpha-centauri-a",
+   "kind": "star",
+   "name": "Alpha Centauri A",
+   "aliases": [
+    "alpha centauri",
+    "rigil kentaurus",
+    "rigel kent"
+   ],
+   "tagline": "The nearest Sun-like star",
+   "spoken": "Alpha Centauri A is the nearest star much like our Sun, 4.3 light-years away. It circles a slightly smaller partner, Alpha Centauri B.",
+   "color": "#FFE9B8",
+   "summary": {
+    "explorer": "Alpha Centauri looks like one bright star, but it is really two stars dancing together, with a third far away.",
+    "student": "Together, stars A and B make the third-brightest star in the night sky. They can be seen from the southern half of the world.",
+    "expert": "It is a G2V star. In 2025, Webb reported a candidate giant planet around it, near two astronomical units, which has not been confirmed."
+   },
+   "physical": {
+    "radiusSolar": 1.22,
+    "massSolar": 1.08,
+    "luminositySolar": 1.52,
+    "temperatureK": 5790,
+    "spectralType": "G2V",
+    "ageGyr": 5.3
+   },
+   "sky": {
+    "raDeg": 219.902,
+    "decDeg": -60.834,
+    "distanceLy": 4.344,
+    "magnitude": 0.01,
+    "constellation": "cen"
+   },
+   "related": [
+    "alpha-centauri-b",
+    "proxima-centauri",
+    "interstellar-travel"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Alpha Centauri A is about 1.2 times as wide as the Sun.",
+    "distance": "Alpha Centauri A is about 4.34 light-years away.",
+    "temperature": "The surface of Alpha Centauri A is about 5,500 degrees Celsius.",
+    "age": "Alpha Centauri A is about 5.3 billion years old.",
+    "mass": "Alpha Centauri A has about 1.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Alpha Centauri A is about 9,930 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "alpha-centauri-b",
+   "kind": "star",
+   "name": "Alpha Centauri B",
+   "aliases": [
+    "toliman"
+   ],
+   "tagline": "The orange partner next door",
+   "spoken": "Alpha Centauri B is an orange star, a little smaller and cooler than the Sun. It orbits Alpha Centauri A about every 80 years.",
+   "color": "#FFC98A",
+   "summary": {
+    "explorer": "This orange star is the partner of Alpha Centauri A.",
+    "student": "Its distance from its partner varies from about Saturn's to about Pluto's distance from the Sun.",
+    "expert": "It is a K1V dwarf. A planet announced in 2012 turned out to be an artefact of the data."
+   },
+   "physical": {
+    "radiusSolar": 0.86,
+    "massSolar": 0.91,
+    "luminositySolar": 0.5,
+    "temperatureK": 5260,
+    "spectralType": "K1V",
+    "ageGyr": 5.3
+   },
+   "sky": {
+    "raDeg": 219.896,
+    "decDeg": -60.838,
+    "distanceLy": 4.344,
+    "magnitude": 1.33,
+    "constellation": "cen"
+   },
+   "related": [
+    "alpha-centauri-a",
+    "proxima-centauri"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Alpha Centauri B is about 86 percent as wide as the Sun.",
+    "distance": "Alpha Centauri B is about 4.34 light-years away.",
+    "temperature": "The surface of Alpha Centauri B is about 5,000 degrees Celsius.",
+    "age": "Alpha Centauri B is about 5.3 billion years old.",
+    "mass": "Alpha Centauri B has about 91 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Alpha Centauri B is about 9,030 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "barnards-star",
+   "kind": "star",
+   "name": "Barnard's Star",
+   "aliases": [
+    "barnard's star",
+    "barnard star"
+   ],
+   "tagline": "The fastest-moving star in our sky",
+   "spoken": "Barnard's Star is a dim red dwarf six light-years away. It has four small planets, and it moves across our sky faster than any other star.",
+   "color": "#E8703F",
+   "summary": {
+    "explorer": "Barnard's Star is a little red star that is racing across the sky.",
+    "student": "It is the closest single star to the Sun. In 2024 and 2025, astronomers confirmed four planets there, each smaller than Earth.",
+    "expert": "It is an M4V star about 10 billion years old with a proper motion of 10.4 arcseconds a year. The planets' minimum masses are 0.19 to 0.34 Earth masses."
+   },
+   "physical": {
+    "radiusSolar": 0.187,
+    "massSolar": 0.162,
+    "luminositySolar": 0.0034,
+    "temperatureK": 3195,
+    "spectralType": "M4.0V",
+    "ageGyr": 10
+   },
+   "sky": {
+    "raDeg": 269.452,
+    "decDeg": 4.693,
+    "distanceLy": 5.96,
+    "magnitude": 9.51,
+    "constellation": "oph"
+   },
+   "discovery": {
+    "by": "Edward Emerson Barnard, who measured its motion",
+    "year": 1916
+   },
+   "related": [
+    "barnard-b",
+    "red-dwarfs"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Barnard's Star is about 19 percent as wide as the Sun.",
+    "distance": "Barnard's Star is about 5.96 light-years away.",
+    "temperature": "The surface of Barnard's Star is about 2,900 degrees Celsius.",
+    "discovery": "Barnard's Star was discovered in 1916 by Edward Emerson Barnard, who measured its motion.",
+    "age": "Barnard's Star is about 10 billion years old.",
+    "mass": "Barnard's Star has about 16 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Barnard's Star is about 5,250 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "wolf-359",
+   "kind": "star",
+   "name": "Wolf 359",
+   "tagline": "A tiny, flaring neighbour",
+   "spoken": "Wolf 359 is one of the closest stars to us, 7.9 light-years away. It is a very faint red dwarf.",
+   "color": "#D9552E",
+   "summary": {
+    "explorer": "Wolf 359 is a tiny, dim red star close to us.",
+    "student": "If Wolf 359 replaced our Sun, it would look only about ten times as bright as the full Moon.",
+    "expert": "It is an M6V flare star near the lower mass limit for hydrogen fusion."
+   },
+   "physical": {
+    "radiusSolar": 0.144,
+    "massSolar": 0.11,
+    "luminositySolar": 0.0011,
+    "temperatureK": 2750,
+    "spectralType": "M6V"
+   },
+   "sky": {
+    "raDeg": 164.12,
+    "decDeg": 7.015,
+    "distanceLy": 7.86,
+    "magnitude": 13.54,
+    "constellation": "leo"
+   },
+   "related": [
+    "red-dwarfs"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Wolf 359 is about 14 percent as wide as the Sun.",
+    "distance": "Wolf 359 is about 7.86 light-years away.",
+    "temperature": "The surface of Wolf 359 is about 2,500 degrees Celsius.",
+    "mass": "Wolf 359 has about 11 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Wolf 359 is about 4,530 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "sirius",
+   "kind": "star",
+   "name": "Sirius",
+   "aliases": [
+    "dog star",
+    "sirius a"
+   ],
+   "say": "SEER-ee-us",
+   "tagline": "The brightest star in the night sky",
+   "spoken": "Sirius is the brightest star in the night sky. It is 8.6 light-years away and has a tiny white dwarf partner.",
+   "color": "#CFE0FF",
+   "summary": {
+    "explorer": "Sirius is the brightest star you can see at night. It twinkles like a diamond!",
+    "student": "Sirius looks bright because it is near and gives out about 25 times as much light as the Sun. It is also called the Dog Star.",
+    "expert": "Sirius A is an A1V star. Ancient Egyptians linked its dawn rising to the yearly Nile flood."
+   },
+   "physical": {
+    "radiusSolar": 1.71,
+    "massSolar": 2.06,
+    "luminositySolar": 25.4,
+    "temperatureK": 9940,
+    "spectralType": "A1V",
+    "ageGyr": 0.24
+   },
+   "sky": {
+    "raDeg": 101.287,
+    "decDeg": -16.716,
+    "distanceLy": 8.6,
+    "magnitude": -1.46,
+    "constellation": "cma"
+   },
+   "related": [
+    "sirius-b",
+    "why-stars-twinkle"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Sirius is about 1.7 times as wide as the Sun.",
+    "distance": "Sirius is about 8.6 light-years away.",
+    "temperature": "The surface of Sirius is about 9,700 degrees Celsius.",
+    "age": "Sirius is about 240 million years old.",
+    "mass": "Sirius has about 2.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Sirius is about 17,500 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "procyon",
+   "kind": "star",
+   "name": "Procyon",
+   "say": "PRO-see-on",
+   "tagline": "The little dog star",
+   "spoken": "Procyon is the eighth-brightest star in the night sky, 11.5 light-years away. It forms the Winter Triangle with Sirius and Betelgeuse.",
+   "color": "#FFF6E0",
+   "summary": {
+    "explorer": "Procyon is a bright star in the Little Dog.",
+    "student": "Like Sirius, Procyon has a white dwarf partner that is very hard to see.",
+    "expert": "It is an F5 star leaving the main sequence, with a white dwarf companion of 0.6 solar masses."
+   },
+   "physical": {
+    "radiusSolar": 2.05,
+    "massSolar": 1.5,
+    "luminositySolar": 6.9,
+    "temperatureK": 6530,
+    "spectralType": "F5 IV–V"
+   },
+   "sky": {
+    "raDeg": 114.825,
+    "decDeg": 5.225,
+    "distanceLy": 11.46,
+    "magnitude": 0.34,
+    "constellation": "cmi"
+   },
+   "related": [
+    "sirius",
+    "betelgeuse"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Procyon is about 2 times as wide as the Sun.",
+    "distance": "Procyon is about 11.5 light-years away.",
+    "temperature": "The surface of Procyon is about 6,300 degrees Celsius.",
+    "mass": "Procyon has about 1.5 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Procyon is about 11,400 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "epsilon-eridani",
+   "kind": "star",
+   "name": "Epsilon Eridani",
+   "aliases": [
+    "ran"
+   ],
+   "tagline": "A young Sun with dusty rings",
+   "spoken": "Epsilon Eridani is a young, orange, Sun-like star 10.5 light-years away, with a dusty disc and at least one giant planet.",
+   "color": "#FFC38A",
+   "summary": {
+    "explorer": "This young star still has dusty rings around it, left over from making planets.",
+    "student": "It is under a billion years old, so it gives us a hint of what our Sun's family looked like when young.",
+    "expert": "It is a K2V star with a debris disc and a Jupiter-mass planet, AEgir, on an orbit of about 7.4 years."
+   },
+   "physical": {
+    "radiusSolar": 0.74,
+    "massSolar": 0.82,
+    "luminositySolar": 0.34,
+    "temperatureK": 5080,
+    "spectralType": "K2V",
+    "ageGyr": 0.6
+   },
+   "sky": {
+    "raDeg": 53.233,
+    "decDeg": -9.458,
+    "distanceLy": 10.5,
+    "magnitude": 3.73,
+    "constellation": "eri"
+   },
+   "related": [
+    "birth-of-the-solar-system"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Epsilon Eridani is about 74 percent as wide as the Sun.",
+    "distance": "Epsilon Eridani is about 10.5 light-years away.",
+    "temperature": "The surface of Epsilon Eridani is about 4,800 degrees Celsius.",
+    "age": "Epsilon Eridani is about 600 million years old.",
+    "mass": "Epsilon Eridani has about 82 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Epsilon Eridani is about 8,670 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "tau-ceti",
+   "kind": "star",
+   "name": "Tau Ceti",
+   "tagline": "A quiet Sun-like neighbour",
+   "spoken": "Tau Ceti is a calm, Sun-like star 11.9 light-years away. It has often been a target in searches for alien signals.",
+   "color": "#FFE3AE",
+   "summary": {
+    "explorer": "Tau Ceti is a star a bit like our Sun, and you can see it without a telescope.",
+    "student": "Several planets have been suggested here, but recent studies have not confirmed them.",
+    "expert": "It is a metal-poor G8V star with a debris disc over ten times as massive as our Kuiper Belt."
+   },
+   "physical": {
+    "radiusSolar": 0.79,
+    "massSolar": 0.78,
+    "luminositySolar": 0.49,
+    "temperatureK": 5340,
+    "spectralType": "G8V",
+    "ageGyr": 5.8
+   },
+   "sky": {
+    "raDeg": 26.017,
+    "decDeg": -15.937,
+    "distanceLy": 11.9,
+    "magnitude": 3.5,
+    "constellation": "cet"
+   },
+   "related": [
+    "search-for-intelligent-life"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Tau Ceti is about 79 percent as wide as the Sun.",
+    "distance": "Tau Ceti is about 11.9 light-years away.",
+    "temperature": "The surface of Tau Ceti is about 5,100 degrees Celsius.",
+    "age": "Tau Ceti is about 5.8 billion years old.",
+    "mass": "Tau Ceti has about 78 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Tau Ceti is about 9,210 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "61-cygni",
+   "kind": "star",
+   "name": "61 Cygni",
+   "aliases": [
+    "bessel's star"
+   ],
+   "tagline": "The first star whose distance we measured",
+   "spoken": "61 Cygni is a pair of orange stars, 11.4 light-years away. It was the first star to have its distance measured properly, in 1838.",
+   "color": "#FFB473",
+   "summary": {
+    "explorer": "People used clever geometry to work out how far away this star is.",
+    "student": "Friedrich Bessel measured how it shifted slightly as Earth moved around the Sun. That trick is called parallax.",
+    "expert": "Bessel's parallax of 0.314 arcseconds is close to the modern value of 0.286."
+   },
+   "physical": {
+    "radiusSolar": 0.665,
+    "massSolar": 0.7,
+    "luminositySolar": 0.15,
+    "temperatureK": 4500,
+    "spectralType": "K5V"
+   },
+   "sky": {
+    "raDeg": 316.725,
+    "decDeg": 38.749,
+    "distanceLy": 11.4,
+    "magnitude": 5.21,
+    "constellation": "cyg"
+   },
+   "related": [
+    "measuring-distances"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "61 Cygni is about 66 percent as wide as the Sun.",
+    "distance": "61 Cygni is about 11.4 light-years away.",
+    "temperature": "The surface of 61 Cygni is about 4,200 degrees Celsius.",
+    "mass": "61 Cygni has about 70 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of 61 Cygni is about 7,590 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "altair",
+   "kind": "star",
+   "name": "Altair",
+   "say": "al-TAIR",
+   "tagline": "The spinning star of the Eagle",
+   "spoken": "Altair is a bright white star 16.7 light-years away. It spins so fast that it bulges at the middle.",
+   "color": "#EAF0FF",
+   "summary": {
+    "explorer": "Altair spins so fast that it is squashed like a pumpkin.",
+    "student": "Altair turns once in about 8 hours; the Sun takes about 25 days. It is one corner of the Summer Triangle.",
+    "expert": "It is an A7V star rotating at about 240 to 290 kilometres per second, making its poles hotter than its equator."
+   },
+   "physical": {
+    "radiusSolar": 1.8,
+    "massSolar": 1.86,
+    "luminositySolar": 10.6,
+    "temperatureK": 7700,
+    "spectralType": "A7V"
+   },
+   "sky": {
+    "raDeg": 297.696,
+    "decDeg": 8.868,
+    "distanceLy": 16.7,
+    "magnitude": 0.76,
+    "constellation": "aql"
+   },
+   "related": [
+    "vega",
+    "deneb"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Altair is about 1.8 times as wide as the Sun.",
+    "distance": "Altair is about 16.7 light-years away.",
+    "temperature": "The surface of Altair is about 7,400 degrees Celsius.",
+    "mass": "Altair has about 1.9 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Altair is about 13,400 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "vega",
+   "kind": "star",
+   "name": "Vega",
+   "say": "VEE-guh",
+   "tagline": "The former and future North Star",
+   "spoken": "Vega is a brilliant blue-white star 25 light-years away. It was the North Star about 14,000 years ago and will be close to that again.",
+   "color": "#D5E3FF",
+   "summary": {
+    "explorer": "Vega is a super bright, blue-white star high up in summer.",
+    "student": "Earth's axis wobbles slowly, so different stars take turns at being the North Star. Vega is part of the Summer Triangle.",
+    "expert": "It is an A0V star seen nearly pole-on, long used as the zero point of the magnitude scale. Webb found its debris disc to be remarkably smooth."
+   },
+   "physical": {
+    "radiusSolar": 2.5,
+    "massSolar": 2.1,
+    "luminositySolar": 40,
+    "temperatureK": 9600,
+    "spectralType": "A0V",
+    "ageGyr": 0.45
+   },
+   "sky": {
+    "raDeg": 279.235,
+    "decDeg": 38.784,
+    "distanceLy": 25.0,
+    "magnitude": 0.03,
+    "constellation": "lyr"
+   },
+   "related": [
+    "polaris",
+    "altair",
+    "deneb",
+    "precession"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Vega is about 2.5 times as wide as the Sun.",
+    "distance": "Vega is about 25 light-years away.",
+    "temperature": "The surface of Vega is about 9,300 degrees Celsius.",
+    "age": "Vega is about 450 million years old.",
+    "mass": "Vega has about 2.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Vega is about 16,800 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "fomalhaut",
+   "kind": "star",
+   "name": "Fomalhaut",
+   "say": "FOH-mul-oh",
+   "tagline": "The star with a ring of dust",
+   "spoken": "Fomalhaut is a bright star 25 light-years away, circled by rings of dust like a giant eye.",
+   "color": "#DCE8FF",
+   "summary": {
+    "explorer": "Fomalhaut has big dusty rings around it. It looks like an eye in space!",
+    "student": "A spot once thought to be a planet turned out to be a spreading cloud of dust from a collision.",
+    "expert": "Webb resolved three nested belts in 2023. In 2025 Hubble reported a second collision cloud in the outer ring."
+   },
+   "physical": {
+    "radiusSolar": 1.84,
+    "massSolar": 1.92,
+    "luminositySolar": 16.6,
+    "temperatureK": 8590,
+    "spectralType": "A3V",
+    "ageGyr": 0.44
+   },
+   "sky": {
+    "raDeg": 344.413,
+    "decDeg": -29.622,
+    "distanceLy": 25.1,
+    "magnitude": 1.16,
+    "constellation": "psa"
+   },
+   "related": [
+    "birth-of-the-solar-system"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Fomalhaut is about 1.8 times as wide as the Sun.",
+    "distance": "Fomalhaut is about 25.1 light-years away.",
+    "temperature": "The surface of Fomalhaut is about 8,300 degrees Celsius.",
+    "age": "Fomalhaut is about 440 million years old.",
+    "mass": "Fomalhaut has about 1.9 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Fomalhaut is about 15,000 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "pollux",
+   "kind": "star",
+   "name": "Pollux",
+   "say": "POL-ux",
+   "tagline": "The nearest giant star",
+   "spoken": "Pollux is an orange giant star 34 light-years away, the brightest star in Gemini, the Twins.",
+   "color": "#FFC27A",
+   "summary": {
+    "explorer": "Pollux is a big orange star. It is one of the twins!",
+    "student": "Pollux has used up the hydrogen in its core and swollen to about nine times the Sun's width.",
+    "expert": "It is a K0III giant. A planet of at least 2.3 Jupiter masses, named Thestias, was reported in 2006, though later work questions it."
+   },
+   "physical": {
+    "radiusSolar": 9.06,
+    "massSolar": 1.91,
+    "luminositySolar": 32.7,
+    "temperatureK": 4590,
+    "spectralType": "K0III"
+   },
+   "sky": {
+    "raDeg": 116.329,
+    "decDeg": 28.026,
+    "distanceLy": 33.8,
+    "magnitude": 1.14,
+    "constellation": "gem"
+   },
+   "related": [
+    "castor",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Pollux is about 9.1 times as wide as the Sun.",
+    "distance": "Pollux is about 33.8 light-years away.",
+    "temperature": "The surface of Pollux is about 4,300 degrees Celsius.",
+    "mass": "Pollux has about 1.9 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Pollux is about 7,770 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "castor",
+   "kind": "star",
+   "name": "Castor",
+   "tagline": "Six stars in one",
+   "spoken": "Castor looks like a single star, but it is really six stars bound together by gravity, about 51 light-years away.",
+   "color": "#E3EBFF",
+   "summary": {
+    "explorer": "Castor looks like one star, but it is secretly six!",
+    "student": "A small telescope shows two of its stars. Each of those is a pair, and another pair orbits farther out.",
+    "expert": "Castor is a sextuple system of three spectroscopic binaries; the faint outer pair is the eclipsing binary YY Geminorum."
+   },
+   "physical": {
+    "radiusSolar": 2.1,
+    "massSolar": 2.4,
+    "temperatureK": 10300,
+    "spectralType": "A1V"
+   },
+   "sky": {
+    "raDeg": 113.65,
+    "decDeg": 31.888,
+    "distanceLy": 51.0,
+    "magnitude": 1.58,
+    "constellation": "gem"
+   },
+   "related": [
+    "pollux",
+    "double-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Castor is about 2.1 times as wide as the Sun.",
+    "distance": "Castor is about 51 light-years away.",
+    "temperature": "The surface of Castor is about 10,000 degrees Celsius.",
+    "mass": "Castor has about 2.4 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Castor is about 18,000 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "arcturus",
+   "kind": "star",
+   "name": "Arcturus",
+   "say": "ark-TOOR-us",
+   "tagline": "The orange giant of spring",
+   "spoken": "Arcturus is an orange giant 37 light-years away, and the brightest star in the northern half of the sky.",
+   "color": "#FFB062",
+   "summary": {
+    "explorer": "Arcturus is a giant orange star. Follow the curved handle of the Big Dipper to find it!",
+    "student": "Arcturus weighs about the same as the Sun but is 25 times wider. Our Sun will swell up like this one day.",
+    "expert": "It is a metal-poor K1.5III giant moving at about 122 kilometres per second relative to the Sun, with a stream of similar stars."
+   },
+   "physical": {
+    "radiusSolar": 25.4,
+    "massSolar": 1.08,
+    "luminositySolar": 170,
+    "temperatureK": 4290,
+    "spectralType": "K1.5III",
+    "ageGyr": 7.1
+   },
+   "sky": {
+    "raDeg": 213.915,
+    "decDeg": 19.182,
+    "distanceLy": 36.7,
+    "magnitude": -0.05,
+    "constellation": "boo"
+   },
+   "related": [
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Arcturus is about 25 times as wide as the Sun.",
+    "distance": "Arcturus is about 36.7 light-years away.",
+    "temperature": "The surface of Arcturus is about 4,000 degrees Celsius.",
+    "age": "Arcturus is about 7.1 billion years old.",
+    "mass": "Arcturus has about 1.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Arcturus is about 7,230 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "capella",
+   "kind": "star",
+   "name": "Capella",
+   "say": "kuh-PELL-uh",
+   "tagline": "Two golden giants",
+   "spoken": "Capella is a bright golden star, 43 light-years away. It is really a pair of giant stars, plus two small red ones.",
+   "color": "#FFE7A3",
+   "summary": {
+    "explorer": "Capella is a shiny golden star. It is really four stars!",
+    "student": "The two giants circle each other every 104 days, closer together than Earth is to the Sun.",
+    "expert": "Both giants are about 2.5 solar masses; one is burning helium in its core and the other is crossing to the giant branch."
+   },
+   "physical": {
+    "radiusSolar": 12,
+    "massSolar": 2.57,
+    "luminositySolar": 79,
+    "temperatureK": 4970,
+    "spectralType": "G8III + G0III"
+   },
+   "sky": {
+    "raDeg": 79.172,
+    "decDeg": 45.998,
+    "distanceLy": 42.9,
+    "magnitude": 0.08,
+    "constellation": "aur"
+   },
+   "related": [
+    "double-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Capella is about 12 times as wide as the Sun.",
+    "distance": "Capella is about 42.9 light-years away.",
+    "temperature": "The surface of Capella is about 4,700 degrees Celsius.",
+    "mass": "Capella has about 2.6 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Capella is about 8,490 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "aldebaran",
+   "kind": "star",
+   "name": "Aldebaran",
+   "say": "al-DEB-uh-run",
+   "tagline": "The eye of the Bull",
+   "spoken": "Aldebaran is an orange giant 65 light-years away that marks the eye of Taurus, the Bull.",
+   "color": "#FF9D5C",
+   "summary": {
+    "explorer": "Aldebaran is the bull's glowing orange eye!",
+    "student": "Aldebaran is about 45 times as wide as the Sun. It seems to sit among the Hyades stars but is much closer to us.",
+    "expert": "It is a K5III giant with an angular diameter of about 0.02 arcseconds, measured by lunar occultations and interferometry."
+   },
+   "physical": {
+    "radiusSolar": 45,
+    "massSolar": 1.16,
+    "luminositySolar": 439,
+    "temperatureK": 3900,
+    "spectralType": "K5III"
+   },
+   "sky": {
+    "raDeg": 68.98,
+    "decDeg": 16.509,
+    "distanceLy": 65.0,
+    "magnitude": 0.86,
+    "constellation": "tau"
+   },
+   "related": [
+    "hyades",
+    "pioneer-10"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Aldebaran is about 45 times as wide as the Sun.",
+    "distance": "Aldebaran is about 65 light-years away.",
+    "temperature": "The surface of Aldebaran is about 3,600 degrees Celsius.",
+    "mass": "Aldebaran has about 1.2 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Aldebaran is about 6,510 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "regulus",
+   "kind": "star",
+   "name": "Regulus",
+   "say": "REG-yoo-luss",
+   "tagline": "The heart of the Lion",
+   "spoken": "Regulus is a blue-white star 79 light-years away that marks the heart of Leo, the Lion.",
+   "color": "#C9DAFF",
+   "summary": {
+    "explorer": "Regulus is the lion's heart. Its name means little king.",
+    "student": "Regulus spins so quickly that it is much wider at the equator than at the poles.",
+    "expert": "Regulus A rotates once in about 16 hours, close to break-up speed, and has a faint companion that is probably a white dwarf."
+   },
+   "physical": {
+    "radiusSolar": 3.1,
+    "massSolar": 3.8,
+    "luminositySolar": 288,
+    "temperatureK": 12500,
+    "spectralType": "B8 IVn"
+   },
+   "sky": {
+    "raDeg": 152.093,
+    "decDeg": 11.967,
+    "distanceLy": 79.0,
+    "magnitude": 1.4,
+    "constellation": "leo"
+   },
+   "related": [
+    "altair"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Regulus is about 3.1 times as wide as the Sun.",
+    "distance": "Regulus is about 79 light-years away.",
+    "temperature": "The surface of Regulus is about 12,000 degrees Celsius.",
+    "mass": "Regulus has about 3.8 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Regulus is about 21,600 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "algol",
+   "kind": "star",
+   "name": "Algol",
+   "say": "AL-gol",
+   "tagline": "The winking demon star",
+   "spoken": "Algol is a star that seems to wink. It dims every 2.9 days when a fainter star passes in front of it.",
+   "color": "#D8E5FF",
+   "summary": {
+    "explorer": "Algol winks at us! Another star keeps getting in the way.",
+    "student": "You can see the dimming without a telescope. Each fading lasts about ten hours.",
+    "expert": "Algol is an eclipsing binary. Its less massive star is the more evolved one, a puzzle solved by mass transfer between the stars."
+   },
+   "physical": {
+    "radiusSolar": 2.7,
+    "massSolar": 3.2,
+    "luminositySolar": 182,
+    "temperatureK": 13000,
+    "spectralType": "B8V + K0IV"
+   },
+   "sky": {
+    "raDeg": 47.042,
+    "decDeg": 40.956,
+    "distanceLy": 90.0,
+    "magnitude": 2.12,
+    "constellation": "per"
+   },
+   "related": [
+    "double-stars",
+    "variable-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Algol is about 2.7 times as wide as the Sun.",
+    "distance": "Algol is about 90 light-years away.",
+    "temperature": "The surface of Algol is about 13,000 degrees Celsius.",
+    "mass": "Algol has about 3.2 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Algol is about 23,400 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "mizar",
+   "kind": "star",
+   "name": "Mizar",
+   "aliases": [
+    "mizar and alcor"
+   ],
+   "say": "MY-zar",
+   "tagline": "The famous eye-test double",
+   "spoken": "Mizar is the middle star in the Big Dipper's handle. If you have good eyesight, you can see its faint partner, Alcor, beside it.",
+   "color": "#E3ECFF",
+   "summary": {
+    "explorer": "Can you see two stars in the Big Dipper's handle? The little one is called Alcor.",
+    "student": "Mizar was the first star found to be double with a telescope. We now know that it is four stars.",
+    "expert": "Mizar A was the first spectroscopic binary, found by Edward Pickering in 1889 from work with Antonia Maury."
+   },
+   "physical": {
+    "radiusSolar": 2.4,
+    "massSolar": 2.2,
+    "temperatureK": 9000,
+    "spectralType": "A2V"
+   },
+   "sky": {
+    "raDeg": 200.981,
+    "decDeg": 54.925,
+    "distanceLy": 83.0,
+    "magnitude": 2.23,
+    "constellation": "uma"
+   },
+   "related": [
+    "double-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Mizar is about 2.4 times as wide as the Sun.",
+    "distance": "Mizar is about 83 light-years away.",
+    "temperature": "The surface of Mizar is about 8,700 degrees Celsius.",
+    "mass": "Mizar has about 2.2 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Mizar is about 15,700 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "spica",
+   "kind": "star",
+   "name": "Spica",
+   "say": "SPY-kuh",
+   "tagline": "Two hot stars, almost touching",
+   "spoken": "Spica is the brightest star in Virgo, about 250 light-years away. It is two hot blue stars circling each other every four days.",
+   "color": "#B7CCFF",
+   "summary": {
+    "explorer": "Spica is really two hot blue stars whirling around each other.",
+    "student": "The stars are so close that gravity pulls each of them into an egg shape.",
+    "expert": "The primary is a beta Cephei variable of about 11 solar masses and a future core-collapse supernova."
+   },
+   "physical": {
+    "radiusSolar": 7.5,
+    "massSolar": 11.4,
+    "luminositySolar": 20500,
+    "temperatureK": 25300,
+    "spectralType": "B1V"
+   },
+   "sky": {
+    "raDeg": 201.298,
+    "decDeg": -11.161,
+    "distanceLy": 250.0,
+    "magnitude": 0.97,
+    "constellation": "vir"
+   },
+   "related": [
+    "supernovas",
+    "double-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Spica is about 7.5 times as wide as the Sun.",
+    "distance": "Spica is about 250 light-years away.",
+    "temperature": "The surface of Spica is about 25,000 degrees Celsius.",
+    "mass": "Spica has about 11 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Spica is about 45,000 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "canopus",
+   "kind": "star",
+   "name": "Canopus",
+   "say": "kuh-NOH-pus",
+   "tagline": "The second-brightest star",
+   "spoken": "Canopus is the second-brightest star in the night sky, about 310 light-years away, and best seen from the south.",
+   "color": "#FFF8E8",
+   "summary": {
+    "explorer": "Canopus is the second-brightest star. Spacecraft use it to find their way!",
+    "student": "Canopus gives out more than 10,000 times as much light as the Sun. Many spacecraft point at it to work out which way they are facing.",
+    "expert": "It is an A9II bright giant that has left the main sequence."
+   },
+   "physical": {
+    "radiusSolar": 73,
+    "massSolar": 9,
+    "luminositySolar": 14800,
+    "temperatureK": 7400,
+    "spectralType": "A9II"
+   },
+   "sky": {
+    "raDeg": 95.988,
+    "decDeg": -52.696,
+    "distanceLy": 310.0,
+    "magnitude": -0.74,
+    "constellation": "car"
+   },
+   "related": [
+    "sirius"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Canopus is about 73 times as wide as the Sun.",
+    "distance": "Canopus is about 310 light-years away.",
+    "temperature": "The surface of Canopus is about 7,100 degrees Celsius.",
+    "mass": "Canopus has about 9 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Canopus is about 12,800 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "achernar",
+   "kind": "star",
+   "name": "Achernar",
+   "say": "AY-ker-nar",
+   "tagline": "The flattest star we know well",
+   "spoken": "Achernar is a hot blue star, 139 light-years away, that spins so fast it is squashed.",
+   "color": "#BDD2FF",
+   "summary": {
+    "explorer": "Achernar spins so fast that it is shaped like a squashed ball.",
+    "student": "Achernar is about a third wider across its middle than from pole to pole.",
+    "expert": "It is a Be star that sometimes throws gas into a disc around its equator."
+   },
+   "physical": {
+    "radiusSolar": 8.1,
+    "massSolar": 6,
+    "luminositySolar": 3000,
+    "temperatureK": 14500,
+    "spectralType": "B6Vep"
+   },
+   "sky": {
+    "raDeg": 24.429,
+    "decDeg": -57.237,
+    "distanceLy": 139.0,
+    "magnitude": 0.46,
+    "constellation": "eri"
+   },
+   "related": [
+    "altair",
+    "regulus"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Achernar is about 8.1 times as wide as the Sun.",
+    "distance": "Achernar is about 139 light-years away.",
+    "temperature": "The surface of Achernar is about 14,000 degrees Celsius.",
+    "mass": "Achernar has about 6 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Achernar is about 25,200 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "polaris",
+   "kind": "star",
+   "name": "Polaris",
+   "aliases": [
+    "north star",
+    "pole star"
+   ],
+   "tagline": "The North Star",
+   "spoken": "Polaris is the North Star. It sits almost directly above Earth's North Pole, so it hardly moves and always shows you which way is north.",
+   "color": "#FFF4D0",
+   "summary": {
+    "explorer": "Polaris is the North Star. If you face it, you are facing north!",
+    "student": "Polaris is not the brightest star, only about the 48th. It is about 430 to 450 light-years away.",
+    "expert": "It is a yellow supergiant and the nearest classical Cepheid variable, pulsating every four days, in a triple system."
+   },
+   "physical": {
+    "radiusSolar": 46,
+    "massSolar": 5.1,
+    "luminositySolar": 1260,
+    "temperatureK": 6015,
+    "spectralType": "F7Ib"
+   },
+   "sky": {
+    "raDeg": 37.955,
+    "decDeg": 89.264,
+    "distanceLy": 433.0,
+    "magnitude": 1.98,
+    "constellation": "umi"
+   },
+   "related": [
+    "precession",
+    "finding-your-way-around-the-sky",
+    "variable-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Polaris is about 46 times as wide as the Sun.",
+    "distance": "Polaris is about 433 light-years away.",
+    "temperature": "The surface of Polaris is about 5,700 degrees Celsius.",
+    "mass": "Polaris has about 5.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Polaris is about 10,300 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "antares",
+   "kind": "star",
+   "name": "Antares",
+   "say": "an-TAIR-eez",
+   "tagline": "The red heart of the Scorpion",
+   "spoken": "Antares is a red supergiant about 550 light-years away. If it replaced our Sun, it would swallow Mars.",
+   "color": "#FF7A45",
+   "summary": {
+    "explorer": "Antares is a gigantic red star. It is the scorpion's heart!",
+    "student": "Its name means rival of Mars, because the two look alike in the sky. One day it will explode as a supernova.",
+    "expert": "It is an M1.5Iab supergiant whose surface was mapped by interferometry in 2017, showing turbulent gas motion."
+   },
+   "physical": {
+    "radiusSolar": 680,
+    "massSolar": 13,
+    "luminositySolar": 75900,
+    "temperatureK": 3660,
+    "spectralType": "M1.5Iab"
+   },
+   "sky": {
+    "raDeg": 247.352,
+    "decDeg": -26.432,
+    "distanceLy": 550.0,
+    "magnitude": 1.0,
+    "constellation": "sco"
+   },
+   "related": [
+    "betelgeuse",
+    "supernovas"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Antares is about 680 times as wide as the Sun.",
+    "distance": "Antares is about 550 light-years away.",
+    "temperature": "The surface of Antares is about 3,400 degrees Celsius.",
+    "mass": "Antares has about 13 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Antares is about 6,150 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "betelgeuse",
+   "kind": "star",
+   "name": "Betelgeuse",
+   "aliases": [
+    "beetlejuice",
+    "orion's shoulder"
+   ],
+   "say": "BEE-tul-jooz, or BET-ul-jooz",
+   "tagline": "The red shoulder of Orion",
+   "spoken": "Betelgeuse is a red supergiant in Orion. It will explode as a supernova, probably within the next hundred thousand years.",
+   "color": "#FF7440",
+   "summary": {
+    "explorer": "Betelgeuse is a huge red star that will go boom one day. Don't worry, we are safe!",
+    "student": "Betelgeuse is so wide that, in place of the Sun, it would reach past the orbit of Mars. In 2019 it dimmed strongly after coughing out a cloud of dust.",
+    "expert": "Distance estimates run from about 550 to 720 light-years. In 2025, observers reported direct evidence for a close companion with an orbit of about six years."
+   },
+   "physical": {
+    "radiusSolar": 760,
+    "massSolar": 16.5,
+    "luminositySolar": 90000,
+    "temperatureK": 3600,
+    "spectralType": "M1–M2 Ia–ab",
+    "ageGyr": 0.01
+   },
+   "sky": {
+    "raDeg": 88.793,
+    "decDeg": 7.407,
+    "distanceLy": 650.0,
+    "magnitude": 0.5,
+    "constellation": "ori"
+   },
+   "related": [
+    "rigel",
+    "supernovas",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Betelgeuse is about 760 times as wide as the Sun.",
+    "distance": "Betelgeuse is about 650 light-years away.",
+    "temperature": "The surface of Betelgeuse is about 3,300 degrees Celsius.",
+    "age": "Betelgeuse is about 10 million years old.",
+    "mass": "Betelgeuse has about 16 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Betelgeuse is about 5,970 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "rigel",
+   "kind": "star",
+   "name": "Rigel",
+   "say": "RY-jul",
+   "tagline": "Orion's blazing blue foot",
+   "spoken": "Rigel is a blue supergiant about 860 light-years away. It is the brightest star in Orion.",
+   "color": "#B5CCFF",
+   "summary": {
+    "explorer": "Rigel is a super hot, bright blue star. It is Orion's foot.",
+    "student": "Rigel shines more than 100,000 times brighter than the Sun and is only a few million years old.",
+    "expert": "It is a B8Ia supergiant with irregular pulsations, in a system of at least four stars."
+   },
+   "physical": {
+    "radiusSolar": 75,
+    "massSolar": 21,
+    "luminositySolar": 120000,
+    "temperatureK": 12100,
+    "spectralType": "B8Ia",
+    "ageGyr": 0.008
+   },
+   "sky": {
+    "raDeg": 78.634,
+    "decDeg": -8.202,
+    "distanceLy": 860.0,
+    "magnitude": 0.13,
+    "constellation": "ori"
+   },
+   "related": [
+    "betelgeuse",
+    "orion-nebula"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Rigel is about 75 times as wide as the Sun.",
+    "distance": "Rigel is about 860 light-years away.",
+    "temperature": "The surface of Rigel is about 12,000 degrees Celsius.",
+    "age": "Rigel is about 8 million years old.",
+    "mass": "Rigel has about 21 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Rigel is about 21,600 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "deneb",
+   "kind": "star",
+   "name": "Deneb",
+   "say": "DEN-eb",
+   "tagline": "A very distant, very bright star",
+   "spoken": "Deneb is one of the most distant stars you can easily see, perhaps 2,600 light-years away. It marks the tail of the Swan.",
+   "color": "#E6EEFF",
+   "summary": {
+    "explorer": "Deneb is super far away but still looks bright, because it is a giant.",
+    "student": "Deneb shines with the light of well over 100,000 Suns. It is one corner of the Summer Triangle.",
+    "expert": "Its distance is uncertain, between roughly 1,400 and 2,600 light-years, so its luminosity is uncertain too."
+   },
+   "physical": {
+    "radiusSolar": 200,
+    "massSolar": 19,
+    "luminositySolar": 196000,
+    "temperatureK": 8500,
+    "spectralType": "A2Ia"
+   },
+   "sky": {
+    "raDeg": 310.358,
+    "decDeg": 45.28,
+    "distanceLy": 2600.0,
+    "magnitude": 1.25,
+    "constellation": "cyg"
+   },
+   "related": [
+    "vega",
+    "altair"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Deneb is about 200 times as wide as the Sun.",
+    "distance": "Deneb is about 2,600 light-years away.",
+    "temperature": "The surface of Deneb is about 8,200 degrees Celsius.",
+    "mass": "Deneb has about 19 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Deneb is about 14,800 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "mira",
+   "kind": "star",
+   "name": "Mira",
+   "aliases": [
+    "omicron ceti"
+   ],
+   "say": "MY-ruh",
+   "tagline": "The star that comes and goes",
+   "spoken": "Mira is a red giant that fades from view and returns about every eleven months.",
+   "color": "#F0693A",
+   "summary": {
+    "explorer": "Mira plays hide and seek! Sometimes you can see it, and sometimes you can't.",
+    "student": "Mira swells and shrinks, which makes its brightness change by hundreds of times.",
+    "expert": "It is the prototype of Mira variables. In 2007, ultraviolet images showed a tail of shed gas 13 light-years long."
+   },
+   "physical": {
+    "radiusSolar": 370,
+    "massSolar": 1.2,
+    "luminositySolar": 9000,
+    "temperatureK": 3100,
+    "spectralType": "M7 IIIe"
+   },
+   "sky": {
+    "raDeg": 34.837,
+    "decDeg": -2.977,
+    "distanceLy": 300.0,
+    "magnitude": 6.5,
+    "constellation": "cet"
+   },
+   "related": [
+    "variable-stars",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Mira is about 370 times as wide as the Sun.",
+    "distance": "Mira is about 300 light-years away.",
+    "temperature": "The surface of Mira is about 2,800 degrees Celsius.",
+    "mass": "Mira has about 1.2 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Mira is about 5,070 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "eta-carinae",
+   "kind": "star",
+   "name": "Eta Carinae",
+   "say": "AY-tuh kuh-RY-nee",
+   "tagline": "A giant on the edge of exploding",
+   "spoken": "Eta Carinae is a pair of enormous stars about 7,500 light-years away. In the 1840s it erupted and became the second-brightest star in the sky.",
+   "color": "#FFB25C",
+   "summary": {
+    "explorer": "Eta Carinae is a giant star that blew out two huge puffs of gas.",
+    "student": "The eruption made two giant lobes called the Homunculus Nebula. The star survived, but should one day explode.",
+    "expert": "The primary has roughly 100 solar masses. The 5.5-year binary orbit drives X-ray outbursts from colliding winds."
+   },
+   "physical": {
+    "radiusSolar": 240,
+    "massSolar": 100,
+    "luminositySolar": 4600000,
+    "temperatureK": 9400,
+    "spectralType": "LBV"
+   },
+   "sky": {
+    "raDeg": 161.265,
+    "decDeg": -59.684,
+    "distanceLy": 7500.0,
+    "magnitude": 4.3,
+    "constellation": "car"
+   },
+   "related": [
+    "carina-nebula",
+    "supernovas"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Eta Carinae is about 240 times as wide as the Sun.",
+    "distance": "Eta Carinae is about 7,500 light-years away.",
+    "temperature": "The surface of Eta Carinae is about 9,100 degrees Celsius.",
+    "mass": "Eta Carinae has about 100 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Eta Carinae is about 16,400 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "vy-canis-majoris",
+   "kind": "star",
+   "name": "VY Canis Majoris",
+   "aliases": [
+    "v y canis majoris"
+   ],
+   "tagline": "One of the largest stars known",
+   "spoken": "VY Canis Majoris is one of the largest known stars, about 1,400 times as wide as the Sun.",
+   "color": "#E8522E",
+   "summary": {
+    "explorer": "This star is so big that billions of Suns could fit inside!",
+    "student": "In place of our Sun, it would reach out past Jupiter's orbit. It is losing huge amounts of gas.",
+    "expert": "It is a red hypergiant with a mass loss of around a thousandth of a solar mass a year at its peak, wrapped in a lumpy nebula."
+   },
+   "physical": {
+    "radiusSolar": 1420,
+    "massSolar": 17,
+    "luminositySolar": 270000,
+    "temperatureK": 3490,
+    "spectralType": "M3–M4.5"
+   },
+   "sky": {
+    "raDeg": 110.743,
+    "decDeg": -25.768,
+    "distanceLy": 3800.0,
+    "magnitude": 7.95,
+    "constellation": "cma"
+   },
+   "related": [
+    "uy-scuti",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "VY Canis Majoris is about 1,400 times as wide as the Sun.",
+    "distance": "VY Canis Majoris is about 3,800 light-years away.",
+    "temperature": "The surface of VY Canis Majoris is about 3,200 degrees Celsius.",
+    "mass": "VY Canis Majoris has about 17 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of VY Canis Majoris is about 5,790 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "uy-scuti",
+   "kind": "star",
+   "name": "UY Scuti",
+   "say": "you why SKOO-tee",
+   "tagline": "Once called the biggest star",
+   "spoken": "UY Scuti is a red supergiant that was once thought to be the largest star. Newer measurements make it smaller, about 900 times as wide as the Sun.",
+   "color": "#E05A33",
+   "summary": {
+    "explorer": "UY Scuti is a giant red star, hundreds of times wider than our Sun.",
+    "student": "Star sizes depend on knowing the distance. When Gaia measured UY Scuti as closer, its size shrank.",
+    "expert": "Its angular diameter with the revised distance of around 5,900 light-years gives about 909 solar radii, though uncertainties remain large."
+   },
+   "physical": {
+    "radiusSolar": 909,
+    "massSolar": 8,
+    "luminositySolar": 124000,
+    "temperatureK": 3550,
+    "spectralType": "M2–M4 Ia"
+   },
+   "sky": {
+    "raDeg": 276.902,
+    "decDeg": -12.466,
+    "distanceLy": 5900.0,
+    "magnitude": 10.0,
+    "constellation": "sct"
+   },
+   "related": [
+    "vy-canis-majoris",
+    "measuring-distances"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "UY Scuti is about 910 times as wide as the Sun.",
+    "distance": "UY Scuti is about 5,900 light-years away.",
+    "temperature": "The surface of UY Scuti is about 3,300 degrees Celsius.",
+    "mass": "UY Scuti has about 8 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of UY Scuti is about 5,970 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "r136a1",
+   "kind": "star",
+   "name": "R136a1",
+   "tagline": "The heavyweight champion",
+   "spoken": "R136a1 is one of the most massive stars known, close to 200 times the mass of the Sun. It lies in the Tarantula Nebula.",
+   "color": "#9FBCFF",
+   "summary": {
+    "explorer": "This star is one of the heaviest we have found. It is super hot and blue.",
+    "student": "It shines several million times brighter than the Sun and will live only a few million years.",
+    "expert": "It is a WN5h star. Sharper Gemini imaging in 2022 lowered its mass estimate to around 170 to 230 solar masses."
+   },
+   "physical": {
+    "radiusSolar": 43,
+    "massSolar": 196,
+    "luminositySolar": 4700000,
+    "temperatureK": 46000,
+    "spectralType": "WN5h",
+    "ageGyr": 0.001
+   },
+   "sky": {
+    "raDeg": 84.677,
+    "decDeg": -69.101,
+    "distanceLy": 163000.0,
+    "magnitude": 12.2,
+    "constellation": "dor"
+   },
+   "related": [
+    "tarantula-nebula",
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "R136a1 is about 43 times as wide as the Sun.",
+    "distance": "R136a1 is about 160,000 light-years away.",
+    "temperature": "The surface of R136a1 is about 46,000 degrees Celsius.",
+    "age": "R136a1 is about 1 million years old.",
+    "mass": "R136a1 has about 200 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of R136a1 is about 82,800 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "t-coronae-borealis",
+   "kind": "star",
+   "name": "T Coronae Borealis",
+   "aliases": [
+    "blaze star",
+    "t cor bor",
+    "t crb"
+   ],
+   "tagline": "The star about to flare up",
+   "spoken": "T Coronae Borealis is a pair of stars that flares up about every 80 years. As of September 2026, astronomers were still waiting for the next flare.",
+   "color": "#F6A06A",
+   "summary": {
+    "explorer": "This star will suddenly get bright one day soon. Keep looking up!",
+    "student": "A white dwarf pulls gas from a red giant. When enough piles up, it explodes, and we see a new star for about a week.",
+    "expert": "This recurrent nova erupted in 1866 and 1946. It normally sits near magnitude 10 and should reach about 2 to 3. Several predicted dates have already passed."
+   },
+   "physical": {
+    "massSolar": 1.12,
+    "temperatureK": 3600,
+    "spectralType": "M3III + WD"
+   },
+   "sky": {
+    "raDeg": 239.876,
+    "decDeg": 25.92,
+    "distanceLy": 2990.0,
+    "magnitude": 10.0,
+    "constellation": "crb"
+   },
+   "related": [
+    "supernovas",
+    "white-dwarfs",
+    "variable-stars"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "T Coronae Borealis is about 3,000 light-years away.",
+    "temperature": "The surface of T Coronae Borealis is about 3,300 degrees Celsius.",
+    "mass": "T Coronae Borealis has about 1.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of T Coronae Borealis is about 5,970 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "trappist-1",
+   "kind": "star",
+   "name": "TRAPPIST-1",
+   "say": "TRAP-ist one",
+   "tagline": "A tiny star with seven rocky worlds",
+   "spoken": "TRAPPIST-1 is a tiny, cool star 40.7 light-years away with seven planets about the size of Earth.",
+   "color": "#E0552B",
+   "summary": {
+    "explorer": "This little red star has seven planets, all about as big as Earth!",
+    "student": "All seven planets orbit closer than Mercury does to the Sun. Several get enough warmth for liquid water, if they have air.",
+    "expert": "It is an M8V dwarf, barely larger than Jupiter. The planets form a resonant chain, which allows very precise masses from transit timing."
+   },
+   "physical": {
+    "radiusSolar": 0.1191,
+    "massSolar": 0.0898,
+    "luminositySolar": 0.00055,
+    "temperatureK": 2566,
+    "spectralType": "M8V",
+    "ageGyr": 7.6
+   },
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "magnitude": 18.8,
+    "constellation": "aqr"
+   },
+   "discovery": {
+    "by": "2MASS survey; planets by Michaël Gillon's team in 2016 and 2017",
+    "year": 1999
+   },
+   "related": [
+    "trappist-1e",
+    "trappist-1b",
+    "habitable-zone",
+    "red-dwarfs",
+    "james-webb"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "TRAPPIST-1 is about 12 percent as wide as the Sun.",
+    "distance": "TRAPPIST-1 is about 40.7 light-years away.",
+    "temperature": "The surface of TRAPPIST-1 is about 2,300 degrees Celsius.",
+    "discovery": "TRAPPIST-1 was discovered in 1999 by the 2MASS sky survey.",
+    "age": "TRAPPIST-1 is about 7.6 billion years old.",
+    "mass": "TRAPPIST-1 has about 9 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of TRAPPIST-1 is about 4,170 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "51-pegasi",
+   "kind": "star",
+   "name": "51 Pegasi",
+   "aliases": [
+    "helvetios"
+   ],
+   "tagline": "The first Sun-like star found with a planet",
+   "spoken": "51 Pegasi is a Sun-like star about 50 light-years away. In 1995 it became the first such star found to have a planet.",
+   "color": "#FFEFC4",
+   "summary": {
+    "explorer": "The first planet around a star like our Sun was found here.",
+    "student": "Michel Mayor and Didier Queloz noticed the star wobbling every four days. The discovery won a Nobel Prize in 2019.",
+    "expert": "The star is a G5V, slightly evolved and metal-rich, visible to the naked eye at magnitude 5.5."
+   },
+   "physical": {
+    "radiusSolar": 1.24,
+    "massSolar": 1.11,
+    "luminositySolar": 1.36,
+    "temperatureK": 5790,
+    "spectralType": "G5V",
+    "ageGyr": 6.1
+   },
+   "sky": {
+    "raDeg": 344.367,
+    "decDeg": 20.769,
+    "distanceLy": 50.6,
+    "magnitude": 5.49,
+    "constellation": "peg"
+   },
+   "related": [
+    "51-pegasi-b",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "simbad",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "51 Pegasi is about 1.2 times as wide as the Sun.",
+    "distance": "51 Pegasi is about 50.6 light-years away.",
+    "temperature": "The surface of 51 Pegasi is about 5,500 degrees Celsius.",
+    "age": "51 Pegasi is about 6.1 billion years old.",
+    "mass": "51 Pegasi has about 1.1 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of 51 Pegasi is about 9,930 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "luhman-16",
+   "kind": "brownDwarf",
+   "name": "Luhman 16",
+   "say": "LOO-man sixteen",
+   "tagline": "The nearest brown dwarfs",
+   "spoken": "Luhman 16 is a pair of brown dwarfs just 6.5 light-years away. Brown dwarfs are too big to be planets and too small to be true stars.",
+   "color": "#8C3B2A",
+   "summary": {
+    "explorer": "These two are not quite stars and not quite planets. They glow a dull, dark red.",
+    "student": "They have stormy clouds, probably of hot sand and iron. Only Alpha Centauri and Barnard's Star are closer.",
+    "expert": "The pair, types L7.5 and T0.5, sits at the transition where clouds clear, and shows strong weather-driven variability."
+   },
+   "physical": {
+    "radiusSolar": 0.09,
+    "massSolar": 0.032,
+    "temperatureK": 1350,
+    "spectralType": "L7.5 + T0.5"
+   },
+   "sky": {
+    "raDeg": 162.329,
+    "decDeg": -53.319,
+    "distanceLy": 6.5,
+    "magnitude": 14.9,
+    "constellation": "vel"
+   },
+   "discovery": {
+    "by": "Kevin Luhman",
+    "year": 2013
+   },
+   "related": [
+    "brown-dwarfs"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Luhman 16 is about 9 percent as wide as the Sun.",
+    "distance": "Luhman 16 is about 6.5 light-years away.",
+    "temperature": "The surface of Luhman 16 is about 1,100 degrees Celsius.",
+    "discovery": "Luhman 16 was discovered in 2013 by Kevin Luhman.",
+    "mass": "Luhman 16 has about 3 percent of the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Luhman 16 is about 2,010 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "sirius-b",
+   "kind": "whiteDwarf",
+   "name": "Sirius B",
+   "aliases": [
+    "the pup"
+   ],
+   "tagline": "A dead star the size of Earth",
+   "spoken": "Sirius B is a white dwarf, the leftover core of a dead star. It has the mass of the Sun packed into a ball the size of Earth.",
+   "color": "#E8F0FF",
+   "summary": {
+    "explorer": "Sirius B is as small as Earth but as heavy as the Sun!",
+    "student": "A teaspoon of it would weigh several tonnes. It was once a bigger, brighter star than Sirius A.",
+    "expert": "It has 1.02 solar masses in 0.0084 solar radii. Its gravitational redshift has been used to test general relativity."
+   },
+   "physical": {
+    "radiusSolar": 0.0084,
+    "massSolar": 1.02,
+    "temperatureK": 25000,
+    "spectralType": "DA2"
+   },
+   "sky": {
+    "raDeg": 101.288,
+    "decDeg": -16.716,
+    "distanceLy": 8.6,
+    "magnitude": 8.44,
+    "constellation": "cma"
+   },
+   "discovery": {
+    "by": "Alvan Graham Clark",
+    "year": 1862
+   },
+   "related": [
+    "sirius",
+    "white-dwarfs"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Sirius B is about as wide as Earth.",
+    "distance": "Sirius B is about 8.6 light-years away.",
+    "temperature": "The surface of Sirius B is about 25,000 degrees Celsius.",
+    "discovery": "Sirius B was discovered in 1862 by Alvan Graham Clark.",
+    "mass": "Sirius B has about the same mass as the Sun."
+   },
+   "spokenFactsImperial": {
+    "temperature": "The surface of Sirius B is about 45,000 degrees Fahrenheit."
+   }
+  },
+  {
+   "id": "crab-pulsar",
+   "kind": "neutronStar",
+   "name": "Crab Pulsar",
+   "tagline": "The lighthouse in the Crab",
+   "spoken": "The Crab Pulsar is a neutron star about 20 kilometres wide that spins 30 times a second. It is what remains of a star that exploded in 1054.",
+   "color": "#A8C8FF",
+   "summary": {
+    "explorer": "This tiny star spins 30 times every second and flashes like a lighthouse!",
+    "student": "It powers the glowing Crab Nebula. Beams sweep past Earth and we see flashes in radio, light, X-rays and gamma rays.",
+    "expert": "Its spin-down of about 38 nanoseconds a day accounts for the nebula's energy output."
+   },
+   "physical": {
+    "radiusKm": 10,
+    "massSolar": 1.4,
+    "ageGyr": 1e-06
+   },
+   "sky": {
+    "raDeg": 83.633,
+    "decDeg": 22.015,
+    "distanceLy": 6500.0,
+    "magnitude": 16.5,
+    "constellation": "tau"
+   },
+   "discovery": {
+    "by": "David Staelin and Edward Reifenstein",
+    "year": 1968
+   },
+   "related": [
+    "crab-nebula",
+    "neutron-stars",
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Crab Pulsar is about 20 kilometres across.",
+    "distance": "The Crab Pulsar is about 6,500 light-years away.",
+    "discovery": "The Crab Pulsar was discovered in 1968 by David Staelin and Edward Reifenstein.",
+    "age": "The Crab Pulsar formed about a thousand years ago.",
+    "mass": "The Crab Pulsar has about 1.4 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "size": "The Crab Pulsar is about 12 miles across."
+   },
+   "spokenImperial": "The Crab Pulsar is a neutron star about 12 miles wide that spins 30 times a second. It is what remains of a star that exploded in 1054."
+  },
+  {
+   "id": "psr-b1919-21",
+   "kind": "neutronStar",
+   "name": "PSR B1919+21",
+   "aliases": [
+    "lgm 1",
+    "cp 1919",
+    "little green men signal"
+   ],
+   "tagline": "The first pulsar ever found",
+   "spoken": "This was the first pulsar ever found. Jocelyn Bell Burnell spotted its regular radio beeps in 1967.",
+   "color": "#A8C8FF",
+   "summary": {
+    "explorer": "A student heard beeps from space. For fun they called it LGM, for Little Green Men!",
+    "student": "It beeps every 1.34 seconds. The signal was so regular that the team briefly wondered if it was artificial.",
+    "expert": "Its pulse profile stack became famous as the cover of Joy Division's album Unknown Pleasures."
+   },
+   "physical": {
+    "radiusKm": 10,
+    "massSolar": 1.4
+   },
+   "sky": {
+    "raDeg": 290.437,
+    "decDeg": 21.884,
+    "distanceLy": 1000.0,
+    "constellation": "vul"
+   },
+   "discovery": {
+    "by": "Jocelyn Bell Burnell and Antony Hewish",
+    "year": 1967
+   },
+   "related": [
+    "neutron-stars",
+    "jocelyn-bell-burnell"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "PSR B1919+21 is about 20 kilometres across.",
+    "distance": "PSR B1919+21 is about 1,000 light-years away.",
+    "discovery": "PSR B1919+21 was discovered in 1967 by Jocelyn Bell Burnell and Antony Hewish.",
+    "mass": "PSR B1919+21 has about 1.4 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "size": "PSR B1919+21 is about 12 miles across."
+   }
+  },
+  {
+   "id": "sgr-1806-20",
+   "kind": "neutronStar",
+   "name": "SGR 1806−20",
+   "aliases": [
+    "magnetar"
+   ],
+   "tagline": "A magnet beyond imagination",
+   "spoken": "This is a magnetar, a neutron star with one of the strongest magnetic fields known. In 2004 a flare from it briefly disturbed Earth's upper atmosphere.",
+   "color": "#B9A6FF",
+   "summary": {
+    "explorer": "This is one of the strongest magnets in space!",
+    "student": "In a fifth of a second, its 2004 flare gave out more energy than the Sun does in over 100,000 years.",
+    "expert": "Its field is around 10 to the power 15 gauss. The flare of 27 December 2004 ionised Earth's upper atmosphere from tens of thousands of light-years away."
+   },
+   "physical": {
+    "radiusKm": 10,
+    "massSolar": 1.4
+   },
+   "sky": {
+    "raDeg": 272.164,
+    "decDeg": -20.411,
+    "distanceLy": 42000.0,
+    "constellation": "sgr"
+   },
+   "related": [
+    "neutron-stars",
+    "magnetic-fields"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "SGR 1806−20 is about 20 kilometres across.",
+    "distance": "SGR 1806−20 is about 42,000 light-years away.",
+    "mass": "SGR 1806−20 has about 1.4 times the mass of the Sun."
+   },
+   "spokenFactsImperial": {
+    "size": "SGR 1806−20 is about 12 miles across."
+   }
+  },
+  {
+   "id": "sagittarius-a-star",
+   "kind": "blackHole",
+   "name": "Sagittarius A*",
+   "aliases": [
+    "sagittarius a star",
+    "sgr a star",
+    "milky way black hole",
+    "black hole at the centre of the galaxy"
+   ],
+   "say": "saj-ih-TAIR-ee-us A star",
+   "tagline": "The giant black hole in our galaxy",
+   "spoken": "Sagittarius A star is the supermassive black hole at the centre of the Milky Way. It has the mass of about four million Suns.",
+   "color": "#FF9A3C",
+   "summary": {
+    "explorer": "A giant black hole sits in the middle of our galaxy. It is very far away, so it can't hurt us.",
+    "student": "Astronomers proved that it is there by watching stars whip around an invisible object. In 2022 they released the first image of its shadow.",
+    "expert": "Orbits, especially of the star S2, give 4.3 million solar masses at about 26,700 light-years. It is accreting very slowly. The work earned Genzel and Ghez a share of the 2020 Nobel Prize."
+   },
+   "physical": {
+    "massSolar": 4300000,
+    "radiusKm": 12700000
+   },
+   "sky": {
+    "raDeg": 266.417,
+    "decDeg": -29.008,
+    "distanceLy": 26700.0,
+    "constellation": "sgr"
+   },
+   "related": [
+    "black-holes",
+    "milky-way",
+    "m87-star"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "Sagittarius A* is about 27,000 light-years away.",
+    "mass": "Sagittarius A* has about 4.3 million times the mass of the Sun."
+   }
+  },
+  {
+   "id": "m87-star",
+   "kind": "blackHole",
+   "name": "M87*",
+   "aliases": [
+    "m87 black hole",
+    "m eighty seven star",
+    "powehi",
+    "first black hole picture"
+   ],
+   "say": "em eighty-seven star",
+   "tagline": "The first black hole ever pictured",
+   "spoken": "M87 star was the first black hole ever pictured, in 2019. It has the mass of six and a half billion Suns.",
+   "color": "#FF8A2A",
+   "summary": {
+    "explorer": "This is the first black hole we ever took a picture of. It looks like a glowing orange doughnut!",
+    "student": "Telescopes around the world worked together as one Earth-sized telescope. The dark middle is the black hole's shadow.",
+    "expert": "The ring is 42 microarcseconds across. A relativistic jet extends about 5,000 light-years. Later images revealed magnetic fields near the horizon."
+   },
+   "physical": {
+    "massSolar": 6500000000,
+    "radiusKm": 19200000000
+   },
+   "sky": {
+    "raDeg": 187.706,
+    "decDeg": 12.391,
+    "distanceLy": 53500000.0,
+    "constellation": "vir"
+   },
+   "related": [
+    "black-holes",
+    "m87",
+    "event-horizon-telescope"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "M87* is about 53.5 million light-years away.",
+    "mass": "M87* has about 6.5 billion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "cygnus-x-1",
+   "kind": "blackHole",
+   "name": "Cygnus X-1",
+   "say": "SIG-nuss X one",
+   "tagline": "The first black hole we were sure about",
+   "spoken": "Cygnus X-1 was the first object widely accepted as a black hole. It pulls gas from a giant blue star beside it.",
+   "color": "#8FB4FF",
+   "summary": {
+    "explorer": "This black hole is slowly eating gas from the big blue star next to it.",
+    "student": "Stephen Hawking bet that it was not a black hole, and gave in to Kip Thorne in 1990.",
+    "expert": "It has 21 solar masses, orbits an O-type supergiant every 5.6 days, and spins near the maximum rate."
+   },
+   "physical": {
+    "massSolar": 21.2,
+    "radiusKm": 63
+   },
+   "sky": {
+    "raDeg": 299.59,
+    "decDeg": 35.202,
+    "distanceLy": 7200.0,
+    "constellation": "cyg"
+   },
+   "discovery": {
+    "by": "X-ray rocket flight; identified by Louise Webster, Paul Murdin and Tom Bolton in 1971",
+    "year": 1964
+   },
+   "related": [
+    "black-holes",
+    "stephen-hawking"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "Cygnus X-1 is about 7,200 light-years away.",
+    "discovery": "Cygnus X-1 was discovered in 1964 by an X-ray instrument on a rocket.",
+    "mass": "Cygnus X-1 has about 21 times the mass of the Sun."
+   }
+  },
+  {
+   "id": "ton-618",
+   "kind": "blackHole",
+   "name": "TON 618",
+   "aliases": [
+    "ton six eighteen",
+    "biggest black hole"
+   ],
+   "tagline": "An ultramassive black hole",
+   "spoken": "TON 618 is a very bright, distant quasar powered by one of the heaviest black holes known, tens of billions of times the mass of the Sun.",
+   "color": "#CFE2FF",
+   "summary": {
+    "explorer": "This black hole is so big that our whole solar system would fit inside many times!",
+    "student": "Gas falling toward it shines brighter than a hundred trillion Suns. Its light has travelled for more than 10 billion years.",
+    "expert": "Mass estimates range from about 40 to 66 billion solar masses, depending on which emission line is used. It lies at redshift 2.2."
+   },
+   "physical": {
+    "massSolar": 40000000000
+   },
+   "sky": {
+    "raDeg": 187.104,
+    "decDeg": 31.477,
+    "distanceLy": 18200000000.0,
+    "magnitude": 15.9,
+    "constellation": "cvn"
+   },
+   "related": [
+    "black-holes",
+    "quasars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "TON 618 is about 18 billion light-years away.",
+    "mass": "TON 618 has about 40 billion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "proxima-b",
+   "kind": "exoplanet",
+   "name": "Proxima Centauri b",
+   "aliases": [
+    "proxima b",
+    "nearest exoplanet",
+    "closest exoplanet"
+   ],
+   "parent": "proxima-centauri",
+   "tagline": "The nearest world beyond our Sun",
+   "spoken": "Proxima b is the closest planet known beyond our solar system. It is about as heavy as Earth, and its year lasts just 11 days.",
+   "color": "#9A6A58",
+   "summary": {
+    "explorer": "This is the nearest planet around another star!",
+    "student": "It gets about two thirds as much energy as Earth does, so water could be liquid. But its star fires off strong flares.",
+    "expert": "Its minimum mass is 1.06 Earth masses. No transit has been seen, so its size and composition are unknown."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0486,
+    "semiMajorAxisKm": 7270457,
+    "eccentricity": 0.02,
+    "periodDays": 11.186,
+    "speedKms": 47.27
+   },
+   "physical": {
+    "massEarth": 1.06,
+    "temperatureK": 234
+   },
+   "discovery": {
+    "by": "Guillem Anglada-Escudé and colleagues",
+    "year": 2016
+   },
+   "related": [
+    "proxima-centauri",
+    "habitable-zone",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 217.429,
+    "decDeg": -62.68,
+    "distanceLy": 4.246,
+    "constellation": "cen"
+   },
+   "spokenFacts": {
+    "distance": "Proxima Centauri b is about 4.25 light-years away.",
+    "year": "Proxima Centauri b takes about 11.2 Earth days to go around its star once.",
+    "temperature": "Proxima Centauri b is estimated to be about minus 39 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Proxima Centauri b was discovered in 2016 by Guillem Anglada-Escudé and colleagues.",
+    "mass": "Proxima Centauri b weighs about 1.1 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Proxima Centauri b is estimated to be about minus 38 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "barnard-b",
+   "kind": "exoplanet",
+   "name": "Barnard b",
+   "aliases": [
+    "barnard's star b"
+   ],
+   "parent": "barnards-star",
+   "tagline": "A small, hot neighbour",
+   "spoken": "Barnard b is a small planet around Barnard's Star, six light-years away. It is too hot for liquid water.",
+   "color": "#A8705A",
+   "summary": {
+    "explorer": "This little planet goes around its star in just three days.",
+    "student": "It weighs about a third as much as Earth. Three more small planets share the same star.",
+    "expert": "Its minimum mass is 0.30 Earth masses, found with the ESPRESSO spectrograph after an earlier claim of a different planet was refuted."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0229,
+    "semiMajorAxisKm": 3425791,
+    "eccentricity": 0.03,
+    "periodDays": 3.1542,
+    "speedKms": 78.98
+   },
+   "physical": {
+    "massEarth": 0.299
+   },
+   "discovery": {
+    "by": "Jonay González Hernández and colleagues",
+    "year": 2024
+   },
+   "related": [
+    "barnards-star",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 269.452,
+    "decDeg": 4.693,
+    "distanceLy": 5.96,
+    "constellation": "oph"
+   },
+   "spokenFacts": {
+    "distance": "Barnard b is about 5.96 light-years away.",
+    "year": "Barnard b takes about 3.15 Earth days to go around its star once.",
+    "discovery": "Barnard b was discovered in 2024 by Jonay González Hernández and colleagues.",
+    "mass": "Barnard b weighs about 30 percent as much as Earth."
+   }
+  },
+  {
+   "id": "trappist-1b",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1b",
+   "aliases": [
+    "trappist one b"
+   ],
+   "parent": "trappist-1",
+   "tagline": "The hot innermost sister",
+   "spoken": "TRAPPIST-1b is the innermost planet of its star. The Webb telescope found that it probably has little or no air.",
+   "color": "#A65A45",
+   "summary": {
+    "explorer": "This planet is close to its star and very hot.",
+    "student": "Its year lasts just one and a half days.",
+    "expert": "Webb measured a dayside temperature near 500 kelvin, consistent with bare rock, though some thin or hazy atmospheres are not fully excluded."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.01154,
+    "semiMajorAxisKm": 1726359,
+    "eccentricity": 0.00622,
+    "periodDays": 1.510826,
+    "speedKms": 83.1
+   },
+   "physical": {
+    "radiusEarth": 1.116,
+    "massEarth": 1.374,
+    "temperatureK": 398
+   },
+   "related": [
+    "trappist-1",
+    "james-webb"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1b is about 1.1 times as wide as Earth.",
+    "distance": "TRAPPIST-1b is about 40.7 light-years away.",
+    "year": "TRAPPIST-1b takes about 36.3 hours to go around its star once.",
+    "temperature": "TRAPPIST-1b is estimated to be about 120 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1b weighs about 1.4 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1b is estimated to be about 248 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1c",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1c",
+   "aliases": [
+    "trappist one c"
+   ],
+   "parent": "trappist-1",
+   "tagline": "A Venus-sized world",
+   "spoken": "TRAPPIST-1c is about the size of Venus, but it does not seem to have thick air like Venus.",
+   "color": "#B07A55",
+   "summary": {
+    "explorer": "This planet is about as big as Venus.",
+    "student": "Webb ruled out a thick carbon dioxide atmosphere. It may have thin air or none.",
+    "expert": "The 15-micron secondary eclipse implies about 380 kelvin on the dayside; whether any atmosphere remains is still contested."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0158,
+    "semiMajorAxisKm": 2363646,
+    "eccentricity": 0.00654,
+    "periodDays": 2.421937,
+    "speedKms": 70.97
+   },
+   "physical": {
+    "radiusEarth": 1.097,
+    "massEarth": 1.308,
+    "temperatureK": 340
+   },
+   "related": [
+    "trappist-1",
+    "venus"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1c is about 1.1 times as wide as Earth.",
+    "distance": "TRAPPIST-1c is about 40.7 light-years away.",
+    "year": "TRAPPIST-1c takes about 2.42 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1c is estimated to be about 67 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1c weighs about 1.3 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1c is estimated to be about 153 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1d",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1d",
+   "aliases": [
+    "trappist one d"
+   ],
+   "parent": "trappist-1",
+   "tagline": "The light sister on the warm edge",
+   "spoken": "TRAPPIST-1d is a small planet near the warm edge of its star's habitable zone.",
+   "color": "#B58B66",
+   "summary": {
+    "explorer": "This planet is smaller than Earth.",
+    "student": "It weighs about 40 percent as much as Earth. Webb has not found Earth-like air there.",
+    "expert": "A 2025 Webb transmission spectrum showed no sign of water, methane or carbon dioxide at Earth-like levels."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.02227,
+    "semiMajorAxisKm": 3331545,
+    "eccentricity": 0.00837,
+    "periodDays": 4.049219,
+    "speedKms": 59.83
+   },
+   "physical": {
+    "radiusEarth": 0.77,
+    "massEarth": 0.388,
+    "temperatureK": 286
+   },
+   "related": [
+    "trappist-1",
+    "habitable-zone"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1d is about 77 percent as wide as Earth.",
+    "distance": "TRAPPIST-1d is about 40.7 light-years away.",
+    "year": "TRAPPIST-1d takes about 4.05 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1d is estimated to be about 13 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1d weighs about 39 percent as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1d is estimated to be about 55 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1e",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1e",
+   "aliases": [
+    "trappist one e"
+   ],
+   "parent": "trappist-1",
+   "tagline": "One of the best places to look for water",
+   "spoken": "TRAPPIST-1e is a rocky planet almost the size of Earth, 40.7 light-years away. It could have liquid water if it has air.",
+   "color": "#6E8F9E",
+   "summary": {
+    "explorer": "This planet is almost the same size as Earth. Scientists are checking if it has air!",
+    "student": "It gets about two thirds of the sunlight Earth gets. Webb is still collecting data, and the results so far are unclear.",
+    "expert": "First Webb transits, published in 2025, disfavour a thick hydrogen or carbon dioxide atmosphere but allow both a nitrogen-rich one with some methane and no atmosphere at all."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.02925,
+    "semiMajorAxisKm": 4375738,
+    "eccentricity": 0.0051,
+    "periodDays": 6.101013,
+    "speedKms": 52.16
+   },
+   "physical": {
+    "radiusEarth": 0.92,
+    "massEarth": 0.692,
+    "temperatureK": 250
+   },
+   "related": [
+    "trappist-1",
+    "habitable-zone",
+    "james-webb",
+    "life-in-the-universe"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1e is about 92 percent as wide as Earth.",
+    "distance": "TRAPPIST-1e is about 40.7 light-years away.",
+    "year": "TRAPPIST-1e takes about 6.1 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1e is estimated to be about minus 23 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1e weighs about 69 percent as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1e is estimated to be about minus 9 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1f",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1f",
+   "aliases": [
+    "trappist one f"
+   ],
+   "parent": "trappist-1",
+   "tagline": "A cool, Earth-sized world",
+   "spoken": "TRAPPIST-1f is an Earth-sized planet in its star's habitable zone, probably on the cold side.",
+   "color": "#7F9BA8",
+   "summary": {
+    "explorer": "This planet is Earth's size, but colder.",
+    "student": "Its low density suggests that it may hold a lot of water or ice.",
+    "expert": "Its density is compatible with an Earth-like interior plus several percent water, or a smaller iron core."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.03849,
+    "semiMajorAxisKm": 5758022,
+    "eccentricity": 0.01007,
+    "periodDays": 9.20754,
+    "speedKms": 45.48
+   },
+   "physical": {
+    "radiusEarth": 1.045,
+    "massEarth": 1.039,
+    "temperatureK": 218
+   },
+   "related": [
+    "trappist-1",
+    "habitable-zone"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1f is about the same width as Earth.",
+    "distance": "TRAPPIST-1f is about 40.7 light-years away.",
+    "year": "TRAPPIST-1f takes about 9.21 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1f is estimated to be about minus 55 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1f weighs about the same as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1f is estimated to be about minus 67 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1g",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1g",
+   "aliases": [
+    "trappist one g"
+   ],
+   "parent": "trappist-1",
+   "tagline": "The biggest of the seven",
+   "spoken": "TRAPPIST-1g is the largest of the seven TRAPPIST-1 planets, a little wider than Earth.",
+   "color": "#8AA5B5",
+   "summary": {
+    "explorer": "This is the biggest of the seven sisters.",
+    "student": "It sits at the outer edge of the habitable zone and would need strong warming gases to keep water liquid.",
+    "expert": "Its 12.35-day period completes part of the longest known resonant chain of rocky planets."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.04683,
+    "semiMajorAxisKm": 7005668,
+    "eccentricity": 0.00208,
+    "periodDays": 12.352446,
+    "speedKms": 41.24
+   },
+   "physical": {
+    "radiusEarth": 1.129,
+    "massEarth": 1.321,
+    "temperatureK": 197
+   },
+   "related": [
+    "trappist-1"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1g is about 1.1 times as wide as Earth.",
+    "distance": "TRAPPIST-1g is about 40.7 light-years away.",
+    "year": "TRAPPIST-1g takes about 12.4 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1g is estimated to be about minus 76 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1g weighs about 1.3 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1g is estimated to be about minus 105 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "trappist-1h",
+   "kind": "exoplanet",
+   "name": "TRAPPIST-1h",
+   "aliases": [
+    "trappist one h"
+   ],
+   "parent": "trappist-1",
+   "tagline": "The frozen outer sister",
+   "spoken": "TRAPPIST-1h is the outermost and coldest of the seven TRAPPIST-1 planets.",
+   "color": "#A9BCC9",
+   "summary": {
+    "explorer": "This is the coldest of the seven sisters.",
+    "student": "Its period was predicted from the pattern of the other planets before it was measured.",
+    "expert": "The Laplace-type resonance prediction of 18.77 days was confirmed with K2 data in 2017."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.06189,
+    "semiMajorAxisKm": 9258612,
+    "eccentricity": 0.00567,
+    "periodDays": 18.772866,
+    "speedKms": 35.87
+   },
+   "physical": {
+    "radiusEarth": 0.775,
+    "massEarth": 0.326,
+    "temperatureK": 172
+   },
+   "related": [
+    "trappist-1"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 346.622,
+    "decDeg": -5.041,
+    "distanceLy": 40.66,
+    "constellation": "aqr"
+   },
+   "spokenFacts": {
+    "size": "TRAPPIST-1h is about 78 percent as wide as Earth.",
+    "distance": "TRAPPIST-1h is about 40.7 light-years away.",
+    "year": "TRAPPIST-1h takes about 18.8 Earth days to go around its star once.",
+    "temperature": "TRAPPIST-1h is estimated to be about minus 100 degrees Celsius, not counting any warming by its air.",
+    "mass": "TRAPPIST-1h weighs about 33 percent as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TRAPPIST-1h is estimated to be about minus 148 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "51-pegasi-b",
+   "kind": "exoplanet",
+   "name": "51 Pegasi b",
+   "aliases": [
+    "dimidium"
+   ],
+   "parent": "51-pegasi",
+   "tagline": "The planet that started it all",
+   "spoken": "51 Pegasi b was the first planet found around a Sun-like star, in 1995. It is a hot giant that circles its star every four days.",
+   "color": "#C98B5F",
+   "summary": {
+    "explorer": "This was the first planet ever found going around a star like our Sun!",
+    "student": "It is about half as heavy as Jupiter but far closer to its star than Mercury is to the Sun. Nobody expected that.",
+    "expert": "It founded the class of hot Jupiters and forced theorists to take planet migration seriously."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0527,
+    "semiMajorAxisKm": 7883808,
+    "eccentricity": 0.01,
+    "periodDays": 4.2308,
+    "speedKms": 135.5
+   },
+   "physical": {
+    "massEarth": 146,
+    "temperatureK": 1265
+   },
+   "discovery": {
+    "by": "Michel Mayor and Didier Queloz",
+    "year": 1995
+   },
+   "related": [
+    "51-pegasi",
+    "hot-jupiters",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "sky": {
+    "raDeg": 344.367,
+    "decDeg": 20.769,
+    "distanceLy": 50.6,
+    "constellation": "peg"
+   },
+   "spokenFacts": {
+    "distance": "51 Pegasi b is about 50.6 light-years away.",
+    "year": "51 Pegasi b takes about 4.23 Earth days to go around its star once.",
+    "temperature": "51 Pegasi b is estimated to be about 990 degrees Celsius, not counting any warming by its air.",
+    "discovery": "51 Pegasi b was discovered in 1995 by Michel Mayor and Didier Queloz.",
+    "mass": "51 Pegasi b weighs about 150 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "51 Pegasi b is estimated to be about 1,810 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "55-cancri-e",
+   "kind": "exoplanet",
+   "name": "55 Cancri e",
+   "aliases": [
+    "janssen",
+    "55 cancri e"
+   ],
+   "tagline": "The lava world",
+   "spoken": "55 Cancri e is a rocky planet so hot that its surface is probably an ocean of lava. A year there lasts less than 18 hours.",
+   "color": "#D9532C",
+   "summary": {
+    "explorer": "This planet might be covered in lava! It is always super hot.",
+    "student": "It is about twice as wide as Earth. In 2024, Webb found hints of an atmosphere, perhaps bubbling out of the lava.",
+    "expert": "Webb's thermal spectrum favours a secondary atmosphere rich in carbon dioxide or carbon monoxide, although its eclipse depth varies between visits."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.01544,
+    "semiMajorAxisKm": 2309791,
+    "eccentricity": 0.05,
+    "periodDays": 0.73654,
+    "speedKms": 228.1
+   },
+   "physical": {
+    "radiusEarth": 1.875,
+    "massEarth": 7.99,
+    "temperatureK": 1958
+   },
+   "sky": {
+    "raDeg": 133.149,
+    "decDeg": 28.331,
+    "distanceLy": 41.0,
+    "constellation": "cnc",
+    "hostMagnitude": 5.95
+   },
+   "discovery": {
+    "by": "Barbara McArthur and colleagues",
+    "year": 2004
+   },
+   "related": [
+    "james-webb",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "55 Cancri e is about 1.9 times as wide as Earth.",
+    "distance": "55 Cancri e is about 41 light-years away.",
+    "year": "55 Cancri e takes about 17.7 hours to go around its star once.",
+    "temperature": "55 Cancri e is estimated to be about 1,700 degrees Celsius, not counting any warming by its air.",
+    "discovery": "55 Cancri e was discovered in 2004 by Barbara McArthur and colleagues.",
+    "mass": "55 Cancri e weighs about 8 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "55 Cancri e is estimated to be about 3,090 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "gj-1214-b",
+   "kind": "exoplanet",
+   "name": "GJ 1214 b",
+   "aliases": [
+    "enaiposha",
+    "g j 1214 b"
+   ],
+   "tagline": "A steamy, hazy mini-Neptune",
+   "spoken": "GJ 1214 b is a planet bigger than Earth and smaller than Neptune, wrapped in thick haze.",
+   "color": "#8FA9C9",
+   "summary": {
+    "explorer": "This planet has very thick, cloudy air.",
+    "student": "No planet in our solar system is this size, yet such worlds are common around other stars.",
+    "expert": "Its flat transmission spectrum implies high-altitude aerosols; Webb data suggest a metal-rich atmosphere."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0149,
+    "semiMajorAxisKm": 2229008,
+    "eccentricity": 0.0,
+    "periodDays": 1.5804,
+    "speedKms": 102.6
+   },
+   "physical": {
+    "radiusEarth": 2.74,
+    "massEarth": 8.17,
+    "temperatureK": 596
+   },
+   "sky": {
+    "raDeg": 258.829,
+    "decDeg": 4.964,
+    "distanceLy": 47.8,
+    "constellation": "oph",
+    "hostMagnitude": 14.7
+   },
+   "discovery": {
+    "by": "David Charbonneau and colleagues",
+    "year": 2009
+   },
+   "related": [
+    "kinds-of-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "GJ 1214 b is about 2.7 times as wide as Earth.",
+    "distance": "GJ 1214 b is about 47.8 light-years away.",
+    "year": "GJ 1214 b takes about 37.9 hours to go around its star once.",
+    "temperature": "GJ 1214 b is estimated to be about 320 degrees Celsius, not counting any warming by its air.",
+    "discovery": "GJ 1214 b was discovered in 2009 by David Charbonneau and colleagues.",
+    "mass": "GJ 1214 b weighs about 8.2 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "GJ 1214 b is estimated to be about 608 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "lhs-1140-b",
+   "kind": "exoplanet",
+   "name": "LHS 1140 b",
+   "aliases": [
+    "l h s 1140 b"
+   ],
+   "tagline": "A possible water world",
+   "spoken": "LHS 1140 b is a planet in the habitable zone, 49 light-years away. It might be covered by water or ice.",
+   "color": "#5F8FB0",
+   "summary": {
+    "explorer": "This planet might have a giant ocean!",
+    "student": "It is about 1.7 times as wide as Earth, and lighter than a purely rocky planet should be.",
+    "expert": "Its density allows 9 to 19 percent water by mass. Webb data disfavour a hydrogen-rich mini-Neptune, and weakly hint at nitrogen."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0946,
+    "semiMajorAxisKm": 14151959,
+    "eccentricity": 0.04,
+    "periodDays": 24.737,
+    "speedKms": 41.6
+   },
+   "physical": {
+    "radiusEarth": 1.73,
+    "massEarth": 5.6,
+    "temperatureK": 226
+   },
+   "sky": {
+    "raDeg": 11.247,
+    "decDeg": -15.271,
+    "distanceLy": 48.8,
+    "constellation": "cet",
+    "hostMagnitude": 14.2
+   },
+   "discovery": {
+    "by": "Jason Dittmann and colleagues",
+    "year": 2017
+   },
+   "related": [
+    "habitable-zone",
+    "james-webb"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "LHS 1140 b is about 1.7 times as wide as Earth.",
+    "distance": "LHS 1140 b is about 48.8 light-years away.",
+    "year": "LHS 1140 b takes about 24.7 Earth days to go around its star once.",
+    "temperature": "LHS 1140 b is estimated to be about minus 47 degrees Celsius, not counting any warming by its air.",
+    "discovery": "LHS 1140 b was discovered in 2017 by Jason Dittmann and colleagues.",
+    "mass": "LHS 1140 b weighs about 5.6 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "LHS 1140 b is estimated to be about minus 53 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "k2-18-b",
+   "kind": "exoplanet",
+   "name": "K2-18 b",
+   "aliases": [
+    "k two eighteen b",
+    "k2-18b"
+   ],
+   "tagline": "The planet with a disputed hint of life",
+   "spoken": "K2-18 b is a planet about 124 light-years away. In 2025 one team reported a possible sign of life there, but most scientists are not convinced.",
+   "color": "#6FA0B8",
+   "summary": {
+    "explorer": "Some scientists saw a gas there that living things can make. Others say, not so fast! We need better clues.",
+    "student": "Webb found methane and carbon dioxide in its air. A claim of dimethyl sulfide, a gas that sea life makes on Earth, is weak and disputed.",
+    "expert": "The dimethyl sulfide claim had about three-sigma support, and independent reanalyses found no significant detection. Whether the planet is an ocean world or a gas-rich mini-Neptune is unresolved."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.159,
+    "semiMajorAxisKm": 23786061,
+    "eccentricity": 0.09,
+    "periodDays": 32.94,
+    "speedKms": 52.51
+   },
+   "physical": {
+    "radiusEarth": 2.61,
+    "massEarth": 8.63,
+    "temperatureK": 265
+   },
+   "sky": {
+    "raDeg": 172.56,
+    "decDeg": 7.588,
+    "distanceLy": 124.0,
+    "constellation": "leo",
+    "hostMagnitude": 13.5
+   },
+   "discovery": {
+    "by": "Kepler's K2 mission",
+    "year": 2015
+   },
+   "related": [
+    "life-in-the-universe",
+    "james-webb",
+    "habitable-zone"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "K2-18 b is about 2.6 times as wide as Earth.",
+    "distance": "K2-18 b is about 124 light-years away.",
+    "year": "K2-18 b takes about 32.9 Earth days to go around its star once.",
+    "temperature": "K2-18 b is estimated to be about minus 8 degrees Celsius, not counting any warming by its air.",
+    "discovery": "K2-18 b was discovered in 2015 by Kepler's K2 mission.",
+    "mass": "K2-18 b weighs about 8.6 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "K2-18 b is estimated to be about 18 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "toi-700-d",
+   "kind": "exoplanet",
+   "name": "TOI-700 d",
+   "aliases": [
+    "t o i 700 d"
+   ],
+   "tagline": "An Earth-sized world in the sweet spot",
+   "spoken": "TOI-700 d is an Earth-sized planet in its star's habitable zone, about 101 light-years away.",
+   "color": "#7A9C8C",
+   "summary": {
+    "explorer": "This planet is about as big as Earth and not too hot or too cold.",
+    "student": "It was the first Earth-sized habitable-zone planet found by NASA's TESS telescope.",
+    "expert": "It receives about 85 percent of Earth's insolation from an unusually quiet M2 dwarf, and is probably tidally locked."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.1633,
+    "semiMajorAxisKm": 24429332,
+    "eccentricity": 0.04,
+    "periodDays": 37.424,
+    "speedKms": 47.47
+   },
+   "physical": {
+    "radiusEarth": 1.07,
+    "massEarth": 2.4,
+    "temperatureK": 269
+   },
+   "sky": {
+    "raDeg": 97.097,
+    "decDeg": -65.579,
+    "distanceLy": 101.4,
+    "constellation": "dor",
+    "hostMagnitude": 13.1
+   },
+   "discovery": {
+    "by": "TESS",
+    "year": 2020
+   },
+   "related": [
+    "habitable-zone",
+    "tess"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "TOI-700 d is about the same width as Earth.",
+    "distance": "TOI-700 d is about 101 light-years away.",
+    "year": "TOI-700 d takes about 37.4 Earth days to go around its star once.",
+    "temperature": "TOI-700 d is estimated to be about minus 4 degrees Celsius, not counting any warming by its air.",
+    "discovery": "TOI-700 d was discovered in 2020 by the TESS telescope.",
+    "mass": "TOI-700 d weighs about 2.4 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TOI-700 d is estimated to be about 25 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kepler-10b",
+   "kind": "exoplanet",
+   "name": "Kepler-10b",
+   "aliases": [
+    "kepler ten b"
+   ],
+   "tagline": "Kepler's first rocky planet",
+   "spoken": "Kepler-10b was the first planet that the Kepler telescope showed to be rocky. It is scorching hot.",
+   "color": "#B5563A",
+   "summary": {
+    "explorer": "This is a rocky planet that is far too hot to visit.",
+    "student": "One year there lasts just 20 hours.",
+    "expert": "Its density is near 5.5 to 6 grams per cubic centimetre, consistent with an Earth-like composition."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.01685,
+    "semiMajorAxisKm": 2520724,
+    "eccentricity": 0.0,
+    "periodDays": 0.83749,
+    "speedKms": 218.9
+   },
+   "physical": {
+    "radiusEarth": 1.47,
+    "massEarth": 3.3,
+    "temperatureK": 2130
+   },
+   "sky": {
+    "raDeg": 285.679,
+    "decDeg": 50.241,
+    "distanceLy": 607.0,
+    "constellation": "dra",
+    "hostMagnitude": 11.0
+   },
+   "discovery": {
+    "by": "Kepler",
+    "year": 2011
+   },
+   "related": [
+    "kepler-telescope"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Kepler-10b is about 1.5 times as wide as Earth.",
+    "distance": "Kepler-10b is about 607 light-years away.",
+    "year": "Kepler-10b takes about 20.1 hours to go around its star once.",
+    "temperature": "Kepler-10b is estimated to be about 1,900 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Kepler-10b was discovered in 2011 by the Kepler telescope.",
+    "mass": "Kepler-10b weighs about 3.3 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Kepler-10b is estimated to be about 3,450 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kepler-16b",
+   "kind": "exoplanet",
+   "name": "Kepler-16b",
+   "aliases": [
+    "tatooine",
+    "kepler sixteen b"
+   ],
+   "tagline": "The planet with two suns",
+   "spoken": "Kepler-16b is a planet that orbits two stars, so it would have two sunsets, like Tatooine in Star Wars.",
+   "color": "#C2B08A",
+   "summary": {
+    "explorer": "If you stood near this planet, you would see two suns in the sky!",
+    "student": "It is a cold gas giant about the size of Saturn, so there is no ground to stand on.",
+    "expert": "It was the first unambiguous transiting circumbinary planet, with a 229-day orbit around a K and M dwarf pair."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.7048,
+    "semiMajorAxisKm": 105436579,
+    "eccentricity": 0.007,
+    "periodDays": 228.776,
+    "speedKms": 33.52
+   },
+   "physical": {
+    "radiusEarth": 8.45,
+    "massEarth": 106,
+    "temperatureK": 188
+   },
+   "sky": {
+    "raDeg": 289.076,
+    "decDeg": 51.757,
+    "distanceLy": 245.0,
+    "constellation": "cyg",
+    "hostMagnitude": 11.8
+   },
+   "discovery": {
+    "by": "Kepler",
+    "year": 2011
+   },
+   "related": [
+    "double-stars",
+    "kepler-telescope"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Kepler-16b is about 8.4 times as wide as Earth.",
+    "distance": "Kepler-16b is about 245 light-years away.",
+    "year": "Kepler-16b takes about 229 Earth days to go around its two stars once.",
+    "temperature": "Kepler-16b is estimated to be about minus 85 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Kepler-16b was discovered in 2011 by the Kepler telescope.",
+    "mass": "Kepler-16b weighs about 110 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Kepler-16b is estimated to be about minus 121 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kepler-22b",
+   "kind": "exoplanet",
+   "name": "Kepler-22b",
+   "aliases": [
+    "kepler twenty two b"
+   ],
+   "tagline": "The first Kepler planet in the habitable zone",
+   "spoken": "Kepler-22b was the first planet that Kepler confirmed in the habitable zone of a Sun-like star.",
+   "color": "#6D9FB3",
+   "summary": {
+    "explorer": "This planet is a bit more than twice as wide as Earth.",
+    "student": "Nobody knows whether it is rocky, watery or gassy.",
+    "expert": "At about 2.1 Earth radii it probably keeps a volatile envelope. Its mass is only an upper limit."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.812,
+    "semiMajorAxisKm": 121473471,
+    "eccentricity": 0.0,
+    "periodDays": 289.864,
+    "speedKms": 30.48
+   },
+   "physical": {
+    "radiusEarth": 2.1,
+    "temperatureK": 279
+   },
+   "sky": {
+    "raDeg": 289.218,
+    "decDeg": 47.884,
+    "distanceLy": 640.0,
+    "constellation": "cyg",
+    "hostMagnitude": 11.7
+   },
+   "discovery": {
+    "by": "Kepler",
+    "year": 2011
+   },
+   "related": [
+    "habitable-zone",
+    "kepler-telescope"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Kepler-22b is about 2.1 times as wide as Earth.",
+    "distance": "Kepler-22b is about 640 light-years away.",
+    "year": "Kepler-22b takes about 290 Earth days to go around its star once.",
+    "temperature": "Kepler-22b is estimated to be about 6 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Kepler-22b was discovered in 2011 by the Kepler telescope."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Kepler-22b is estimated to be about 43 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kepler-186f",
+   "kind": "exoplanet",
+   "name": "Kepler-186f",
+   "aliases": [
+    "kepler one eighty six f"
+   ],
+   "tagline": "The first Earth-sized planet in a habitable zone",
+   "spoken": "Kepler-186f was the first Earth-sized planet found in the habitable zone of another star.",
+   "color": "#A66B52",
+   "summary": {
+    "explorer": "This planet is about as big as Earth, and its sun is red.",
+    "student": "Its red star would make noon there look like the light just before sunset on Earth.",
+    "expert": "It gets about 30 percent of Earth's insolation, near the outer edge of the habitable zone. Its mass is unknown."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.432,
+    "semiMajorAxisKm": 64626280,
+    "eccentricity": 0.04,
+    "periodDays": 129.944,
+    "speedKms": 36.17
+   },
+   "physical": {
+    "radiusEarth": 1.17,
+    "temperatureK": 188
+   },
+   "sky": {
+    "raDeg": 298.653,
+    "decDeg": 43.955,
+    "distanceLy": 580.0,
+    "constellation": "cyg",
+    "hostMagnitude": 15.3
+   },
+   "discovery": {
+    "by": "Kepler; Elisa Quintana and colleagues",
+    "year": 2014
+   },
+   "related": [
+    "habitable-zone",
+    "kepler-telescope",
+    "red-dwarfs"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Kepler-186f is about 1.2 times as wide as Earth.",
+    "distance": "Kepler-186f is about 580 light-years away.",
+    "year": "Kepler-186f takes about 130 Earth days to go around its star once.",
+    "temperature": "Kepler-186f is estimated to be about minus 85 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Kepler-186f was discovered in 2014 by the Kepler telescope."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Kepler-186f is estimated to be about minus 121 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kepler-452b",
+   "kind": "exoplanet",
+   "name": "Kepler-452b",
+   "aliases": [
+    "kepler four fifty two b"
+   ],
+   "tagline": "Earth's bigger, older cousin",
+   "spoken": "Kepler-452b is a planet with a 385-day year around a star much like the Sun. It is sometimes called Earth's cousin.",
+   "color": "#7E9D7A",
+   "summary": {
+    "explorer": "A year on this planet is almost as long as ours!",
+    "student": "It is about 1.6 times as wide as Earth, so it may not be rocky.",
+    "expert": "Only a few shallow transits were seen, and later statistical work has questioned whether the signal is real."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 1.046,
+    "semiMajorAxisKm": 156479373,
+    "eccentricity": 0.0,
+    "periodDays": 384.843,
+    "speedKms": 29.57
+   },
+   "physical": {
+    "radiusEarth": 1.63,
+    "temperatureK": 265
+   },
+   "sky": {
+    "raDeg": 296.004,
+    "decDeg": 44.278,
+    "distanceLy": 1800.0,
+    "constellation": "cyg",
+    "hostMagnitude": 13.4
+   },
+   "discovery": {
+    "by": "Kepler; Jon Jenkins and colleagues",
+    "year": 2015
+   },
+   "related": [
+    "habitable-zone",
+    "kepler-telescope"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Kepler-452b is about 1.6 times as wide as Earth.",
+    "distance": "Kepler-452b is about 1,800 light-years away.",
+    "year": "Kepler-452b takes about 385 Earth days to go around its star once.",
+    "temperature": "Kepler-452b is estimated to be about minus 8 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Kepler-452b was discovered in 2015 by the Kepler telescope."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Kepler-452b is estimated to be about 18 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "hd-189733-b",
+   "kind": "exoplanet",
+   "name": "HD 189733 b",
+   "aliases": [
+    "h d 189733 b"
+   ],
+   "tagline": "The deep blue world of glass rain",
+   "spoken": "HD 189733 b is a deep blue gas giant with fierce winds. Its clouds may hold tiny grains of glass.",
+   "color": "#2F5FC4",
+   "summary": {
+    "explorer": "This planet looks blue like Earth, but it might rain glass, sideways!",
+    "student": "Winds there may blow at about 2 kilometres per second, or 7,000 kilometres an hour. Its blue comes from haze, not oceans.",
+    "expert": "It is among the best-studied hot Jupiters. Webb detected hydrogen sulfide in 2024 and quartz clouds are supported by its spectrum."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0313,
+    "semiMajorAxisKm": 4682413,
+    "eccentricity": 0.0,
+    "periodDays": 2.21858,
+    "speedKms": 153.5
+   },
+   "physical": {
+    "radiusEarth": 12.8,
+    "massEarth": 359,
+    "temperatureK": 1200
+   },
+   "sky": {
+    "raDeg": 300.182,
+    "decDeg": 22.711,
+    "distanceLy": 64.5,
+    "constellation": "vul",
+    "hostMagnitude": 7.65
+   },
+   "discovery": {
+    "by": "François Bouchy and colleagues",
+    "year": 2005
+   },
+   "related": [
+    "hot-jupiters",
+    "james-webb"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "HD 189733 b is about 13 times as wide as Earth.",
+    "distance": "HD 189733 b is about 64.5 light-years away.",
+    "year": "HD 189733 b takes about 2.22 Earth days to go around its star once.",
+    "temperature": "HD 189733 b is estimated to be about 930 degrees Celsius, not counting any warming by its air.",
+    "discovery": "HD 189733 b was discovered in 2005 by François Bouchy and colleagues.",
+    "mass": "HD 189733 b weighs about 360 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "HD 189733 b is estimated to be about 1,710 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "hd-209458-b",
+   "kind": "exoplanet",
+   "name": "HD 209458 b",
+   "aliases": [
+    "osiris",
+    "h d 209458 b"
+   ],
+   "tagline": "The first planet seen crossing its star",
+   "spoken": "HD 209458 b was the first planet seen passing in front of its star, and the first found to have an atmosphere.",
+   "color": "#C2875E",
+   "summary": {
+    "explorer": "Astronomers saw this planet's shadow cross its star!",
+    "student": "Its atmosphere is boiling away into space, leaving a trail like a comet.",
+    "expert": "Hubble detected sodium in 2002 and escaping hydrogen in 2003, opening the study of exoplanet atmospheres."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0475,
+    "semiMajorAxisKm": 7105899,
+    "eccentricity": 0.0,
+    "periodDays": 3.52475,
+    "speedKms": 146.6
+   },
+   "physical": {
+    "radiusEarth": 15.2,
+    "massEarth": 219,
+    "temperatureK": 1450
+   },
+   "sky": {
+    "raDeg": 330.795,
+    "decDeg": 18.884,
+    "distanceLy": 157.0,
+    "constellation": "peg",
+    "hostMagnitude": 7.65
+   },
+   "discovery": {
+    "by": "David Charbonneau, Greg Henry and colleagues",
+    "year": 1999
+   },
+   "related": [
+    "hot-jupiters",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "HD 209458 b is about 15 times as wide as Earth.",
+    "distance": "HD 209458 b is about 157 light-years away.",
+    "year": "HD 209458 b takes about 3.52 Earth days to go around its star once.",
+    "temperature": "HD 209458 b is estimated to be about 1,200 degrees Celsius, not counting any warming by its air.",
+    "discovery": "HD 209458 b was discovered in 1999 by David Charbonneau, Greg Henry and colleagues.",
+    "mass": "HD 209458 b weighs about 220 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "HD 209458 b is estimated to be about 2,190 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "wasp-12b",
+   "kind": "exoplanet",
+   "name": "WASP-12b",
+   "aliases": [
+    "wasp twelve b"
+   ],
+   "tagline": "The planet being eaten by its star",
+   "spoken": "WASP-12b is a giant planet so close to its star that it is being pulled into an egg shape and slowly destroyed.",
+   "color": "#3B2A2A",
+   "summary": {
+    "explorer": "This planet's star is slowly gobbling it up!",
+    "student": "It is as dark as fresh asphalt. It has only about three million years left.",
+    "expert": "Its period shortens by about 29 milliseconds a year, direct evidence of tidal orbital decay."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0234,
+    "semiMajorAxisKm": 3500590,
+    "eccentricity": 0.0,
+    "periodDays": 1.09142,
+    "speedKms": 233.2
+   },
+   "physical": {
+    "radiusEarth": 21,
+    "massEarth": 467,
+    "temperatureK": 2590
+   },
+   "sky": {
+    "raDeg": 97.637,
+    "decDeg": 29.672,
+    "distanceLy": 1400.0,
+    "constellation": "aur",
+    "hostMagnitude": 11.6
+   },
+   "discovery": {
+    "by": "SuperWASP",
+    "year": 2008
+   },
+   "related": [
+    "hot-jupiters"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "WASP-12b is about 21 times as wide as Earth.",
+    "distance": "WASP-12b is about 1,400 light-years away.",
+    "year": "WASP-12b takes about 26.2 hours to go around its star once.",
+    "temperature": "WASP-12b is estimated to be about 2,300 degrees Celsius, not counting any warming by its air.",
+    "discovery": "WASP-12b was discovered in 2008 by the SuperWASP survey.",
+    "mass": "WASP-12b weighs about 470 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "WASP-12b is estimated to be about 4,170 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "wasp-39b",
+   "kind": "exoplanet",
+   "name": "WASP-39b",
+   "aliases": [
+    "bocaprins",
+    "wasp thirty nine b"
+   ],
+   "tagline": "Webb's first clear air sample",
+   "spoken": "WASP-39b is a puffy gas giant. In 2022, the Webb telescope found carbon dioxide there, the first clear detection on any exoplanet.",
+   "color": "#B99A7C",
+   "summary": {
+    "explorer": "This planet is as big as Jupiter but light and puffy.",
+    "student": "Webb also found sulfur dioxide, made when starlight changes other gases, much as sunlight makes ozone on Earth.",
+    "expert": "The sulfur dioxide feature at 4.05 microns was the first evidence of photochemistry in an exoplanet atmosphere."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0486,
+    "semiMajorAxisKm": 7270457,
+    "eccentricity": 0.0,
+    "periodDays": 4.05528,
+    "speedKms": 130.4
+   },
+   "physical": {
+    "radiusEarth": 14.3,
+    "massEarth": 89,
+    "temperatureK": 1170
+   },
+   "sky": {
+    "raDeg": 217.327,
+    "decDeg": -3.444,
+    "distanceLy": 700.0,
+    "constellation": "vir",
+    "hostMagnitude": 12.1
+   },
+   "discovery": {
+    "by": "SuperWASP",
+    "year": 2011
+   },
+   "related": [
+    "james-webb",
+    "hot-jupiters"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "WASP-39b is about 14 times as wide as Earth.",
+    "distance": "WASP-39b is about 700 light-years away.",
+    "year": "WASP-39b takes about 4.06 Earth days to go around its star once.",
+    "temperature": "WASP-39b is estimated to be about 900 degrees Celsius, not counting any warming by its air.",
+    "discovery": "WASP-39b was discovered in 2011 by the SuperWASP survey.",
+    "mass": "WASP-39b weighs about 89 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "WASP-39b is estimated to be about 1,650 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "wasp-121b",
+   "kind": "exoplanet",
+   "name": "WASP-121b",
+   "aliases": [
+    "tylos",
+    "wasp one twenty one b"
+   ],
+   "tagline": "Where metal turns to clouds",
+   "spoken": "WASP-121b is an ultra-hot giant where metals such as iron turn to gas on the day side.",
+   "color": "#D4662F",
+   "summary": {
+    "explorer": "It is so hot there that metal floats in the air!",
+    "student": "On its cooler night side, metals may form clouds and rubies and sapphires might rain down.",
+    "expert": "In 2025, ESO's Very Large Telescope mapped its atmosphere in three dimensions, showing a jet stream and separate layers of flow."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.026,
+    "semiMajorAxisKm": 3889545,
+    "eccentricity": 0.0,
+    "periodDays": 1.27493,
+    "speedKms": 221.9
+   },
+   "physical": {
+    "radiusEarth": 19.4,
+    "massEarth": 368,
+    "temperatureK": 2360
+   },
+   "sky": {
+    "raDeg": 107.6,
+    "decDeg": -39.097,
+    "distanceLy": 860.0,
+    "constellation": "pup",
+    "hostMagnitude": 10.5
+   },
+   "discovery": {
+    "by": "SuperWASP",
+    "year": 2015
+   },
+   "related": [
+    "hot-jupiters"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "WASP-121b is about 19 times as wide as Earth.",
+    "distance": "WASP-121b is about 860 light-years away.",
+    "year": "WASP-121b takes about 30.6 hours to go around its star once.",
+    "temperature": "WASP-121b is estimated to be about 2,100 degrees Celsius, not counting any warming by its air.",
+    "discovery": "WASP-121b was discovered in 2015 by the SuperWASP survey.",
+    "mass": "WASP-121b weighs about 370 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "WASP-121b is estimated to be about 3,810 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "kelt-9b",
+   "kind": "exoplanet",
+   "name": "KELT-9b",
+   "aliases": [
+    "kelt nine b"
+   ],
+   "tagline": "Hotter than most stars",
+   "spoken": "KELT-9b is one of the hottest planets known. Its day side is about 4,300 degrees Celsius, hotter than many stars.",
+   "color": "#FFB46B",
+   "summary": {
+    "explorer": "This planet is hotter than lots of stars!",
+    "student": "Molecules are torn apart on its day side. Its star is so hot that the planet's air is being blown away.",
+    "expert": "Neutral and ionised iron and titanium were detected in its atmosphere in 2018."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0346,
+    "semiMajorAxisKm": 5176086,
+    "eccentricity": 0.0,
+    "periodDays": 1.48112,
+    "speedKms": 254.1
+   },
+   "physical": {
+    "radiusEarth": 21.2,
+    "massEarth": 915,
+    "temperatureK": 4050
+   },
+   "sky": {
+    "raDeg": 307.86,
+    "decDeg": 39.939,
+    "distanceLy": 670.0,
+    "constellation": "cyg",
+    "hostMagnitude": 7.56
+   },
+   "discovery": {
+    "by": "KELT survey",
+    "year": 2017
+   },
+   "related": [
+    "hot-jupiters"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "KELT-9b is about 21 times as wide as Earth.",
+    "distance": "KELT-9b is about 670 light-years away.",
+    "year": "KELT-9b takes about 35.5 hours to go around its star once.",
+    "temperature": "KELT-9b is estimated to be about 3,800 degrees Celsius, not counting any warming by its air.",
+    "discovery": "KELT-9b was discovered in 2017 by the KELT survey.",
+    "mass": "KELT-9b weighs about 920 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "KELT-9b is estimated to be about 6,870 degrees Fahrenheit, not counting any warming by its air."
+   },
+   "spokenImperial": "KELT-9b is one of the hottest planets known. Its day side is about 7,770 degrees Fahrenheit, hotter than many stars."
+  },
+  {
+   "id": "tres-2b",
+   "kind": "exoplanet",
+   "name": "TrES-2b",
+   "aliases": [
+    "tress two b",
+    "kepler-1b"
+   ],
+   "tagline": "The darkest planet known",
+   "spoken": "TrES-2b is the darkest planet known. It reflects less than one percent of the light that hits it.",
+   "color": "#15110F",
+   "summary": {
+    "explorer": "This planet is blacker than coal!",
+    "student": "It is so hot that it glows a faint, dull red.",
+    "expert": "Its geometric albedo is under 1 percent in Kepler data, probably because of sodium, potassium and other absorbers without bright clouds."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.0357,
+    "semiMajorAxisKm": 5340644,
+    "eccentricity": 0.0,
+    "periodDays": 2.47061,
+    "speedKms": 157.2
+   },
+   "physical": {
+    "radiusEarth": 13.7,
+    "massEarth": 381,
+    "temperatureK": 1470
+   },
+   "sky": {
+    "raDeg": 286.809,
+    "decDeg": 49.316,
+    "distanceLy": 700.0,
+    "constellation": "dra",
+    "hostMagnitude": 11.3
+   },
+   "discovery": {
+    "by": "TrES survey",
+    "year": 2006
+   },
+   "related": [
+    "hot-jupiters"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "TrES-2b is about 14 times as wide as Earth.",
+    "distance": "TrES-2b is about 700 light-years away.",
+    "year": "TrES-2b takes about 2.47 Earth days to go around its star once.",
+    "temperature": "TrES-2b is estimated to be about 1,200 degrees Celsius, not counting any warming by its air.",
+    "discovery": "TrES-2b was discovered in 2006 by the TrES survey.",
+    "mass": "TrES-2b weighs about 380 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "TrES-2b is estimated to be about 2,190 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "beta-pictoris-b",
+   "kind": "exoplanet",
+   "name": "Beta Pictoris b",
+   "aliases": [
+    "beta pic b"
+   ],
+   "tagline": "A young giant we can photograph",
+   "spoken": "Beta Pictoris b is a young giant planet that astronomers have photographed directly. It orbits inside a disc of dust.",
+   "color": "#D08A55",
+   "summary": {
+    "explorer": "We have real pictures of this planet, and it is still glowing from being born!",
+    "student": "It is only about 20 million years old. It spins so fast that its day lasts about 8 hours.",
+    "expert": "Its spin of about 25 kilometres per second was the first measured for an exoplanet, in 2014."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 10.0,
+    "semiMajorAxisKm": 1495978707,
+    "eccentricity": 0.1,
+    "periodDays": 8600.0,
+    "speedKms": 12.65
+   },
+   "physical": {
+    "radiusEarth": 16.4,
+    "massEarth": 3800,
+    "temperatureK": 1720
+   },
+   "sky": {
+    "raDeg": 86.821,
+    "decDeg": -51.066,
+    "distanceLy": 63.4,
+    "constellation": "pic",
+    "hostMagnitude": 3.86
+   },
+   "discovery": {
+    "by": "Anne-Marie Lagrange and colleagues",
+    "year": 2008
+   },
+   "related": [
+    "finding-exoplanets",
+    "birth-of-the-solar-system"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Beta Pictoris b is about 16 times as wide as Earth.",
+    "distance": "Beta Pictoris b is about 63.4 light-years away.",
+    "year": "Beta Pictoris b takes about 23.5 Earth years to go around its star once.",
+    "temperature": "Beta Pictoris b is estimated to be about 1,400 degrees Celsius, not counting any warming by its air.",
+    "discovery": "Beta Pictoris b was discovered in 2008 by Anne-Marie Lagrange and colleagues.",
+    "mass": "Beta Pictoris b weighs about 3,800 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "Beta Pictoris b is estimated to be about 2,550 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "hr-8799-e",
+   "kind": "exoplanet",
+   "name": "HR 8799 e",
+   "aliases": [
+    "h r 8799 e"
+   ],
+   "tagline": "One of four planets caught on camera",
+   "spoken": "HR 8799 e is one of four giant planets that have been photographed orbiting the same star.",
+   "color": "#C4714B",
+   "summary": {
+    "explorer": "Astronomers made a movie of these planets going around their star!",
+    "student": "The star is about 133 light-years away, and all four planets are heavier than Jupiter.",
+    "expert": "In 2019 the GRAVITY instrument used optical interferometry on it, a first for an exoplanet. Webb has since detected carbon dioxide in the system."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 16.4,
+    "semiMajorAxisKm": 2453405079,
+    "eccentricity": 0.15,
+    "periodDays": 18000.0,
+    "speedKms": 9.912
+   },
+   "physical": {
+    "radiusEarth": 13,
+    "massEarth": 3000,
+    "temperatureK": 1150
+   },
+   "sky": {
+    "raDeg": 346.87,
+    "decDeg": 21.134,
+    "distanceLy": 133.0,
+    "constellation": "peg",
+    "hostMagnitude": 5.95
+   },
+   "discovery": {
+    "by": "Christian Marois and colleagues",
+    "year": 2010
+   },
+   "related": [
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "HR 8799 e is about 13 times as wide as Earth.",
+    "distance": "HR 8799 e is about 133 light-years away.",
+    "year": "HR 8799 e takes about 49.3 Earth years to go around its star once.",
+    "temperature": "HR 8799 e is estimated to be about 880 degrees Celsius, not counting any warming by its air.",
+    "discovery": "HR 8799 e was discovered in 2010 by Christian Marois and colleagues.",
+    "mass": "HR 8799 e weighs about 3,000 times as much as Earth."
+   },
+   "spokenFactsImperial": {
+    "temperature": "HR 8799 e is estimated to be about 1,620 degrees Fahrenheit, not counting any warming by its air."
+   }
+  },
+  {
+   "id": "psr-b1257-12-c",
+   "kind": "exoplanet",
+   "name": "PSR B1257+12 c",
+   "aliases": [
+    "poltergeist",
+    "pulsar planet"
+   ],
+   "tagline": "One of the first exoplanets ever confirmed",
+   "spoken": "This planet orbits a dead star called a pulsar. It was one of the first two planets confirmed beyond our solar system, in 1992.",
+   "color": "#7E8CA8",
+   "summary": {
+    "explorer": "This planet goes around a dead, spinning star.",
+    "student": "The pulsar's beams would make it a deadly place. It is about four times as heavy as Earth.",
+    "expert": "Aleksander Wolszczan and Dale Frail found it from millisecond pulsar timing. The planets probably formed after the supernova."
+   },
+   "orbit": {
+    "frame": "sky",
+    "semiMajorAxisAu": 0.36,
+    "semiMajorAxisKm": 53855233,
+    "eccentricity": 0.0186,
+    "periodDays": 66.5419,
+    "speedKms": 58.86
+   },
+   "physical": {
+    "massEarth": 4.3
+   },
+   "sky": {
+    "raDeg": 195.015,
+    "decDeg": 12.682,
+    "distanceLy": 2300.0,
+    "constellation": "vir"
+   },
+   "discovery": {
+    "by": "Aleksander Wolszczan and Dale Frail",
+    "year": 1992
+   },
+   "related": [
+    "neutron-stars",
+    "finding-exoplanets"
+   ],
+   "sources": [
+    "nasa-exoplanet-archive",
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "PSR B1257+12 c is about 2,300 light-years away.",
+    "year": "PSR B1257+12 c takes about 66.5 Earth days to go around its pulsar once.",
+    "discovery": "PSR B1257+12 c was discovered in 1992 by Aleksander Wolszczan and Dale Frail.",
+    "mass": "PSR B1257+12 c weighs about 4.3 times as much as Earth."
+   }
+  },
+  {
+   "id": "orion-nebula",
+   "kind": "nebula",
+   "name": "Orion Nebula",
+   "aliases": [
+    "m42",
+    "great orion nebula",
+    "messier 42"
+   ],
+   "tagline": "The nearest big star nursery",
+   "spoken": "The Orion Nebula is a giant cloud where new stars are being born, about 1,340 light-years away. You can see it as a fuzzy patch in Orion's sword.",
+   "color": "#D77FA8",
+   "summary": {
+    "explorer": "This is a nursery where baby stars are born! You can see it as a fuzzy spot in Orion.",
+    "student": "It is about 24 light-years wide. Hot young stars called the Trapezium make its gas glow.",
+    "expert": "It is an H II region ionised mainly by Theta-1 Orionis C, holding about 2,000 stars. Webb reported dozens of free-floating Jupiter-mass pairs there in 2023."
+   },
+   "physical": {
+    "diameterLy": 24
+   },
+   "sky": {
+    "raDeg": 83.822,
+    "decDeg": -5.391,
+    "distanceLy": 1344.0,
+    "magnitude": 4.0,
+    "constellation": "ori"
+   },
+   "related": [
+    "birth-of-stars",
+    "betelgeuse",
+    "rigel",
+    "horsehead-nebula"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Orion Nebula is about 24 light-years across.",
+    "distance": "The Orion Nebula is about 1,300 light-years away."
+   }
+  },
+  {
+   "id": "crab-nebula",
+   "kind": "nebula",
+   "name": "Crab Nebula",
+   "aliases": [
+    "m1",
+    "messier 1"
+   ],
+   "tagline": "Wreckage of a star seen exploding in 1054",
+   "spoken": "The Crab Nebula is the remains of a star that people saw explode in the year 1054. It is about 6,500 light-years away.",
+   "color": "#E08A5A",
+   "summary": {
+    "explorer": "A star blew up, and this glowing cloud is what is left!",
+    "student": "Chinese astronomers recorded a new star so bright that it could be seen in daytime for 23 days. The cloud is still spreading.",
+    "expert": "The remnant expands at about 1,500 kilometres per second and is powered by the Crab Pulsar. It has long been a standard reference in X-ray astronomy."
+   },
+   "physical": {
+    "diameterLy": 11
+   },
+   "sky": {
+    "raDeg": 83.633,
+    "decDeg": 22.015,
+    "distanceLy": 6500.0,
+    "magnitude": 8.4,
+    "constellation": "tau"
+   },
+   "related": [
+    "crab-pulsar",
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Crab Nebula is about 11 light-years across.",
+    "distance": "The Crab Nebula is about 6,500 light-years away."
+   }
+  },
+  {
+   "id": "ring-nebula",
+   "kind": "nebula",
+   "name": "Ring Nebula",
+   "aliases": [
+    "m57",
+    "messier 57"
+   ],
+   "tagline": "A glowing ring around a dying star",
+   "spoken": "The Ring Nebula is a shell of gas puffed out by a dying star, about 2,600 light-years away in Lyra.",
+   "color": "#6FC7B8",
+   "summary": {
+    "explorer": "It looks like a glowing doughnut in space!",
+    "student": "The star at the centre was once like the Sun. Its outer layers drifted off and now glow.",
+    "expert": "Webb images show about 20,000 dense clumps of molecular hydrogen and faint concentric arcs that hint at a companion star."
+   },
+   "physical": {
+    "diameterLy": 1.3
+   },
+   "sky": {
+    "raDeg": 283.396,
+    "decDeg": 33.029,
+    "distanceLy": 2570.0,
+    "magnitude": 8.8,
+    "constellation": "lyr"
+   },
+   "related": [
+    "life-cycle-of-stars",
+    "white-dwarfs",
+    "vega"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Ring Nebula is about 1.3 light-years across.",
+    "distance": "The Ring Nebula is about 2,600 light-years away."
+   }
+  },
+  {
+   "id": "eagle-nebula",
+   "kind": "nebula",
+   "name": "Eagle Nebula",
+   "aliases": [
+    "m16",
+    "pillars of creation",
+    "messier 16"
+   ],
+   "tagline": "Home of the Pillars of Creation",
+   "spoken": "The Eagle Nebula is a star-forming cloud famous for the Pillars of Creation, towers of gas and dust several light-years tall.",
+   "color": "#B98B5E",
+   "summary": {
+    "explorer": "These tall towers of dust are where new stars hide!",
+    "student": "The pillars are about 4 to 5 light-years long and roughly 6,500 light-years away. Light from hot stars is slowly wearing them away.",
+    "expert": "The pillars are photoevaporating under radiation from the cluster NGC 6611. Webb's infrared view in 2022 revealed many embedded protostars."
+   },
+   "physical": {
+    "diameterLy": 70
+   },
+   "sky": {
+    "raDeg": 274.7,
+    "decDeg": -13.807,
+    "distanceLy": 6500.0,
+    "magnitude": 6.0,
+    "constellation": "ser"
+   },
+   "related": [
+    "birth-of-stars",
+    "hubble",
+    "james-webb"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Eagle Nebula is about 70 light-years across.",
+    "distance": "The Eagle Nebula is about 6,500 light-years away."
+   }
+  },
+  {
+   "id": "horsehead-nebula",
+   "kind": "nebula",
+   "name": "Horsehead Nebula",
+   "aliases": [
+    "barnard 33"
+   ],
+   "tagline": "A dark cloud shaped like a horse",
+   "spoken": "The Horsehead Nebula is a dark cloud of dust in Orion, shaped like a horse's head, about 1,300 light-years away.",
+   "color": "#8C3E4A",
+   "summary": {
+    "explorer": "This cloud looks just like a horse's head!",
+    "student": "The dust blocks the red glow of the gas behind it. It will wear away in about five million years.",
+    "expert": "It is a dense photodissociation region on the edge of the Orion B cloud, lit by Sigma Orionis."
+   },
+   "physical": {
+    "diameterLy": 3.5
+   },
+   "sky": {
+    "raDeg": 85.246,
+    "decDeg": -2.458,
+    "distanceLy": 1300.0,
+    "magnitude": 6.8,
+    "constellation": "ori"
+   },
+   "related": [
+    "orion-nebula",
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Horsehead Nebula is about 3.5 light-years across.",
+    "distance": "The Horsehead Nebula is about 1,300 light-years away."
+   }
+  },
+  {
+   "id": "carina-nebula",
+   "kind": "nebula",
+   "name": "Carina Nebula",
+   "aliases": [
+    "ngc 3372",
+    "cosmic cliffs"
+   ],
+   "tagline": "A stormy factory of giant stars",
+   "spoken": "The Carina Nebula is a huge star-forming cloud in the southern sky, about 7,500 light-years away. It holds some of the most massive stars known.",
+   "color": "#D4785C",
+   "summary": {
+    "explorer": "This is a giant, colourful cloud where big stars are born.",
+    "student": "It is brighter and bigger than the Orion Nebula. One of Webb's first pictures showed its Cosmic Cliffs.",
+    "expert": "It hosts Eta Carinae, more than 60 O-type stars and the clusters Trumpler 14 and 16."
+   },
+   "physical": {
+    "diameterLy": 300
+   },
+   "sky": {
+    "raDeg": 161.265,
+    "decDeg": -59.867,
+    "distanceLy": 7500.0,
+    "magnitude": 1.0,
+    "constellation": "car"
+   },
+   "related": [
+    "eta-carinae",
+    "birth-of-stars",
+    "james-webb"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Carina Nebula is about 300 light-years across.",
+    "distance": "The Carina Nebula is about 7,500 light-years away."
+   }
+  },
+  {
+   "id": "helix-nebula",
+   "kind": "nebula",
+   "name": "Helix Nebula",
+   "aliases": [
+    "ngc 7293",
+    "eye of god"
+   ],
+   "tagline": "The eye in the sky",
+   "spoken": "The Helix Nebula is one of the nearest shells of gas from a dying star, about 650 light-years away. It looks like a giant eye.",
+   "color": "#5FB4C9",
+   "summary": {
+    "explorer": "It looks like a giant eye looking at us!",
+    "student": "The Helix shows what our Sun may look like in about five billion years.",
+    "expert": "Thousands of cometary knots, each larger than the solar system, line the inner rim."
+   },
+   "physical": {
+    "diameterLy": 5.7
+   },
+   "sky": {
+    "raDeg": 337.411,
+    "decDeg": -20.837,
+    "distanceLy": 650.0,
+    "magnitude": 7.6,
+    "constellation": "aqr"
+   },
+   "related": [
+    "life-cycle-of-stars",
+    "white-dwarfs"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Helix Nebula is about 5.7 light-years across.",
+    "distance": "The Helix Nebula is about 650 light-years away."
+   }
+  },
+  {
+   "id": "cats-eye-nebula",
+   "kind": "nebula",
+   "name": "Cat's Eye Nebula",
+   "aliases": [
+    "ngc 6543",
+    "cat's eye"
+   ],
+   "tagline": "Rings within rings",
+   "spoken": "The Cat's Eye Nebula is a dying star's gas cloud, with beautiful layers like the rings of an onion.",
+   "color": "#67C8A0",
+   "summary": {
+    "explorer": "This cloud looks like a cat's shiny eye.",
+    "student": "The star threw off a shell about every 1,500 years, leaving at least eleven rings.",
+    "expert": "In 1864 William Huggins used it to show that such nebulae are glowing gas, by finding emission lines in its spectrum."
+   },
+   "physical": {
+    "diameterLy": 0.4
+   },
+   "sky": {
+    "raDeg": 269.639,
+    "decDeg": 66.633,
+    "distanceLy": 3300.0,
+    "magnitude": 8.1,
+    "constellation": "dra"
+   },
+   "related": [
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Cat's Eye Nebula is about 0.4 light-years across.",
+    "distance": "The Cat's Eye Nebula is about 3,300 light-years away."
+   }
+  },
+  {
+   "id": "tarantula-nebula",
+   "kind": "nebula",
+   "name": "Tarantula Nebula",
+   "aliases": [
+    "30 doradus"
+   ],
+   "tagline": "The wildest star factory nearby",
+   "spoken": "The Tarantula Nebula is the most active star-forming region in our group of galaxies. It lies in the Large Magellanic Cloud.",
+   "color": "#E07F6C",
+   "summary": {
+    "explorer": "This cloud has legs of gas like a big spider!",
+    "student": "If it were as close as the Orion Nebula, it would be bright enough to cast shadows on Earth.",
+    "expert": "Its core cluster R136 holds several stars over 100 solar masses. Supernova 1987A exploded near its edge."
+   },
+   "physical": {
+    "diameterLy": 1000
+   },
+   "sky": {
+    "raDeg": 84.676,
+    "decDeg": -69.101,
+    "distanceLy": 163000.0,
+    "magnitude": 8.0,
+    "constellation": "dor"
+   },
+   "related": [
+    "r136a1",
+    "large-magellanic-cloud",
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Tarantula Nebula is about 1,000 light-years across.",
+    "distance": "The Tarantula Nebula is about 160,000 light-years away."
+   }
+  },
+  {
+   "id": "lagoon-nebula",
+   "kind": "nebula",
+   "name": "Lagoon Nebula",
+   "aliases": [
+    "m8",
+    "messier 8"
+   ],
+   "tagline": "A bright cloud split by a dark lane",
+   "spoken": "The Lagoon Nebula is a glowing star-forming cloud in Sagittarius, about 4,000 to 5,000 light-years away.",
+   "color": "#E58FA5",
+   "summary": {
+    "explorer": "This pink cloud has a dark river running through it.",
+    "student": "From a dark place you can just see it without a telescope.",
+    "expert": "The young star Herschel 36 lights its bright centre, called the Hourglass."
+   },
+   "physical": {
+    "diameterLy": 110
+   },
+   "sky": {
+    "raDeg": 270.904,
+    "decDeg": -24.387,
+    "distanceLy": 4100.0,
+    "magnitude": 6.0,
+    "constellation": "sgr"
+   },
+   "related": [
+    "trifid-nebula",
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Lagoon Nebula is about 110 light-years across.",
+    "distance": "The Lagoon Nebula is about 4,100 light-years away."
+   }
+  },
+  {
+   "id": "trifid-nebula",
+   "kind": "nebula",
+   "name": "Trifid Nebula",
+   "aliases": [
+    "m20",
+    "messier 20"
+   ],
+   "say": "TRY-fid",
+   "tagline": "Three nebulae in one",
+   "spoken": "The Trifid Nebula shows three kinds of cloud at once: one glowing red, one reflecting blue, and dark dust lanes dividing it.",
+   "color": "#C97FB3",
+   "summary": {
+    "explorer": "Dark lines split this cloud into three parts.",
+    "student": "Red comes from glowing hydrogen, and blue is starlight bouncing off dust.",
+    "expert": "It is only about 300,000 years old and one of the youngest emission nebulae known."
+   },
+   "physical": {
+    "diameterLy": 40
+   },
+   "sky": {
+    "raDeg": 270.675,
+    "decDeg": -22.972,
+    "distanceLy": 4100.0,
+    "magnitude": 6.3,
+    "constellation": "sgr"
+   },
+   "related": [
+    "lagoon-nebula",
+    "nebulas-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Trifid Nebula is about 40 light-years across.",
+    "distance": "The Trifid Nebula is about 4,100 light-years away."
+   }
+  },
+  {
+   "id": "rosette-nebula",
+   "kind": "nebula",
+   "name": "Rosette Nebula",
+   "aliases": [
+    "ngc 2237",
+    "caldwell 49"
+   ],
+   "tagline": "A cosmic rose",
+   "spoken": "The Rosette Nebula is a round, flower-shaped cloud about 5,200 light-years away, with a cluster of hot young stars in the middle.",
+   "color": "#D9566B",
+   "summary": {
+    "explorer": "It looks like a giant pink rose!",
+    "student": "Wind from the stars in the middle has blown a hole in the cloud.",
+    "expert": "The cluster NGC 2244 ionises the nebula, which holds about 10,000 solar masses of gas."
+   },
+   "physical": {
+    "diameterLy": 130
+   },
+   "sky": {
+    "raDeg": 97.98,
+    "decDeg": 4.94,
+    "distanceLy": 5200.0,
+    "magnitude": 9.0,
+    "constellation": "mon"
+   },
+   "related": [
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Rosette Nebula is about 130 light-years across.",
+    "distance": "The Rosette Nebula is about 5,200 light-years away."
+   }
+  },
+  {
+   "id": "veil-nebula",
+   "kind": "nebula",
+   "name": "Veil Nebula",
+   "aliases": [
+    "cygnus loop",
+    "ngc 6960"
+   ],
+   "tagline": "Lacy ribbons of an old explosion",
+   "spoken": "The Veil Nebula is a set of glowing ribbons left by a star that exploded around 10,000 to 20,000 years ago.",
+   "color": "#6FA9D6",
+   "summary": {
+    "explorer": "A star exploded long ago and left these pretty, wispy ribbons.",
+    "student": "The whole loop looks six times as wide as the full Moon, but it is very faint.",
+    "expert": "It is the visible part of the Cygnus Loop. Gaia-based work puts it about 2,400 light-years away."
+   },
+   "physical": {
+    "diameterLy": 130
+   },
+   "sky": {
+    "raDeg": 312.75,
+    "decDeg": 30.67,
+    "distanceLy": 2400.0,
+    "magnitude": 7.0,
+    "constellation": "cyg"
+   },
+   "related": [
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Veil Nebula is about 130 light-years across.",
+    "distance": "The Veil Nebula is about 2,400 light-years away."
+   }
+  },
+  {
+   "id": "north-america-nebula",
+   "kind": "nebula",
+   "name": "North America Nebula",
+   "aliases": [
+    "ngc 7000"
+   ],
+   "tagline": "A continent in the sky",
+   "spoken": "The North America Nebula is a glowing cloud near the star Deneb that is shaped like the continent.",
+   "color": "#D9705F",
+   "summary": {
+    "explorer": "It is shaped just like a map of North America!",
+    "student": "The Gulf of Mexico shape is made by dark dust in front of the glowing gas.",
+    "expert": "It lies about 2,600 light-years away and is part of the same region as the Pelican Nebula."
+   },
+   "physical": {
+    "diameterLy": 140
+   },
+   "sky": {
+    "raDeg": 314.75,
+    "decDeg": 44.33,
+    "distanceLy": 2590.0,
+    "magnitude": 4.0,
+    "constellation": "cyg"
+   },
+   "related": [
+    "deneb",
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The North America Nebula is about 140 light-years across.",
+    "distance": "The North America Nebula is about 2,600 light-years away."
+   }
+  },
+  {
+   "id": "dumbbell-nebula",
+   "kind": "nebula",
+   "name": "Dumbbell Nebula",
+   "aliases": [
+    "m27",
+    "messier 27"
+   ],
+   "tagline": "The first of its kind discovered",
+   "spoken": "The Dumbbell Nebula is the glowing gas of a dying star, about 1,300 light-years away, and easy to see in a small telescope.",
+   "color": "#7CCBB4",
+   "summary": {
+    "explorer": "This cloud looks like an apple with bites out of it.",
+    "student": "Charles Messier found it in 1764. It was the first planetary nebula ever discovered.",
+    "expert": "Its central white dwarf is unusually large, about 0.055 solar radii."
+   },
+   "physical": {
+    "diameterLy": 2.9
+   },
+   "sky": {
+    "raDeg": 299.902,
+    "decDeg": 22.721,
+    "distanceLy": 1300.0,
+    "magnitude": 7.5,
+    "constellation": "vul"
+   },
+   "discovery": {
+    "by": "Charles Messier",
+    "year": 1764
+   },
+   "related": [
+    "life-cycle-of-stars",
+    "nebulas-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Dumbbell Nebula is about 2.9 light-years across.",
+    "distance": "The Dumbbell Nebula is about 1,300 light-years away.",
+    "discovery": "The Dumbbell Nebula was discovered in 1764 by Charles Messier."
+   }
+  },
+  {
+   "id": "butterfly-nebula",
+   "kind": "nebula",
+   "name": "Butterfly Nebula",
+   "aliases": [
+    "ngc 6302",
+    "bug nebula"
+   ],
+   "tagline": "Wings of hot gas",
+   "spoken": "The Butterfly Nebula has two wings of hot gas streaming from one of the hottest dying stars known.",
+   "color": "#E3A07B",
+   "summary": {
+    "explorer": "This cloud has wings like a butterfly!",
+    "student": "The gas in the wings rushes outward at more than 950,000 kilometres an hour.",
+    "expert": "The central star is above 200,000 kelvin. A dusty ring around it channels the outflow into two lobes; Webb mapped it in 2025."
+   },
+   "physical": {
+    "diameterLy": 3
+   },
+   "sky": {
+    "raDeg": 258.434,
+    "decDeg": -37.104,
+    "distanceLy": 3400.0,
+    "magnitude": 7.1,
+    "constellation": "sco"
+   },
+   "related": [
+    "life-cycle-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Butterfly Nebula is about 3 light-years across.",
+    "distance": "The Butterfly Nebula is about 3,400 light-years away."
+   }
+  },
+  {
+   "id": "pleiades",
+   "kind": "starCluster",
+   "name": "Pleiades",
+   "aliases": [
+    "seven sisters",
+    "m45",
+    "subaru"
+   ],
+   "say": "PLEE-uh-deez",
+   "tagline": "The Seven Sisters",
+   "spoken": "The Pleiades, or Seven Sisters, is a cluster of young blue stars about 440 light-years away. Most people can see six or seven of them.",
+   "color": "#A9C6FF",
+   "summary": {
+    "explorer": "How many can you count? Most people see six or seven stars in this pretty group.",
+    "student": "The cluster really has over 1,000 stars, all born together about 100 million years ago. Cultures around the world tell stories about them.",
+    "expert": "Its distance was long disputed; Hipparcos gave a value too small, and Gaia confirmed about 444 light-years. The blue haze is dust that the cluster is passing through."
+   },
+   "physical": {
+    "diameterLy": 17.5,
+    "ageGyr": 0.1
+   },
+   "sky": {
+    "raDeg": 56.75,
+    "decDeg": 24.117,
+    "distanceLy": 444.0,
+    "magnitude": 1.6,
+    "constellation": "tau"
+   },
+   "related": [
+    "hyades",
+    "star-clusters-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Pleiades are about 18 light-years across.",
+    "distance": "The Pleiades are about 444 light-years away.",
+    "age": "The Pleiades are about 100 million years old."
+   }
+  },
+  {
+   "id": "hyades",
+   "kind": "starCluster",
+   "name": "Hyades",
+   "say": "HY-uh-deez",
+   "tagline": "The nearest open cluster",
+   "spoken": "The Hyades is the nearest true open star cluster to us, 153 light-years away. Its stars form the V-shaped face of Taurus, the Bull.",
+   "color": "#FFD89A",
+   "summary": {
+    "explorer": "These stars make the bull's face, in the shape of a V.",
+    "student": "They were all born together about 625 million years ago and are slowly drifting apart.",
+    "expert": "Its precise distance once anchored the cosmic distance scale. Gaia has mapped its long tidal tails."
+   },
+   "physical": {
+    "diameterLy": 20,
+    "ageGyr": 0.625
+   },
+   "sky": {
+    "raDeg": 66.75,
+    "decDeg": 15.87,
+    "distanceLy": 153.0,
+    "magnitude": 0.5,
+    "constellation": "tau"
+   },
+   "related": [
+    "aldebaran",
+    "pleiades",
+    "star-clusters-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Hyades are about 20 light-years across.",
+    "distance": "The Hyades are about 153 light-years away.",
+    "age": "The Hyades are about 620 million years old."
+   }
+  },
+  {
+   "id": "beehive-cluster",
+   "kind": "starCluster",
+   "name": "Beehive Cluster",
+   "aliases": [
+    "m44",
+    "praesepe"
+   ],
+   "tagline": "A swarm of stars in Cancer",
+   "spoken": "The Beehive is a swarm of about 1,000 stars in Cancer, 600 light-years away. It looks like a misty patch to the eye.",
+   "color": "#FFE2A6",
+   "summary": {
+    "explorer": "It looks like a swarm of bees made of stars!",
+    "student": "Galileo was the first to see that the fuzzy patch is made of many stars.",
+    "expert": "At about 600 to 700 million years old, it shares its age and motion with the Hyades. Planets have been found around some of its stars."
+   },
+   "physical": {
+    "diameterLy": 22,
+    "ageGyr": 0.65
+   },
+   "sky": {
+    "raDeg": 130.1,
+    "decDeg": 19.67,
+    "distanceLy": 610.0,
+    "magnitude": 3.7,
+    "constellation": "cnc"
+   },
+   "related": [
+    "hyades",
+    "star-clusters-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Beehive Cluster is about 22 light-years across.",
+    "distance": "The Beehive Cluster is about 610 light-years away.",
+    "age": "The Beehive Cluster is about 650 million years old."
+   }
+  },
+  {
+   "id": "double-cluster",
+   "kind": "starCluster",
+   "name": "Double Cluster",
+   "aliases": [
+    "ngc 869",
+    "ngc 884",
+    "h and chi persei"
+   ],
+   "tagline": "Two clusters side by side",
+   "spoken": "The Double Cluster is a pair of bright, young star clusters in Perseus, about 7,500 light-years away.",
+   "color": "#C9D6FF",
+   "summary": {
+    "explorer": "Two groups of twinkly stars sit right next to each other.",
+    "student": "It is lovely in binoculars. The two clusters are only a few hundred light-years apart.",
+    "expert": "Both are about 14 million years old and rich in blue and red supergiants."
+   },
+   "physical": {
+    "ageGyr": 0.014
+   },
+   "sky": {
+    "raDeg": 34.75,
+    "decDeg": 57.13,
+    "distanceLy": 7500.0,
+    "magnitude": 3.7,
+    "constellation": "per"
+   },
+   "related": [
+    "star-clusters-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "The Double Cluster is about 7,500 light-years away.",
+    "age": "The Double Cluster is about 14 million years old."
+   }
+  },
+  {
+   "id": "omega-centauri",
+   "kind": "starCluster",
+   "name": "Omega Centauri",
+   "aliases": [
+    "ngc 5139"
+   ],
+   "tagline": "Ten million stars in a ball",
+   "spoken": "Omega Centauri is the largest star cluster in the Milky Way, a ball of about ten million stars some 17,000 light-years away.",
+   "color": "#FFE9BF",
+   "summary": {
+    "explorer": "Imagine ten million stars squeezed into one ball!",
+    "student": "It may be the core of a small galaxy that the Milky Way swallowed long ago.",
+    "expert": "In 2024, Hubble measurements of seven fast-moving stars pointed to an intermediate-mass black hole of at least 8,200 solar masses."
+   },
+   "physical": {
+    "diameterLy": 150,
+    "ageGyr": 11.5
+   },
+   "sky": {
+    "raDeg": 201.697,
+    "decDeg": -47.48,
+    "distanceLy": 17090.0,
+    "magnitude": 3.9,
+    "constellation": "cen"
+   },
+   "related": [
+    "star-clusters-explained",
+    "black-holes"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Omega Centauri is about 150 light-years across.",
+    "distance": "Omega Centauri is about 17,000 light-years away.",
+    "age": "Omega Centauri is about 11.5 billion years old."
+   }
+  },
+  {
+   "id": "m13",
+   "kind": "starCluster",
+   "name": "Hercules Globular Cluster",
+   "aliases": [
+    "messier 13",
+    "hercules cluster",
+    "great globular cluster"
+   ],
+   "tagline": "The great globular of Hercules",
+   "spoken": "This is a ball of several hundred thousand old stars, about 22,000 light-years away in Hercules.",
+   "color": "#FFE6B0",
+   "summary": {
+    "explorer": "This is a sparkly ball packed with old stars.",
+    "student": "In 1974, the Arecibo telescope sent a radio message toward it. The message will take about 22,000 years to arrive.",
+    "expert": "It is a metal-poor cluster about 11.6 billion years old. The stars will have moved by the time that the message arrives."
+   },
+   "physical": {
+    "diameterLy": 145,
+    "ageGyr": 11.65
+   },
+   "sky": {
+    "raDeg": 250.423,
+    "decDeg": 36.461,
+    "distanceLy": 22200.0,
+    "magnitude": 5.8,
+    "constellation": "her"
+   },
+   "related": [
+    "star-clusters-explained",
+    "search-for-intelligent-life"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Hercules Globular Cluster is about 140 light-years across.",
+    "distance": "The Hercules Globular Cluster is about 22,000 light-years away.",
+    "age": "The Hercules Globular Cluster is about 11.7 billion years old."
+   }
+  },
+  {
+   "id": "47-tucanae",
+   "kind": "starCluster",
+   "name": "47 Tucanae",
+   "aliases": [
+    "ngc 104"
+   ],
+   "say": "forty-seven too-KAY-nee",
+   "tagline": "A dazzling southern ball of stars",
+   "spoken": "47 Tucanae is the second-brightest globular cluster in the sky, visible from the south, about 14,500 light-years away.",
+   "color": "#FFE3A8",
+   "summary": {
+    "explorer": "This bright ball has about a million stars.",
+    "student": "To the eye it looks like a fuzzy star next to the Small Magellanic Cloud, but it is much nearer.",
+    "expert": "More than 40 millisecond pulsars have been found in its dense core."
+   },
+   "physical": {
+    "diameterLy": 120,
+    "ageGyr": 12.5
+   },
+   "sky": {
+    "raDeg": 6.024,
+    "decDeg": -72.081,
+    "distanceLy": 14500.0,
+    "magnitude": 4.1,
+    "constellation": "tuc"
+   },
+   "related": [
+    "star-clusters-explained",
+    "small-magellanic-cloud",
+    "neutron-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "47 Tucanae is about 120 light-years across.",
+    "distance": "47 Tucanae is about 14,000 light-years away.",
+    "age": "47 Tucanae is about 12.5 billion years old."
+   }
+  },
+  {
+   "id": "milky-way",
+   "kind": "galaxy",
+   "name": "Milky Way",
+   "aliases": [
+    "our galaxy",
+    "the galaxy"
+   ],
+   "parent": "local-group",
+   "tagline": "Our home galaxy",
+   "spoken": "The Milky Way is our home galaxy, a giant spiral with at least 100 billion stars. Our Sun is about 26,000 light-years from its centre.",
+   "color": "#E9DFC8",
+   "summary": {
+    "explorer": "We live in the Milky Way! It is a huge spinning swirl of stars, and our Sun is just one of them.",
+    "student": "The Milky Way is a barred spiral galaxy about 100,000 light-years across. The Sun takes about 230 million years to go around once.",
+    "expert": "Its total mass is around a trillion solar masses, mostly dark matter. Gaia showed that a merger about 10 billion years ago, called Gaia-Enceladus, built much of its inner halo."
+   },
+   "facts": [
+    "The Milky Way makes only one or two new stars like the Sun each year.",
+    "The band of light across a dark sky is our own galaxy seen from the inside.",
+    "The last time the Sun was at this point in its orbit, the first dinosaurs were appearing.",
+    "Simulations in 2025 gave it only about even odds of merging with Andromeda in the next 10 billion years."
+   ],
+   "sections": [
+    {
+     "title": "Our place in the galaxy",
+     "text": {
+      "explorer": "Our Sun lives in a quiet part of the galaxy, about halfway out from the middle.",
+      "student": "We sit in a small arm called the Orion Arm, between two larger arms. The solar system moves around the galaxy at about 230 kilometres per second.",
+      "expert": "The Local Standard of Rest and Oort constants describe rotation near the Sun. The Galactic centre distance is 8.18 kiloparsecs, from the star S2."
+     }
+    },
+    {
+     "title": "What it is made of",
+     "text": {
+      "explorer": "Stars, gas, dust, and lots of mysterious dark matter that we can't see.",
+      "student": "Most stars lie in a flat disc with a bulge in the middle. A halo of old stars and dark matter surrounds it all.",
+      "expert": "The thin disc is about 1,000 light-years thick. A bar about 25,000 light-years long rotates in the centre."
+     }
+    }
+   ],
+   "physical": {
+    "diameterLy": 100000,
+    "massSolar": 1000000000000,
+    "ageGyr": 13.6
+   },
+   "sky": {
+    "raDeg": 266.417,
+    "decDeg": -29.008,
+    "distanceLy": 26700.0,
+    "constellation": "sgr"
+   },
+   "related": [
+    "sagittarius-a-star",
+    "andromeda-galaxy",
+    "galaxies-explained",
+    "dark-matter",
+    "gaia"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Milky Way is about 100,000 light-years across.",
+    "age": "The Milky Way is about 13.6 billion years old.",
+    "mass": "The Milky Way has about 1 trillion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "andromeda-galaxy",
+   "kind": "galaxy",
+   "name": "Andromeda Galaxy",
+   "aliases": [
+    "andromeda",
+    "m31",
+    "messier 31"
+   ],
+   "say": "an-DROM-ih-duh",
+   "parent": "local-group",
+   "tagline": "Our giant neighbour",
+   "spoken": "The Andromeda Galaxy is the nearest large galaxy to ours, two and a half million light-years away. It is the farthest thing most people can see with their own eyes.",
+   "color": "#D9CBE3",
+   "summary": {
+    "explorer": "Andromeda is a giant galaxy next door. It has about a trillion stars!",
+    "student": "The light you see from Andromeda left when early humans were first making stone tools. It is moving toward us at about 110 kilometres per second.",
+    "expert": "A 2025 study with Gaia and Hubble data found only about a 50 percent chance of a merger with the Milky Way in 10 billion years, down from near certainty in earlier work."
+   },
+   "physical": {
+    "diameterLy": 152000,
+    "massSolar": 1500000000000
+   },
+   "sky": {
+    "raDeg": 10.685,
+    "decDeg": 41.269,
+    "distanceLy": 2500000.0,
+    "magnitude": 3.4,
+    "constellation": "and"
+   },
+   "related": [
+    "milky-way",
+    "triangulum-galaxy",
+    "galaxies-explained",
+    "edwin-hubble"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Andromeda Galaxy is about 150,000 light-years across.",
+    "distance": "The Andromeda Galaxy is about 2.5 million light-years away.",
+    "mass": "The Andromeda Galaxy has about 1.5 trillion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "triangulum-galaxy",
+   "kind": "galaxy",
+   "name": "Triangulum Galaxy",
+   "aliases": [
+    "m33",
+    "messier 33"
+   ],
+   "parent": "local-group",
+   "tagline": "The third big galaxy in our group",
+   "spoken": "The Triangulum Galaxy is the third-largest galaxy in our Local Group, about 2.7 million light-years away.",
+   "color": "#C3D3EC",
+   "summary": {
+    "explorer": "This smaller spiral galaxy is a neighbour of Andromeda.",
+    "student": "It holds about 40 billion stars, far fewer than the Milky Way. It may be circling Andromeda.",
+    "expert": "Its star-forming region NGC 604 is one of the largest H II regions known. No supermassive black hole has been found in its centre."
+   },
+   "physical": {
+    "diameterLy": 61000,
+    "massSolar": 50000000000
+   },
+   "sky": {
+    "raDeg": 23.462,
+    "decDeg": 30.66,
+    "distanceLy": 2730000.0,
+    "magnitude": 5.7,
+    "constellation": "tri"
+   },
+   "related": [
+    "andromeda-galaxy",
+    "local-group"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Triangulum Galaxy is about 61,000 light-years across.",
+    "distance": "The Triangulum Galaxy is about 2.73 million light-years away.",
+    "mass": "The Triangulum Galaxy has about 50 billion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "large-magellanic-cloud",
+   "kind": "galaxy",
+   "name": "Large Magellanic Cloud",
+   "aliases": [
+    "lmc"
+   ],
+   "say": "maj-uh-LAN-ik",
+   "parent": "milky-way",
+   "tagline": "A small galaxy circling ours",
+   "spoken": "The Large Magellanic Cloud is a small galaxy near our own, about 163,000 light-years away. From the southern half of Earth it looks like a glowing cloud.",
+   "color": "#D8D3E8",
+   "summary": {
+    "explorer": "This little galaxy looks like a torn-off bit of the Milky Way.",
+    "student": "In 1987 a star exploded here, the closest supernova seen in almost 400 years.",
+    "expert": "Its mass, 10 to 20 percent of the Milky Way's, measurably pulls on our galaxy's disc and halo."
+   },
+   "physical": {
+    "diameterLy": 32000,
+    "massSolar": 140000000000
+   },
+   "sky": {
+    "raDeg": 80.894,
+    "decDeg": -69.756,
+    "distanceLy": 163000.0,
+    "magnitude": 0.9,
+    "constellation": "dor"
+   },
+   "related": [
+    "tarantula-nebula",
+    "small-magellanic-cloud",
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Large Magellanic Cloud is about 32,000 light-years across.",
+    "distance": "The Large Magellanic Cloud is about 160,000 light-years away.",
+    "mass": "The Large Magellanic Cloud has about 140 billion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "small-magellanic-cloud",
+   "kind": "galaxy",
+   "name": "Small Magellanic Cloud",
+   "aliases": [
+    "smc"
+   ],
+   "parent": "milky-way",
+   "tagline": "The cloud that taught us to measure space",
+   "spoken": "The Small Magellanic Cloud is a dwarf galaxy about 200,000 light-years away, visible without a telescope from the south.",
+   "color": "#D2D4E6",
+   "summary": {
+    "explorer": "This tiny galaxy is a friend of the Large Magellanic Cloud.",
+    "student": "Henrietta Leavitt studied its pulsing stars and found a way to measure distances across space.",
+    "expert": "It is being pulled apart by its larger neighbour, and a bridge of gas joins the two."
+   },
+   "physical": {
+    "diameterLy": 19000,
+    "massSolar": 7000000000
+   },
+   "sky": {
+    "raDeg": 13.187,
+    "decDeg": -72.829,
+    "distanceLy": 200000.0,
+    "magnitude": 2.7,
+    "constellation": "tuc"
+   },
+   "related": [
+    "henrietta-leavitt",
+    "large-magellanic-cloud",
+    "measuring-distances"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Small Magellanic Cloud is about 19,000 light-years across.",
+    "distance": "The Small Magellanic Cloud is about 200,000 light-years away.",
+    "mass": "The Small Magellanic Cloud has about 7 billion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "sagittarius-dwarf",
+   "kind": "galaxy",
+   "name": "Sagittarius Dwarf Galaxy",
+   "parent": "milky-way",
+   "tagline": "The galaxy we are swallowing",
+   "spoken": "The Sagittarius Dwarf is a small galaxy that the Milky Way is pulling apart right now.",
+   "color": "#CFC6B8",
+   "summary": {
+    "explorer": "Our galaxy is slowly gobbling up this small one!",
+    "student": "Its stars are stretched into long streams that loop right around the Milky Way.",
+    "expert": "Discovered in 1994, it may have triggered bursts of star formation in our disc on its repeated passes."
+   },
+   "physical": {
+    "diameterLy": 10000,
+    "massSolar": 400000000
+   },
+   "sky": {
+    "raDeg": 283.831,
+    "decDeg": -30.545,
+    "distanceLy": 65000.0,
+    "magnitude": 4.5,
+    "constellation": "sgr"
+   },
+   "discovery": {
+    "by": "Rodrigo Ibata, Mike Irwin and Gerry Gilmore",
+    "year": 1994
+   },
+   "related": [
+    "milky-way",
+    "galaxies-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Sagittarius Dwarf Galaxy is about 10,000 light-years across.",
+    "distance": "The Sagittarius Dwarf Galaxy is about 65,000 light-years away.",
+    "discovery": "The Sagittarius Dwarf Galaxy was discovered in 1994 by Rodrigo Ibata, Mike Irwin and Gerry Gilmore.",
+    "mass": "The Sagittarius Dwarf Galaxy has about 400 million times the mass of the Sun."
+   }
+  },
+  {
+   "id": "m81",
+   "kind": "galaxy",
+   "name": "Bode's Galaxy",
+   "aliases": [
+    "messier 81",
+    "m eighty one"
+   ],
+   "tagline": "A perfect-looking spiral",
+   "spoken": "Bode's Galaxy is a beautiful spiral galaxy about 12 million light-years away, near the Big Dipper.",
+   "color": "#E6D3B0",
+   "summary": {
+    "explorer": "This is a lovely swirly galaxy that you can see with a small telescope.",
+    "student": "It and its neighbour M82 are close enough that their gravity affects each other.",
+    "expert": "Its central black hole weighs about 70 million solar masses. It is the main member of the M81 group."
+   },
+   "physical": {
+    "diameterLy": 90000
+   },
+   "sky": {
+    "raDeg": 148.888,
+    "decDeg": 69.065,
+    "distanceLy": 11800000.0,
+    "magnitude": 6.9,
+    "constellation": "uma"
+   },
+   "discovery": {
+    "by": "Johann Bode",
+    "year": 1774
+   },
+   "related": [
+    "m82",
+    "galaxies-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Bode's Galaxy is about 90,000 light-years across.",
+    "distance": "Bode's Galaxy is about 11.8 million light-years away.",
+    "discovery": "Bode's Galaxy was discovered in 1774 by Johann Bode."
+   }
+  },
+  {
+   "id": "m82",
+   "kind": "galaxy",
+   "name": "Cigar Galaxy",
+   "aliases": [
+    "messier 82",
+    "m eighty two",
+    "cigar"
+   ],
+   "tagline": "A galaxy bursting with new stars",
+   "spoken": "The Cigar Galaxy is making new stars ten times faster than our whole galaxy, and blowing out huge red plumes of gas.",
+   "color": "#E08F74",
+   "summary": {
+    "explorer": "This galaxy is making lots and lots of new stars.",
+    "student": "A close pass by its neighbour, Bode's Galaxy, stirred up its gas and set off the starburst.",
+    "expert": "It hosts M82 X-2, the first ultraluminous X-ray source shown to be a neutron star."
+   },
+   "physical": {
+    "diameterLy": 40800
+   },
+   "sky": {
+    "raDeg": 148.968,
+    "decDeg": 69.68,
+    "distanceLy": 11700000.0,
+    "magnitude": 8.4,
+    "constellation": "uma"
+   },
+   "related": [
+    "m81",
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Cigar Galaxy is about 41,000 light-years across.",
+    "distance": "The Cigar Galaxy is about 11.7 million light-years away."
+   }
+  },
+  {
+   "id": "centaurus-a",
+   "kind": "galaxy",
+   "name": "Centaurus A",
+   "aliases": [
+    "ngc 5128"
+   ],
+   "tagline": "A galaxy caught eating another",
+   "spoken": "Centaurus A is a bright galaxy about 12 million light-years away with a dark band of dust and jets from its black hole.",
+   "color": "#D9B38A",
+   "summary": {
+    "explorer": "This galaxy ate another galaxy! A dusty stripe is left over.",
+    "student": "Its black hole fires jets that glow in radio waves and spread for about a million light-years.",
+    "expert": "It is the nearest radio-loud active galaxy, with a black hole of about 55 million solar masses."
+   },
+   "physical": {
+    "diameterLy": 60000
+   },
+   "sky": {
+    "raDeg": 201.365,
+    "decDeg": -43.019,
+    "distanceLy": 12400000.0,
+    "magnitude": 6.8,
+    "constellation": "cen"
+   },
+   "related": [
+    "quasars",
+    "black-holes"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Centaurus A is about 60,000 light-years across.",
+    "distance": "Centaurus A is about 12.4 million light-years away."
+   }
+  },
+  {
+   "id": "m87",
+   "kind": "galaxy",
+   "name": "Messier 87",
+   "aliases": [
+    "messier 87",
+    "m eighty seven",
+    "virgo a"
+   ],
+   "parent": "virgo-cluster",
+   "tagline": "A giant with a jet",
+   "spoken": "Messier 87 is a gigantic galaxy about 54 million light-years away. Its black hole was the first ever pictured.",
+   "color": "#F0D9A6",
+   "summary": {
+    "explorer": "This giant round galaxy has the famous black hole that we took a picture of.",
+    "student": "It has several trillion stars. A jet of particles shoots out from the centre at almost the speed of light.",
+    "expert": "It is a giant elliptical at the heart of the Virgo Cluster, with around 12,000 globular clusters."
+   },
+   "physical": {
+    "diameterLy": 132000,
+    "massSolar": 2400000000000
+   },
+   "sky": {
+    "raDeg": 187.706,
+    "decDeg": 12.391,
+    "distanceLy": 53500000.0,
+    "magnitude": 8.6,
+    "constellation": "vir"
+   },
+   "related": [
+    "m87-star",
+    "virgo-cluster",
+    "event-horizon-telescope"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Messier 87 is about 130,000 light-years across.",
+    "distance": "Messier 87 is about 53.5 million light-years away.",
+    "mass": "Messier 87 has about 2.4 trillion times the mass of the Sun."
+   }
+  },
+  {
+   "id": "whirlpool-galaxy",
+   "kind": "galaxy",
+   "name": "Whirlpool Galaxy",
+   "aliases": [
+    "m51",
+    "messier 51"
+   ],
+   "tagline": "A grand spiral with a companion",
+   "spoken": "The Whirlpool Galaxy is a graceful spiral that is pulling on a smaller galaxy beside it, about 30 million light-years away.",
+   "color": "#C7C9EA",
+   "summary": {
+    "explorer": "It looks like water swirling down a plughole!",
+    "student": "It was the first galaxy whose spiral shape was seen, by Lord Rosse in 1845.",
+    "expert": "Tides from its companion NGC 5195 sharpen its arms. A possible planet-sized transit was reported there in X-rays in 2021, unconfirmed."
+   },
+   "physical": {
+    "diameterLy": 77000
+   },
+   "sky": {
+    "raDeg": 202.47,
+    "decDeg": 47.195,
+    "distanceLy": 31000000.0,
+    "magnitude": 8.4,
+    "constellation": "cvn"
+   },
+   "related": [
+    "galaxies-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Whirlpool Galaxy is about 77,000 light-years across.",
+    "distance": "The Whirlpool Galaxy is about 31 million light-years away."
+   }
+  },
+  {
+   "id": "pinwheel-galaxy",
+   "kind": "galaxy",
+   "name": "Pinwheel Galaxy",
+   "aliases": [
+    "m101",
+    "messier 101"
+   ],
+   "tagline": "A giant face-on swirl",
+   "spoken": "The Pinwheel Galaxy is a huge spiral that we see face-on, about 21 million light-years away.",
+   "color": "#BFD0EE",
+   "summary": {
+    "explorer": "It looks just like a spinning pinwheel toy.",
+    "student": "It is much wider than the Milky Way. A supernova there in 2023 was bright enough for backyard telescopes.",
+    "expert": "Its lopsided shape comes from interactions with companions. SN 2023ixf was among the best-observed core-collapse supernovas."
+   },
+   "physical": {
+    "diameterLy": 170000
+   },
+   "sky": {
+    "raDeg": 210.802,
+    "decDeg": 54.349,
+    "distanceLy": 20900000.0,
+    "magnitude": 7.9,
+    "constellation": "uma"
+   },
+   "related": [
+    "galaxies-explained",
+    "supernovas"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Pinwheel Galaxy is about 170,000 light-years across.",
+    "distance": "The Pinwheel Galaxy is about 20.9 million light-years away."
+   }
+  },
+  {
+   "id": "sombrero-galaxy",
+   "kind": "galaxy",
+   "name": "Sombrero Galaxy",
+   "aliases": [
+    "m104",
+    "messier 104"
+   ],
+   "tagline": "The galaxy that wears a hat",
+   "spoken": "The Sombrero Galaxy looks like a wide-brimmed hat, with a bright centre and a dark ring of dust, about 30 million light-years away.",
+   "color": "#E7CFA5",
+   "summary": {
+    "explorer": "It looks like a big Mexican hat!",
+    "student": "Its centre holds a black hole of about a billion Suns, one of the heaviest nearby.",
+    "expert": "Webb's 2024 image shows a smooth inner disc in mid-infrared instead of the bright core seen in visible light."
+   },
+   "physical": {
+    "diameterLy": 95000
+   },
+   "sky": {
+    "raDeg": 189.998,
+    "decDeg": -11.623,
+    "distanceLy": 31100000.0,
+    "magnitude": 8.0,
+    "constellation": "vir"
+   },
+   "related": [
+    "galaxies-explained",
+    "black-holes"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Sombrero Galaxy is about 95,000 light-years across.",
+    "distance": "The Sombrero Galaxy is about 31.1 million light-years away."
+   }
+  },
+  {
+   "id": "antennae-galaxies",
+   "kind": "galaxy",
+   "name": "Antennae Galaxies",
+   "aliases": [
+    "ngc 4038",
+    "ngc 4039"
+   ],
+   "tagline": "Two galaxies in a crash",
+   "spoken": "The Antennae are two spiral galaxies crashing together. The collision has thrown out two long tails of stars.",
+   "color": "#D99AA0",
+   "summary": {
+    "explorer": "Two galaxies are bumping into each other, very, very slowly.",
+    "student": "Stars rarely hit each other in such a crash, but gas clouds do, and that makes thousands of new star clusters.",
+    "expert": "They are the nearest merger of two large gas-rich spirals and a standard test for simulations."
+   },
+   "sky": {
+    "raDeg": 180.471,
+    "decDeg": -18.868,
+    "distanceLy": 65000000.0,
+    "magnitude": 10.3,
+    "constellation": "crv"
+   },
+   "related": [
+    "galaxies-explained",
+    "birth-of-stars"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "The Antennae Galaxies are about 65 million light-years away."
+   }
+  },
+  {
+   "id": "cartwheel-galaxy",
+   "kind": "galaxy",
+   "name": "Cartwheel Galaxy",
+   "aliases": [
+    "eso 350-40"
+   ],
+   "tagline": "A ring made by a bullseye hit",
+   "spoken": "The Cartwheel Galaxy looks like a wheel. A smaller galaxy went straight through its middle and sent out a ring of new stars.",
+   "color": "#C98FB5",
+   "summary": {
+    "explorer": "A small galaxy zoomed right through this one and made a ring, like a splash!",
+    "student": "The ring spreads outward like a ripple in a pond. It lies about 500 million light-years away.",
+    "expert": "The expanding density wave started roughly 440 million years ago. Webb imaged it in 2022."
+   },
+   "physical": {
+    "diameterLy": 145000
+   },
+   "sky": {
+    "raDeg": 9.421,
+    "decDeg": -33.716,
+    "distanceLy": 500000000.0,
+    "magnitude": 15.2,
+    "constellation": "scl"
+   },
+   "related": [
+    "galaxies-explained",
+    "james-webb"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Cartwheel Galaxy is about 140,000 light-years across.",
+    "distance": "The Cartwheel Galaxy is about 500 million light-years away."
+   }
+  },
+  {
+   "id": "hoags-object",
+   "kind": "galaxy",
+   "name": "Hoag's Object",
+   "aliases": [
+    "hoag's object"
+   ],
+   "say": "HOHGZ object",
+   "tagline": "A nearly perfect ring",
+   "spoken": "Hoag's Object is a rare galaxy with a yellow ball of old stars inside a nearly perfect ring of young blue stars.",
+   "color": "#AFC3F2",
+   "summary": {
+    "explorer": "This galaxy is a glowing ring with a ball in the middle.",
+    "student": "Nobody is sure how it formed. By chance, another ring galaxy can be seen through the gap.",
+    "expert": "It shows no clear remnant of a collider, so accretion of gas onto an elliptical is one proposal."
+   },
+   "physical": {
+    "diameterLy": 100000
+   },
+   "sky": {
+    "raDeg": 229.311,
+    "decDeg": 21.585,
+    "distanceLy": 613000000.0,
+    "magnitude": 16.2,
+    "constellation": "ser"
+   },
+   "discovery": {
+    "by": "Art Hoag",
+    "year": 1950
+   },
+   "related": [
+    "galaxies-explained"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Hoag's Object is about 100,000 light-years across.",
+    "distance": "Hoag's Object is about 613 million light-years away.",
+    "discovery": "Hoag's Object was discovered in 1950 by Art Hoag."
+   }
+  },
+  {
+   "id": "mom-z14",
+   "kind": "galaxy",
+   "name": "MoM-z14",
+   "aliases": [
+    "farthest galaxy",
+    "most distant galaxy"
+   ],
+   "say": "mom zee fourteen",
+   "tagline": "The farthest galaxy confirmed so far",
+   "spoken": "MoM-z14 is the most distant galaxy confirmed so far. We see it as it was about 280 million years after the Big Bang.",
+   "color": "#FFB08A",
+   "summary": {
+    "explorer": "This is the farthest galaxy we have found. Its light has been travelling for almost the whole age of the universe!",
+    "student": "Its light took about 13.5 billion years to reach the Webb telescope. It is small but surprisingly bright.",
+    "expert": "Its spectroscopic redshift is 14.44. Such bright early galaxies are more common than models before Webb predicted. Candidates at higher redshift await confirmation."
+   },
+   "physical": {
+    "diameterLy": 500
+   },
+   "sky": {
+    "raDeg": 150.093,
+    "decDeg": 2.273,
+    "distanceLy": 33800000000.0,
+    "constellation": "sex"
+   },
+   "discovery": {
+    "by": "Rohan Naidu and colleagues, with Webb",
+    "year": 2025
+   },
+   "related": [
+    "james-webb",
+    "big-bang",
+    "redshift-and-expansion"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "MoM-z14 is about 500 light-years across.",
+    "distance": "Its light took about 13.5 billion years to reach us. Because space has stretched, the galaxy is now about 34 billion light-years away.",
+    "discovery": "MoM-z14 was discovered in 2025 by Rohan Naidu and colleagues, with Webb."
+   }
+  },
+  {
+   "id": "local-group",
+   "kind": "cosmicStructure",
+   "name": "Local Group",
+   "tagline": "Our galaxy's neighbourhood",
+   "spoken": "The Local Group is our small family of galaxies. It has three big spirals, including the Milky Way and Andromeda, and dozens of dwarf galaxies.",
+   "color": "#B9C2E0",
+   "summary": {
+    "explorer": "Galaxies have families too! Ours is called the Local Group.",
+    "student": "The group is about 10 million light-years across. Most of its 80 or more members are tiny.",
+    "expert": "Its total mass is around 2 to 3 trillion solar masses, and it is falling toward the Virgo Cluster relative to the average expansion."
+   },
+   "physical": {
+    "diameterLy": 10000000
+   },
+   "related": [
+    "milky-way",
+    "andromeda-galaxy",
+    "triangulum-galaxy",
+    "laniakea"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Local Group is about 10 million light-years across."
+   }
+  },
+  {
+   "id": "virgo-cluster",
+   "kind": "cosmicStructure",
+   "name": "Virgo Cluster",
+   "parent": "laniakea",
+   "tagline": "The nearest big city of galaxies",
+   "spoken": "The Virgo Cluster is a swarm of more than 1,000 galaxies, about 54 million light-years away.",
+   "color": "#E0D4B2",
+   "summary": {
+    "explorer": "More than a thousand galaxies live together here.",
+    "student": "Its strong gravity slows the spread of nearby galaxies, including ours.",
+    "expert": "It has around 10 to the power 15 solar masses, and hot X-ray gas outweighs its stars."
+   },
+   "physical": {
+    "diameterLy": 15000000
+   },
+   "sky": {
+    "raDeg": 187.7,
+    "decDeg": 12.33,
+    "distanceLy": 53800000.0,
+    "constellation": "vir"
+   },
+   "related": [
+    "m87",
+    "local-group",
+    "dark-matter"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Virgo Cluster is about 15 million light-years across.",
+    "distance": "The Virgo Cluster is about 53.8 million light-years away."
+   }
+  },
+  {
+   "id": "coma-cluster",
+   "kind": "cosmicStructure",
+   "name": "Coma Cluster",
+   "aliases": [
+    "abell 1656"
+   ],
+   "tagline": "Where dark matter was first noticed",
+   "spoken": "The Coma Cluster has over 1,000 galaxies, about 320 million light-years away. It gave the first hint that dark matter exists.",
+   "color": "#E5DAB7",
+   "summary": {
+    "explorer": "This giant group of galaxies helped people discover a mystery called dark matter.",
+    "student": "In 1933 Fritz Zwicky saw that its galaxies move too fast for the matter he could see.",
+    "expert": "Zwicky applied the virial theorem and inferred unseen mass; modern values put about 85 percent of the cluster's matter in the dark."
+   },
+   "physical": {
+    "diameterLy": 20000000
+   },
+   "sky": {
+    "raDeg": 194.953,
+    "decDeg": 27.981,
+    "distanceLy": 321000000.0,
+    "constellation": "com"
+   },
+   "related": [
+    "dark-matter"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Coma Cluster is about 20 million light-years across.",
+    "distance": "The Coma Cluster is about 321 million light-years away."
+   }
+  },
+  {
+   "id": "bullet-cluster",
+   "kind": "cosmicStructure",
+   "name": "Bullet Cluster",
+   "aliases": [
+    "1e 0657-56"
+   ],
+   "tagline": "A crash that revealed dark matter",
+   "spoken": "The Bullet Cluster is two clusters of galaxies that crashed. It is one of the clearest pieces of evidence for dark matter.",
+   "color": "#C98AD0",
+   "summary": {
+    "explorer": "Two huge groups of galaxies crashed into each other!",
+    "student": "The gas got stuck in the middle, but most of the mass passed straight through. That invisible mass is dark matter.",
+    "expert": "Weak lensing peaks are offset from the X-ray gas at about eight sigma, which is hard to explain by changing gravity alone."
+   },
+   "sky": {
+    "raDeg": 104.65,
+    "decDeg": -55.95,
+    "distanceLy": 3800000000.0,
+    "constellation": "car"
+   },
+   "related": [
+    "dark-matter"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "distance": "The Bullet Cluster is about 3.8 billion light-years away."
+   }
+  },
+  {
+   "id": "laniakea",
+   "kind": "cosmicStructure",
+   "name": "Laniakea Supercluster",
+   "aliases": [
+    "laniakea supercluster",
+    "great attractor"
+   ],
+   "say": "LAH-nee-ah-KAY-uh",
+   "tagline": "Our home supercluster",
+   "spoken": "Laniakea is the giant supercluster that holds our galaxy and about 100,000 others. Its name means immense heaven in Hawaiian.",
+   "color": "#9FB4DE",
+   "summary": {
+    "explorer": "This is our giant neighbourhood, with a hundred thousand galaxies!",
+    "student": "It is about 520 million light-years across. Its galaxies flow toward a region called the Great Attractor.",
+    "expert": "It was defined in 2014 as a basin of attraction in galaxy velocities. It is not gravitationally bound, and later work suggests that it may belong to a larger basin."
+   },
+   "physical": {
+    "diameterLy": 520000000,
+    "massSolar": 1e+17
+   },
+   "discovery": {
+    "by": "Brent Tully and colleagues",
+    "year": 2014
+   },
+   "related": [
+    "virgo-cluster",
+    "local-group",
+    "cosmic-web"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Laniakea Supercluster is about 520 million light-years across.",
+    "discovery": "Laniakea Supercluster was discovered in 2014 by Brent Tully and colleagues."
+   }
+  },
+  {
+   "id": "bootes-void",
+   "kind": "cosmicStructure",
+   "name": "Boötes Void",
+   "aliases": [
+    "great void",
+    "bootes void"
+   ],
+   "say": "boh-OH-teez void",
+   "tagline": "The great nothing",
+   "spoken": "The Boötes Void is a huge, nearly empty region of space, about 330 million light-years wide, with very few galaxies.",
+   "color": "#1E2230",
+   "summary": {
+    "explorer": "This is a giant empty place in space with hardly any galaxies.",
+    "student": "Only about 60 galaxies have been found in it, where thousands would be expected.",
+    "expert": "It may have formed as smaller voids merged. Voids fill most of the universe's volume."
+   },
+   "physical": {
+    "diameterLy": 330000000
+   },
+   "sky": {
+    "raDeg": 217.5,
+    "decDeg": 46.0,
+    "distanceLy": 700000000.0,
+    "constellation": "boo"
+   },
+   "discovery": {
+    "by": "Robert Kirshner and colleagues",
+    "year": 1981
+   },
+   "related": [
+    "cosmic-web"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "The Boötes Void is about 330 million light-years across.",
+    "distance": "The Boötes Void is about 700 million light-years away.",
+    "discovery": "The Boötes Void was discovered in 1981 by Robert Kirshner and colleagues."
+   }
+  },
+  {
+   "id": "cosmic-web",
+   "kind": "cosmicStructure",
+   "name": "Cosmic web",
+   "tagline": "The skeleton of the universe",
+   "spoken": "The cosmic web is the largest pattern in the universe. Galaxies lie along threads of dark matter and gas, with huge empty gaps between.",
+   "color": "#7D6FC2",
+   "summary": {
+    "explorer": "The universe looks like a giant spider web made of galaxies!",
+    "student": "Gravity pulled matter into threads and knots over billions of years. Clusters of galaxies form where the threads cross.",
+    "expert": "Surveys such as SDSS and DESI map it, and its scale encodes baryon acoustic oscillations, a standard ruler for measuring expansion."
+   },
+   "related": [
+    "dark-matter",
+    "laniakea",
+    "bootes-void",
+    "dark-energy"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ]
+  },
+  {
+   "id": "cosmic-microwave-background",
+   "kind": "cosmicStructure",
+   "name": "Cosmic microwave background",
+   "aliases": [
+    "cmb",
+    "afterglow of the big bang",
+    "oldest light"
+   ],
+   "tagline": "The oldest light there is",
+   "spoken": "The cosmic microwave background is the oldest light in the universe. It was released about 380,000 years after the Big Bang and still fills all of space.",
+   "color": "#E8894B",
+   "summary": {
+    "explorer": "This is light from when the universe was a baby. It is still all around us!",
+    "student": "At first the universe was too hot and foggy for light to travel. When it cooled, light broke free, and we now detect it as faint microwaves.",
+    "expert": "It is a near-perfect blackbody at 2.725 kelvin with ripples of one part in 100,000. The Planck mission used them to pin down the universe's age and contents."
+   },
+   "discovery": {
+    "by": "Arno Penzias and Robert Wilson",
+    "year": 1964
+   },
+   "related": [
+    "big-bang",
+    "observable-universe"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "discovery": "Cosmic microwave background was discovered in 1964 by Arno Penzias and Robert Wilson."
+   }
+  },
+  {
+   "id": "observable-universe",
+   "kind": "cosmicStructure",
+   "name": "Observable universe",
+   "aliases": [
+    "universe",
+    "the universe",
+    "the cosmos"
+   ],
+   "tagline": "Everything we could ever see from here",
+   "spoken": "The observable universe is everything whose light has had time to reach us. It is about 93 billion light-years across and holds perhaps two trillion galaxies or fewer.",
+   "color": "#6C7BC9",
+   "summary": {
+    "explorer": "The universe is everything there is! We can only see part of it, because light from the rest hasn't reached us yet.",
+    "student": "The universe is 13.8 billion years old, but because space has been stretching, its visible edge is now about 46 billion light-years away.",
+    "expert": "Its measured spatial geometry is flat to within about 0.2 percent. The whole universe is larger, possibly infinite; galaxy counts range from a few hundred billion to about two trillion."
+   },
+   "facts": [
+    "Only about 5 percent of the universe is ordinary matter like stars, planets and people.",
+    "About 27 percent is dark matter and 68 percent is dark energy."
+   ],
+   "physical": {
+    "diameterLy": 93000000000,
+    "ageGyr": 13.8
+   },
+   "related": [
+    "big-bang",
+    "dark-energy",
+    "dark-matter",
+    "cosmic-web",
+    "cosmic-microwave-background"
+   ],
+   "sources": [
+    "wikipedia-objects"
+   ],
+   "spokenFacts": {
+    "size": "Observable universe is about 93 billion light-years across.",
+    "age": "Observable universe is about 13.8 billion years old."
+   }
+  }
+ ]
+}

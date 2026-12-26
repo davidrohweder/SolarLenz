@@ -36,7 +36,11 @@ nonisolated enum Intent: Equatable, Sendable {
     case which(Attribute, more: Bool, among: [String])
     case superlative(Attribute, most: Bool, kind: ObjectKind)
     case count(ObjectKind)
+    case ready(ContentStore.ReadyAnswer)
     case mode(ViewMode)
+    /// Put this in the room.
+    case place(String?)
+    case places(on: String)
     case scale(ScaleStep)
     case zoom(Int)
     case lens(LensLayer?, on: String?)
@@ -44,7 +48,7 @@ nonisolated enum Intent: Equatable, Sendable {
     case timeNow, faster, slower, pause, play
     case journey(String?), next, back, stop, again
     case simpler, more
-    case undo, help, quiz
+    case undo, help, quiz(String?)
     case labels(Bool), orbits(Bool), trueSizes(Bool), sound(Bool)
     case yes, no
     case question(String)
@@ -70,14 +74,31 @@ nonisolated struct TalkContext: Equatable, Sendable {
 nonisolated struct Understanding: Sendable {
     let store: ContentStore
     let index: SearchIndex
+    private let exact: [String: ContentStore.ReadyAnswer]
+    private let ready: [(words: Set<String>, answer: ContentStore.ReadyAnswer)]
+
+    init(store: ContentStore, index: SearchIndex) {
+        (self.store, self.index) = (store, index)
+        exact = Dictionary(store.answers.flatMap { a in a.questions.map { (TextTools.normalize($0), a) } }) { a, _ in a }
+        ready = store.answers.flatMap { a in a.questions.map { (AnswerEngine.content($0), a) } }.filter { !$0.0.isEmpty }
+    }
+
+    /// A ready answer to a question put another way: every important word of ours was said, and few others were.
+    private func ready(for text: String) -> ContentStore.ReadyAnswer? {
+        let said = AnswerEngine.content(text)
+        return ready.filter { $0.words.isSubset(of: said) && $0.words.count >= 2 && Double($0.words.count) / Double(said.count) >= 0.7 }
+            .max { $0.words.count < $1.words.count }?.answer
+    }
 
     func parse(_ text: String, context: TalkContext, now: Date = .now) -> Intent {
         var clean = TextTools.normalize(text)
-        for filler in ["hey solar lens ", "hey solarlenz ", "please ", "can you ", "could you ", "would you ", "i want to ", "i would like to ", "id like to ", "um ", "uh ", "so ", "ok ", "okay "] where clean.hasPrefix(filler) {
+        for filler in ["hey solar lens ", "hey solarlenz ", "hey ", "please ", "can you ", "could you ", "would you ", "i want to ", "i would like to ", "id like to ", "um ", "uh ", "so ", "ok ", "okay "] where clean.hasPrefix(filler) {
             clean = String(clean.dropFirst(filler.count))
         }
         if clean.hasSuffix(" please") { clean = String(clean.dropLast(7)) }
         guard !clean.isEmpty else { return .nothing }
+        // A question the content answers word for word beats any guess about it.
+        if let ready = exact[clean] { return .ready(ready) }
         let words = clean.split(separator: " ").map(String.init)
         func says(_ phrases: String...) -> Bool { phrases.contains { has(clean, $0) } }
         func isJust(_ phrases: String...) -> Bool { phrases.contains(clean) }
@@ -111,21 +132,26 @@ nonisolated struct Understanding: Sendable {
         if says("names", "labels") { if says("hide", "off", "remove", "no") { return .labels(false) }; if says("show", "on", "add") { return .labels(true) } }
         if says("orbits", "orbit lines", "paths") { if says("hide", "off", "remove") { return .orbits(false) }; if starts("show orbits", "show the orbits", "show paths", "show orbit lines", "turn on", "turn orbits on") { return .orbits(true) } }
         if says("true size", "true sizes", "real size", "real sizes", "actual size", "actual sizes", "to scale") { return .trueSizes(!says("off", "hide", "enlarge")) }
-        if says("quiz", "test me", "ask me a question", "ask me questions") { return .quiz }
+        
 
         let mentions = index.mentions(in: words)
+        if says("quiz", "test me", "ask me a question", "ask me questions") { return .quiz(mentions.first.flatMap { pick($0.ids, for: clean) }) }
         // "The moon" alone is Earth's; "Saturn's moons" is about Saturn.
         var named = mentions.compactMap { pick($0.ids, for: clean) }
         if says("moons", "how many moons", "biggest moon", "largest moon") { let rest = named.filter { $0 != "moon" }; named = rest }
         if says("the sun", "around the sun", "from the sun", "from sun", "to the sun"), named.count > 1 { named = named.filter { $0 != "sun" } + ["sun"] }
+        // "Jupiter's moon Io" is about Io; "the Great Red Spot on Jupiter" is about the spot.
+        if named.count == 2, let inner = named.first(where: { n in named.contains { $0 != n && isInside(n, $0) } }), !says("compare", "between", "than", "or", "versus", "vs", "how far") { named = [inner] }
         let pointing = says("this", "that", "it", "its", "there", "here", "them", "the other one", "these")
         let focus = context.focus
 
         // Modes.
-        let toRoom = says("in my room", "in the room", "augmented reality", "in ar", "ar mode", "ar view", "view in ar", "use ar", "on my table", "on the table", "in front of me", "in my house", "real life") || isJust("ar", "a r", "start ar", "open ar")
-        if toRoom { return .mode(.room) }
+        let toRoom = says("in my room", "in the room", "augmented reality", "in ar", "ar mode", "ar view", "view in ar", "use ar", "on my table", "in front of me", "in my house", "in ar mode") || isJust("ar", "a r", "start ar", "open ar")
+        if toRoom || (starts("put", "place") && says("on the table", "here", "in my room", "on the floor")) { return .place(named.first { store.object($0) != nil }) }
         if isJust("2d", "two d", "2 d", "to d", "too d", "flat", "flat map", "two dimensions", "show 2d", "switch to 2d", "go to 2d", "2d mode", "2d view", "go 2d", "in 2d", "show it in 2d", "flat view") { return .mode(.flat) }
         if isJust("3d", "three d", "3 d", "three dimensions", "show 3d", "switch to 3d", "go to 3d", "3d mode", "3d view", "go 3d", "in 3d", "show it in 3d", "free d") { return .mode(.space) }
+
+        if says("landing sites", "craters on", "places on", "what can i see on", "show places", "show pins"), let on = named.first(where: { !(store.object($0)?.features ?? []).isEmpty }) ?? focus { return .places(on: on) }
 
         // Comparing.
         if says("compare", "versus", "vs", "difference between", "compared to", "compared with", "next to") {
@@ -146,6 +172,8 @@ nonisolated struct Understanding: Sendable {
             if among.count == 1, let f = focus, f != among[0] { among.insert(f, at: 0) }
             if among.count >= 2 { return .which(a, more: more, among: Array(among.prefix(2))) }
         }
+        let isCommand = starts("show", "find", "open", "go", "take", "fly", "put", "compare", "visit", "bring", "zoom")
+        if !isCommand, !(named.isEmpty && pointing && attribute(clean) != nil), let r = ready(for: clean) { return .ready(r) }
         if let s = superlative(clean) { return s }
         if starts("how many"), let kind = kind(in: clean), named.isEmpty, !pointing || kind == .planet { return .count(kind) }
 
@@ -154,15 +182,15 @@ nonisolated struct Understanding: Sendable {
         if says("how far", "distance"), let one = named.first, pointing || says("from here"), let f = focus, f != one, says("from " + (index.record(one)?.title.lowercased() ?? "")) || says("to") { return .between(f, one) }
 
         // Lens.
-        if says("look inside", "see inside", "show inside", "show the inside", "cut it open", "open it up", "whats inside", "what is inside", "cross section", "what are the layers", "interior") {
-            return .lens(.interior, on: named.first ?? focus)
+        if says("look inside", "see inside", "show inside", "show the inside", "cut it open", "open it up", "whats inside", "what is inside", "cross section", "what are the layers", "interior", "the layers of", "layers of") {
+            return .lens(.interior, on: named.first { store.object($0) != nil } ?? focus)
         }
         if says("heat map", "temperature map", "thermal", "show temperature", "show the temperature", "show heat") { return .lens(.temperature, on: named.first ?? focus) }
         if says("close the lens", "lens off", "turn off the lens", "outside again", "surface again", "close it up") { return .lens(nil, on: focus) }
 
         // Journeys.
-        if says("tour", "journey", "lesson", "teach me", "guide me", "guided") {
-            return .journey(journey(clean))
+        if says("tour", "journey", "lesson", "teach me", "guide me", "guided"), !starts("what", "how", "why") {
+            return .journey(journey(clean, about: named.first))
         }
 
         // Scale.
@@ -190,7 +218,7 @@ nonisolated struct Understanding: Sendable {
 
         if let a = attribute(clean) {
             // "How far away is Mars" beats a general article, but "why is the sky blue" is a topic.
-            if let named = named.first, store.object(named) != nil { return .attribute(a, of: named) }
+            if let first = named.first(where: { store.object($0) != nil }) { return .attribute(a, of: first) }
             if named.isEmpty, let s = subject, store.object(s) != nil, pointing || isShort(words) { return .attribute(a, of: s) }
         }
 
@@ -212,6 +240,8 @@ nonisolated struct Understanding: Sendable {
 
     // MARK: Pieces
 
+    private func isInside(_ a: String, _ b: String) -> Bool { a.hasPrefix(b + ".") || store.object(a)?.parent == b && b != "sun" }
+
     private func has(_ text: String, _ phrase: String) -> Bool { (" " + text + " ").contains(" " + phrase + " ") }
     private func isShort(_ words: [String]) -> Bool { words.count <= 8 }
 
@@ -220,6 +250,9 @@ nonisolated struct Understanding: Sendable {
         guard ids.count > 1 else { return ids.first }
         func rank(_ id: String) -> Int {
             guard let r = index.record(id) else { return 99 }
+            if case .feature = r { return has(text, "crater") || has(text, "sea") || has(text, "mount") ? 0 : 7 }
+            if case .person = r { return text.hasPrefix("who") ? 0 : 7 }
+            if case .term = r { return 10 }
             if case .topic = r { return has(text, "what") || has(text, "why") || has(text, "how") ? 2 : 6 }
             if case .mission = r { return has(text, "mission") || has(text, "spacecraft") || has(text, "launch") ? 0 : 7 }
             if case .constellation = r { return has(text, "constellation") ? 0 : 9 }
@@ -243,23 +276,24 @@ nonisolated struct Understanding: Sendable {
         if s("how old", "age", "when was it formed", "how long ago did it form", "when did it form", "how was it formed") { return .age }
         if s("who discovered", "who found", "discovered", "when was it found", "discovery", "discoverer") { return .discovery }
         if s("how long is a day", "length of a day", "day length", "how long are days", "long is a day", "how long does it take to spin", "how fast does it spin", "spin", "how long is the day", "rotate", "rotation", "how long is one day") { return .dayLength }
-        if s("how long is a year", "length of a year", "long is a year", "year on", "how long is one year", "how long does it take to orbit", "go around the sun", "go round the sun", "orbit the sun", "how long to orbit", "around the sun", "orbital period", "how long is its year") { return .yearLength }
+        if s("take to go around", "to go around", "how long is a year", "length of a year", "long is a year", "year on", "how long is one year", "how long does it take to orbit", "go around the sun", "go round the sun", "orbit the sun", "how long to orbit", "around the sun", "orbital period", "how long is its year") { return .yearLength }
         if s("gravity", "how much would i weigh", "what would i weigh", "weigh there", "would i weigh", "how high could i jump", "do i weigh") { return .gravity }
-        if s("could i live", "can i live", "could we live", "can we live", "could you live", "live there", "live on", "alive", "is there life", "life on", "aliens", "stand on", "could i stand", "breathe", "survive", "habitable", "walk on") { return .life }
+        if s("could i live", "can i live", "could we live", "can we live", "could you live", "live there", "live on", "alive", "is there life", "life on", "aliens", "stand on", "could i stand", "survive", "habitable", "walk on") { return .life }
         if s("how hot", "how cold", "temperature", "how warm", "is it hot", "is it cold", "hot is", "cold is", "degrees") { return .temperature }
         if s("how big", "how large", "how wide", "how small", "size", "diameter", "radius", "how tall", "big is", "circumference") { return .size }
         if s("how heavy", "mass", "how much does it weigh", "weigh", "heavy is") { return .mass }
         if s("density", "how dense", "would it float", "float in water") { return .density }
         if s("how far", "distance", "how close", "how near", "far away", "far is", "how long would it take to get", "how long does it take to get", "how long to get", "light take") { return .distance }
         if s("escape velocity", "how fast to leave", "how fast would i need to go to leave") { return .escape }
+        if has(t, "how fast") && s("spin") { return .dayLength }
         if s("how fast", "speed", "how quickly", "velocity") { return .speed }
         if s("tilt", "tilted", "seasons", "on its side", "axis") { return .tilt }
-        if s("made of", "made from", "made out of", "atmosphere", "air", "composition", "what gas", "gases", "consist") { return .composition }
+        if s("made of", "made from", "made out of", "atmosphere", "air", "breathe", "composition", "what gas", "gases", "consist") { return .composition }
         if s("inside", "core", "layers", "mantle") { return .inside }
         if s("why is it so bright", "how bright", "brightness", "magnitude", "bright is") { return .brightness }
         if s("what color", "what colour", "why is it red", "why is it blue", "why is it orange", "why is it yellow", "why is it white", "why is it green", "why is it that color", "color", "colour") || (has(t, "why") && s("red", "blue", "orange", "yellow", "white", "green", "brown", "grey", "gray")) { return .color }
         if s("been there", "visited", "missions", "spacecraft", "has anyone been", "sent to", "landed on", "who went", "probes", "rovers") { return .missions }
-        if s("what does it orbit", "does it orbit", "what does it go around", "orbiting") { return .orbits }
+        if s("what does it orbit", "does it orbit", "what does it go around") { return .orbits }
         return nil
     }
 
@@ -291,10 +325,10 @@ nonisolated struct Understanding: Sendable {
         return table.first { has(t, $0.0) || has(t, $0.0 + "s") || has(t, $0.0 + "e") }?.1
     }
 
-    private func journey(_ t: String) -> String? {
+    private func journey(_ t: String, about id: String?) -> String? {
         let asked = Set(TextTools.words(t)).subtracting(TextTools.common).subtracting(["tour", "journey", "lesson", "teach", "guide", "guided", "begin"])
         guard !asked.isEmpty else { return nil }
-        func score(_ l: Lesson) -> Int { asked.intersection(TextTools.words(l.title + " " + (l.goal ?? "") + " " + l.id)).count }
+        func score(_ l: Lesson) -> Int { (id != nil && l.steps.contains { $0.ref == id } ? 2 : 0) + asked.intersection(TextTools.words(l.title + " " + (l.goal ?? "") + " " + l.id)).count }
         return store.lessons.max { score($0) < score($1) }.flatMap { score($0) > 0 ? $0.id : nil }
     }
 

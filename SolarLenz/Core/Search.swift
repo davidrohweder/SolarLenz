@@ -76,10 +76,12 @@ nonisolated final class SearchIndex: Sendable {
         let all = store.allRecords
         for r in all {
             records[r.id] = r
-            let isTerm = if case .term = r { true } else if case .event = r { true } else { false }
-            for (i, alias) in ([r.title] + r.aliases).enumerated() {
+            let isTerm = switch r { case .term, .event: true; default: false }
+            for (i, alias) in ([r.title] + r.aliases + (store.terms[r.id] ?? [])).enumerated() {
                 var forms = [TextTools.normalize(alias)]
                 if forms[0].hasPrefix("the ") { forms.append(String(forms[0].dropFirst(4))) }
+                // "What is a pulsar" should find "pulsars", but "moons" must never mean the Moon.
+                if case .object = r {} else if forms[0].count > 4 { forms.append(forms[0].hasSuffix("s") ? String(forms[0].dropLast()) : forms[0] + "s") }
                 for form in forms where !form.isEmpty {
                     if !(exact[form]?.contains(r.id) ?? false) { exact[form, default: []].append(r.id) }
                     if !isTerm { names.append(Name(text: form, joined: form.replacingOccurrences(of: " ", with: ""), sound: TextTools.sound(form), id: r.id, isMain: i == 0)) }
@@ -143,7 +145,7 @@ nonisolated final class SearchIndex: Sendable {
         var found: [Mention] = [], i = 0
         while i < words.count {
             var best: Mention?
-            for n in stride(from: min(5, words.count - i), through: 1, by: -1) {
+            for n in stride(from: min(7, words.count - i), through: 1, by: -1) {
                 let part = Array(words[i..<(i + n)]), text = part.joined(separator: " ")
                 if let ids = exact[text], ids.contains(where: { isPlaceOrTopic($0) }) {
                     best = Mention(ids: ids.filter(isPlaceOrTopic), range: i..<(i + n), score: 1)
@@ -161,7 +163,7 @@ nonisolated final class SearchIndex: Sendable {
         return found
     }
 
-    private func isPlaceOrTopic(_ id: String) -> Bool { !id.hasPrefix("term-") && !id.hasPrefix("event-") }
+    private func isPlaceOrTopic(_ id: String) -> Bool { !id.hasPrefix("event-") }
 
     private func near(_ words: [String], from i: Int) -> Mention? {
         var best: Mention?

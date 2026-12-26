@@ -56,8 +56,7 @@ nonisolated enum Say {
     static func ratio(_ r: Double, _ adjective: String, than other: String) -> String {
         switch r {
         case 0.97...1.03: "almost exactly as \(adjective) as \(other)"
-        case 1.03..<1.95: "about \(number((r - 1) * 100, digits: 2)) percent more, compared with \(other)"
-        case 1.95...: "about \(number(r, digits: r < 10 ? 2 : 3)) times as \(adjective) as \(other)"
+        case 1.03...: "about \(number(r, digits: r < 10 ? 2 : 3)) times as \(adjective) as \(other)"
         case 0.45..<0.55: "about half as \(adjective) as \(other)"
         case 0.3..<0.37: "about a third as \(adjective) as \(other)"
         case 0.23..<0.28: "about a quarter as \(adjective) as \(other)"

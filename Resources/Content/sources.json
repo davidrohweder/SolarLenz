@@ -1,0 +1,96 @@
+{
+ "formatVersion": 1,
+ "items": [
+  {
+   "id": "jpl-ssd",
+   "title": "JPL Solar System Dynamics: orbital elements and satellite data",
+   "url": "https://ssd.jpl.nasa.gov/",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "nssdc",
+   "title": "NASA Planetary Fact Sheets",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+   "consulted": false,
+   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+  },
+  {
+   "id": "nasa-moons",
+   "title": "NASA Space Place: How many moons does each planet have? (updated July 2026)",
+   "url": "https://spaceplace.nasa.gov/how-many-moons/en/",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "nasa-science",
+   "title": "NASA Science",
+   "url": "https://science.nasa.gov/",
+   "consulted": false,
+   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+  },
+  {
+   "id": "usgs-names",
+   "title": "IAU Gazetteer of Planetary Nomenclature (USGS)",
+   "url": "https://planetarynames.wr.usgs.gov/",
+   "consulted": false,
+   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+  },
+  {
+   "id": "nasa-exoplanet-archive",
+   "title": "NASA Exoplanet Archive (count of 6,488 dated 17 December 2026)",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "simbad",
+   "title": "SIMBAD astronomical database",
+   "url": "https://simbad.cds.unistra.fr/",
+   "consulted": false,
+   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+  },
+  {
+   "id": "esa-hera",
+   "title": "ESA: Hera closes in on worldlet in motion (17 December 2026)",
+   "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "nasa-voyager",
+   "title": "NASA Voyager blog (10 December 2026)",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "planetary-society",
+   "title": "The Planetary Society: Tianwen-2 has collected a sample (8 December 2026)",
+   "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "wikipedia-objects",
+   "title": "Wikipedia articles on individual objects (CC BY-SA; facts only)",
+   "url": "https://en.wikipedia.org/",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "wikipedia-missions",
+   "title": "Wikipedia mission articles and 2026 in spaceflight (facts only)",
+   "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
+  },
+  {
+   "id": "wikipedia-topics",
+   "title": "General astronomy references",
+   "url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
+   "consulted": false,
+   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+  }
+ ]
+}
