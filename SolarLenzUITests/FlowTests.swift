@@ -27,7 +27,7 @@ final class FlowTests: XCTestCase {
         XCTAssertTrue(app.buttons["type"].waitForExistence(timeout: 20))
         app.buttons["type"].tap()
         let field = app.textFields["question"]
-        XCTAssertTrue(field.waitForExistence(timeout: 10))
+        XCTAssertTrue(field.waitForExistence(timeout: 10), app.debugDescription.components(separatedBy: "\n").filter { $0.contains("label:") }.map { $0.trimmingCharacters(in: .whitespaces) }.joined(separator: " / "))
         field.tap()
         field.typeText("how many moons does saturn have\n")
         let answer = app.staticTexts["answer"]

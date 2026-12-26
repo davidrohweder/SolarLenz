@@ -136,6 +136,9 @@ final class SpaceScene {
             let angle = Double(SeededRandom(o.id).peek() % 628) / 100
             let r = (inner + outer) / 2
             spot = Self.squeeze([r * cos(angle), r * sin(angle), 0])
+        } else if let outer = o.region?.outerAu {
+            // A bubble around everything is named at its edge, not on the Sun.
+            spot = Self.squeeze([0, -outer, 0])
         }
         label.position = spot
         add(MapNode(o, entity: label, world: nil, radius: 0.35, rank: 5), to: .solar)
