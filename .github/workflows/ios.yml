@@ -16,10 +16,18 @@ jobs:
       - name: Build
         run: |
           set -o pipefail
-          xcodebuild build -project SolarLenz.xcodeproj -scheme SolarLenz -destination 'generic/platform=iOS Simulator' \
+          xcodebuild build-for-testing -project SolarLenz.xcodeproj -scheme SolarLenz -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error|warning: .*SolarLenz|failed" build.log | sort -u | head -80; tail -5 build.log; exit 1; }
           grep -E "SolarLenz/.*warning:" build.log | sort -u | head -40 || true
+      - name: Unit tests
+        run: |
+          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
+            -only-testing:SolarLenzTests -parallel-testing-enabled NO > test.log 2>&1 || FAILED=1
+          grep -E "^VOICE|error: -|error:|Executed|Test Case.*(failed)" test.log | sort -u | cut -c1-600 | head -90
+          exit ${FAILED:-0}
       - name: Screens
+        if: ${{ !cancelled() }}
         run: |
           UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
           tools/shots.sh build/Build/Products/Debug-iphonesimulator/SolarLenz.app "$UDID" "spike|"

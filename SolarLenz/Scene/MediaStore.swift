@@ -21,7 +21,8 @@ final class MediaStore {
     private let images = NSCache<NSString, UIImage>()
 
     private init() {
-        root = Bundle.main.url(forResource: "Media", withExtension: nil) ?? Bundle.main.bundleURL
+        let root = Bundle.main.url(forResource: "Media", withExtension: nil) ?? Bundle.main.bundleURL
+        self.root = root
         struct Manifest: Codable { var assets: [MediaAsset] }
         struct Visuals: Codable { var visuals: [String: Visual] }
         func read<T: Decodable>(_ name: String, _ type: T.Type) -> T? {
