@@ -31,6 +31,7 @@ app = {
     "INFOPLIST_KEY_CFBundleDisplayName": "SolarLenz",
     "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.education",
     "INFOPLIST_KEY_NSCameraUsageDescription": "SolarLenz uses the camera to place planets in your room.",
+    "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription": "SolarLenz uses your location to work out which stars and planets are above you. It stays on your phone.",
     "INFOPLIST_KEY_NSMicrophoneUsageDescription": "SolarLenz listens when you tap Ask, so you can ask questions out loud.",
     "INFOPLIST_KEY_NSSpeechRecognitionUsageDescription": "SolarLenz turns your question into text so it can answer.",
     "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",

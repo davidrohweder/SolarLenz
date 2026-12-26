@@ -8,7 +8,6 @@ NASA material is used under the NASA media guidelines. NASA, ESA and the other b
 
 - **Solar System Scope (solarsystemscope.com), CC BY 4.0**. License: CC BY 4.0. Used for: jupiter, mars, mercury, neptune, sun, uranus. Source: Solar System Scope textures, by INOVE, based on NASA elevation and imagery data (https://www.solarsystemscope.com/textures/). Changes: Resized; Colour regraded using the Viking colour mosaic (NASA/JPL/USGS); normal map derived from the image; Resized; normal map derived from brightness; Recoloured to the pale blue found by the 2024 reanalysis of Voyager images; Resized and colour-graded; Colour regraded.
 - **Solar System Scope (solarsystemscope.com) and Nestaeric, CC BY 4.0**. License: CC BY 4.0. Used for: saturn. Source: Solar System Scope textures, by INOVE, based on NASA elevation and imagery data (https://www.solarsystemscope.com/textures/). Changes: Blended with a Saturn map by Nestaeric (CC BY 4.0), which adds the polar caps.
-- **Kevin M. Loch, data ESA/Gaia/DPAC, CC BY-SA 4.0**. License: CC BY-SA 4.0. Used for: milky-way, starfield. Source: Milky Way 360 by Kevin M. Loch, rendered with bsrender from Gaia EDR3 (https://commons.wikimedia.org/wiki/File:Milky_Way_360_equirectangular_rendering_with_foreground_stars_removed.png). Changes: Turned to equatorial coordinates, resized, contrast adjusted; Turned to equatorial coordinates, resized, contrast adjusted, stars and constellation data from d3-celestial drawn in.
 - **Olaf Frohn, d3-celestial, BSD-3-Clause**. License: BSD-3-Clause. Used for: constellation-lines, stars. Source: d3-celestial 0.7.35 by Olaf Frohn (Hipparcos and XHIP catalogues) (https://github.com/ofrohn/d3-celestial). Changes: Filtered and converted to a compact format.
 - **Simon Porter, CC BY 4.0**. License: CC BY 4.0. Used for: hydra, nix. Source: Shape model by Simon Porter (https://doi.org/10.6084/m9.figshare.12779975.v1); Shape model by Simon Porter (https://doi.org/10.6084/m9.figshare.12779948.v1). Changes: Smoothed, fine relief added, illustrated surface.
 
@@ -39,11 +38,10 @@ CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. The two sky pictu
 
 ## Made for SolarLenz
 
-All sounds, all deep-space art, exoplanets, star surfaces, unphotographed worlds, invented small-body surfaces and every spacecraft except the ISS were made by computer programs written for SolarLenz. They use no third-party material.
+All sounds, the glow of the Milky Way, all deep-space art, exoplanets, star surfaces, unphotographed worlds, invented small-body surfaces and every spacecraft except the ISS were made by computer programs written for SolarLenz. They use no third-party material.
 
 ## d3-celestial license text
 
-```
 Copyright (c) 2015, Olaf Frohn
 All rights reserved.
 
@@ -56,4 +54,3 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-```

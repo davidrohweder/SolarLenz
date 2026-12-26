@@ -125,7 +125,26 @@ final class MapOverlay: UIView {
         labels[l.id] = v
         return v
     }
+    /// Changes a name that is already showing, such as one with a distance that counts down.
+    func setText(_ text: String, for id: String) {
+        guard let v = labels[id], v.text != text else { return }
+        v.text = text
+        v.sizeToFit()
+    }
     func resetLabels() { labels.values.forEach { $0.removeFromSuperview() }; labels = [:] }
+
+    private let pins = CAShapeLayer(), chosenPin = CAShapeLayer()
+    func drawPins(_ points: [(CGPoint, Bool)], color: UIColor) {
+        if pins.superlayer == nil { for l in [pins, chosenPin] { l.actions = ["path": NSNull()]; layer.insertSublayer(l, at: 0) } }
+        for (l, chosen) in [(pins, false), (chosenPin, true)] {
+            let path = CGMutablePath(), r: CGFloat = chosen ? 4.5 : 3
+            for (p, c) in points where c == chosen { path.addEllipse(in: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2)) }
+            l.path = path
+            l.fillColor = chosen ? color.cgColor : UIColor.white.withAlphaComponent(0.9).cgColor
+            l.strokeColor = UIColor.black.withAlphaComponent(0.6).cgColor
+            l.lineWidth = 1
+        }
+    }
 
     /// The ring that shows what "this" means. It closes in while someone holds their finger down.
     func drawPointer(at p: CGPoint?, radius: CGFloat, color: UIColor, isHeld: Bool) {

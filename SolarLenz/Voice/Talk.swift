@@ -77,6 +77,13 @@ final class Talk {
         if heard.isEmpty { let id = context.target; Task { try? await Task.sleep(for: .milliseconds(450)); if self.state == .listening, self.heard.isEmpty { self.session?.cancel(); self.listener.cancel(); if let id { self.respond(to: "What is this?", intent: .identify(id)) } } else { self.finishListening() } } } else { finishListening() }
     }
 
+    /// Touching something in the room says what it is, in words on screen and aloud.
+    func point(at id: String) {
+        cameFromKeys = true
+        context.target = id
+        respond(to: "What is this?", intent: .identify(id))
+    }
+
     func close() {
         session?.cancel()
         reply?.cancel()
@@ -111,9 +118,19 @@ final class Talk {
     /// Names worth expecting: what is on screen first, then the best known.
     private var vocabulary: [String] {
         let store = explorer.store
-        let near = [context.focus].compactMap { $0 }.flatMap { id in [id] + store.children(of: id).prefix(12).map(\.id) }.compactMap(store.object)
-        return near.flatMap { [$0.name] + ($0.features ?? []).prefix(10).map(\.name) } + store.objects.filter { $0.kind == .planet || $0.kind == .dwarfPlanet || ($0.radiusKm ?? 0) > 400 && $0.kind == .moon }.map(\.name)
-            + ["SolarLenz", "Betelgeuse", "Andromeda", "Proxima Centauri", "TRAPPIST", "Pleiades", "Kuiper belt", "Oort cloud", "exoplanet", "nebula"]
+        var names: [String] = []
+        if let id = context.focus {
+            let near: [String] = [id] + store.children(of: id).prefix(12).map(\.id)
+            for o in near.compactMap({ store.object($0) }) {
+                names.append(o.name)
+                names += (o.features ?? []).prefix(10).map(\.name)
+            }
+        }
+        for o in store.objects {
+            let isBigMoon = o.kind == .moon && (o.radiusKm ?? 0) > 400
+            if o.kind == .planet || o.kind == .dwarfPlanet || isBigMoon { names.append(o.name) }
+        }
+        return names + ["SolarLenz", "Betelgeuse", "Andromeda", "Proxima Centauri", "TRAPPIST", "Pleiades", "Kuiper belt", "Oort cloud", "exoplanet", "nebula"]
     }
 
     private func run(isFollowUp: Bool) async {
@@ -289,10 +306,10 @@ final class Talk {
             x.zoom(n)
             return (nil, n > 0 ? "Zooming in" : "Zooming out")
         case .lens(let layer, let id):
-            guard let layer else { x.undoable { if case .lens? = x.cover { x.cover = nil } }; return (nil, "Lens closed") }
+            guard let layer else { x.undoable { x.roomLens = nil; if case .lens? = x.cover { x.cover = nil } }; return (nil, "Lens closed") }
             guard let id = id ?? Optional(x.selection), let o = x.store.object(id) else { return nil }
             guard layer == .interior ? o.layers?.isEmpty == false : o.physical?.temperatureC != nil || o.physical?.temperatureK != nil else { return nil }
-            x.undoable { x.select(id); x.lensLayer = layer; if case .room? = x.cover {} else { x.cover = .lens(id) } }
+            x.undoable { x.select(id); x.lensLayer = layer; if case .room? = x.cover { x.cover = .room(.oneWorld); x.roomLens = layer } else { x.cover = .lens(id) } }
             return (e.attribute(layer == .interior ? .inside : .temperature, of: id, level: level), layer == .interior ? "Looking inside \(o.nameInSentence)" : "Showing temperature")
         case .date(let d):
             x.undoable { x.setDate(d); if x.cover == nil { x.show(x.mode) } }

@@ -18,7 +18,8 @@ nonisolated enum RoomLayout: String, CaseIterable, Identifiable, Codable, Sendab
 
 nonisolated enum Cover: Hashable, Identifiable, Sendable {
     case room(RoomLayout), lens(String), journey(String), quiz(String)
-    var id: Self { self }
+    /// One room for every layout, so that changing layout doesn't restart the camera.
+    var id: String { switch self { case .room: "room"; case .lens(let o): "lens-" + o; case .journey(let l): "journey-" + l; case .quiz(let a): "quiz-" + a } }
 }
 
 /// The one place that knows what is on screen. Touch, voice, links and Siri all change it through the same functions,
@@ -39,6 +40,8 @@ final class Explorer {
     var mode: ViewMode = .space
     var scale: ScaleStep = .solarSystem
     var lensLayer: LensLayer = .interior
+    /// The Lens in the room, when it is on.
+    var roomLens: LensLayer?
     var showsTime = false
     var showsSettings = false
     /// Bumped to ask the map to fly to the selection, even if it is already selected.
@@ -273,4 +276,12 @@ final class Preferences {
     func finish(_ lesson: String) { finished.insert(lesson) }
     func remember(search id: String) { recent = Array(([id] + recent.filter { $0 != id }).prefix(8)) }
     func clearRecent() { recent = [] }
+}
+
+extension Preferences {
+    /// Forgets everything, for tests.
+    func reset() {
+        (level, hasChosenLevel, showsLabels, showsOrbits, trueSizes) = (.student, false, true, true, false)
+        clearRecent()
+    }
 }

@@ -2027,40 +2027,6 @@
    "height": 512
   },
   {
-   "path": "sky/milky-way.jpg",
-   "id": "milky-way",
-   "kind": "sky",
-   "role": "background",
-   "source": "Milky Way 360 by Kevin M. Loch, rendered with bsrender from Gaia EDR3",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milky_Way_360_equirectangular_rendering_with_foreground_stars_removed.png",
-   "license": "CC BY-SA 4.0",
-   "credit": "Kevin M. Loch, data ESA/Gaia/DPAC, CC BY-SA 4.0",
-   "basis": "processed",
-   "changes": "Turned to equatorial coordinates, resized, contrast adjusted",
-   "note": "Share-alike covers this picture only, not the app",
-   "bytes": 1061736,
-   "sha256": "3c4d8a3eed5939201849a0c77281aae7be797e640b6ef1e262ac67772d0c30dc",
-   "width": 4096,
-   "height": 2048
-  },
-  {
-   "path": "sky/starfield.jpg",
-   "id": "starfield",
-   "kind": "sky",
-   "role": "background",
-   "source": "Milky Way 360 by Kevin M. Loch, rendered with bsrender from Gaia EDR3",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milky_Way_360_equirectangular_rendering_with_foreground_stars_removed.png",
-   "license": "CC BY-SA 4.0",
-   "credit": "Kevin M. Loch, data ESA/Gaia/DPAC, CC BY-SA 4.0",
-   "basis": "processed",
-   "changes": "Turned to equatorial coordinates, resized, contrast adjusted, stars and constellation data from d3-celestial drawn in",
-   "note": "Share-alike covers this picture only, not the app",
-   "bytes": 1394890,
-   "sha256": "ec7f34d540b1e67f0ccb929645bf4b454cdf28e2bd303a947d81cda022a00ee6",
-   "width": 4096,
-   "height": 2048
-  },
-  {
    "path": "sky/stars.json",
    "id": "stars",
    "kind": "data",
@@ -2348,23 +2314,6 @@
    "sha256": "efd4f6a75b5f104799c0adc9806559d2e9adaf9d33f980868d2cdc85d9e71dca"
   },
   {
-   "path": "models/globe.usdz",
-   "id": "globe",
-   "kind": "model",
-   "role": "body",
-   "basis": "illustration",
-   "source": "SolarLenz",
-   "sourceUrl": "",
-   "license": "Original work made for SolarLenz, no third-party rights",
-   "credit": "",
-   "changes": "",
-   "note": "Plain unit sphere",
-   "triangles": 16128,
-   "longestSideMeters": 1,
-   "bytes": 270480,
-   "sha256": "9924617361fc596c676d33b1c11b5d57afb82549cf24615267c2c05473a76616"
-  },
-  {
    "path": "models/halley.usdz",
    "id": "halley",
    "kind": "model",
@@ -2556,23 +2505,6 @@
    "sha256": "3655ab9c880eb19f41f98459662eff5115a9751f1843533f242d1b33d2565d2d"
   },
   {
-   "path": "models/jupiter.usdz",
-   "id": "jupiter",
-   "kind": "model",
-   "role": "body",
-   "source": "Solar System Scope textures, by INOVE, based on NASA elevation and imagery data",
-   "sourceUrl": "https://www.solarsystemscope.com/textures/",
-   "license": "CC BY 4.0",
-   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0",
-   "basis": "processed",
-   "changes": "Resized",
-   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
-   "triangles": 37760,
-   "longestSideMeters": 1,
-   "bytes": 1054961,
-   "sha256": "3479ab08d51a5d589859d942289289b1dba2fe14d1acca1df37537ce7417a5aa"
-  },
-  {
    "path": "models/larissa.usdz",
    "id": "larissa",
    "kind": "model",
@@ -2640,23 +2572,6 @@
    "longestSideMeters": 1,
    "bytes": 718094,
    "sha256": "3475d4aa1abf5e0d01162e39a51f8e05bae3db2b8aa9489d255e60542702f04f"
-  },
-  {
-   "path": "models/neptune.usdz",
-   "id": "neptune",
-   "kind": "model",
-   "role": "body",
-   "source": "Solar System Scope textures, by INOVE, based on NASA elevation and imagery data",
-   "sourceUrl": "https://www.solarsystemscope.com/textures/",
-   "license": "CC BY 4.0",
-   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0",
-   "basis": "processed",
-   "changes": "Recoloured to the pale blue found by the 2024 reanalysis of Voyager images",
-   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
-   "triangles": 37760,
-   "longestSideMeters": 1,
-   "bytes": 659522,
-   "sha256": "492cd9b8870356e88f80a94b8adb6201d3bf661a74371448cde97a6c777645bb"
   },
   {
    "path": "models/new-horizons.usdz",
@@ -2865,23 +2780,6 @@
    "sha256": "d4a131a3573df7e3b9286c96f4163244b64e1c6fe668b109830a1135ea68b4a8"
   },
   {
-   "path": "models/saturn.usdz",
-   "id": "saturn",
-   "kind": "model",
-   "role": "body",
-   "source": "Solar System Scope textures, by INOVE, based on NASA elevation and imagery data",
-   "sourceUrl": "https://www.solarsystemscope.com/textures/",
-   "license": "CC BY 4.0",
-   "credit": "Solar System Scope (solarsystemscope.com) and Nestaeric, CC BY 4.0",
-   "basis": "processed",
-   "changes": "Blended with a Saturn map by Nestaeric (CC BY 4.0), which adds the polar caps",
-   "note": "Globe with rings, uses the same map as the texture",
-   "triangles": 37760,
-   "longestSideMeters": 1,
-   "bytes": 809480,
-   "sha256": "aa2acba96e4f81f66fddeef664957ebd299cb9f0bcadd24d86e2eb5081c82cfd"
-  },
-  {
    "path": "models/small-dark.usdz",
    "id": "small-dark",
    "kind": "model",
@@ -3006,23 +2904,6 @@
    "longestSideMeters": 1,
    "bytes": 460762,
    "sha256": "99ab39d383ca3cf98a474f1215cbfc06d5b85dfc4e34da05a1dc0ddb634888f4"
-  },
-  {
-   "path": "models/uranus.usdz",
-   "id": "uranus",
-   "kind": "model",
-   "role": "body",
-   "source": "Solar System Scope textures, by INOVE, based on NASA elevation and imagery data",
-   "sourceUrl": "https://www.solarsystemscope.com/textures/",
-   "license": "CC BY 4.0",
-   "credit": "Solar System Scope (solarsystemscope.com), CC BY 4.0",
-   "basis": "processed",
-   "changes": "Colour regraded",
-   "note": "Globe with rings, uses the same map as the texture. Rings are drawn and brightened",
-   "triangles": 37760,
-   "longestSideMeters": 1,
-   "bytes": 644188,
-   "sha256": "1590a7b4a3594af05843e9b033a4113f7fd9046a43b6d9917314dc9cca2e5ba6"
   },
   {
    "path": "models/voyager.usdz",

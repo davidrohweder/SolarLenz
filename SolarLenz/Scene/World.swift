@@ -244,6 +244,22 @@ final class World {
         inside = e
     }
 
+    /// Venus and Titan hide their ground under cloud. This swaps the map for what radar and infrared have seen.
+    func showGround(_ on: Bool) async {
+        let media = MediaStore.shared
+        guard let url = media.texture(object.id, on ? "surface" : "color"), let t = await MaterialLibrary.shared.texture(url) else { return }
+        edit(globe) {
+            try? $0.setParameter(name: "ColorMap", value: .textureResource(t))
+            try? $0.setParameter(name: "Air", value: .float(on ? 0.15 : airStyle?.strength ?? 0))
+        }
+        air?.isEnabled = !on
+        guard on, let relief = media.texture(object.id, "surface_normal"), let n = await MaterialLibrary.shared.texture(relief, raw: true) else {
+            edit(globe) { try? $0.setParameter(name: "Relief", value: .float(0)) }
+            return
+        }
+        edit(globe) { try? $0.setParameter(name: "NormalMap", value: .textureResource(n)); try? $0.setParameter(name: "Relief", value: .float(1)) }
+    }
+
     var hasInterior: Bool { !(object.layers ?? []).isEmpty }
     var hasTemperature: Bool { object.physical?.temperatureC != nil || object.physical?.temperatureK != nil }
 
