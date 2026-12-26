@@ -12,7 +12,7 @@ struct SpaceMapView: UIViewRepresentable {
 
     func makeUIView(context: Context) -> SpaceMapUIView { SpaceMapUIView(explorer, talk) }
     func updateUIView(_ view: SpaceMapUIView, context: Context) {
-        view.overlay.insetTop = top
+        if view.overlay.insetTop != top { view.overlay.insetTop = top; view.setNeedsLayout() }
         view.overlay.insetBottom = bottom
         view.isActive = isActive
     }
@@ -82,7 +82,7 @@ final class SpaceMapUIView: UIView, UIGestureRecognizerDelegate {
     override func layoutSubviews() {
         super.layoutSubviews()
         // The title and the zoom buttons stand here.
-        overlay.reserved = [CGRect(x: 0, y: safeAreaInsets.top + 68, width: 250, height: 90), CGRect(x: bounds.width - 80, y: safeAreaInsets.top + 68, width: 80, height: 160)]
+        overlay.reserved = [CGRect(x: 0, y: 0, width: 260, height: overlay.insetTop + 90), CGRect(x: bounds.width - 80, y: 0, width: 80, height: overlay.insetTop + 170)]
         guard bounds.height > 100, bounds.width > 100, !isPlaced else { return }
         isPlaced = true
         rig.set(home(explorer.scale))

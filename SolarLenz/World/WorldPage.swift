@@ -59,6 +59,8 @@ struct WorldPage: View {
                 WorldStage(object: object, control: control, showsPlaces: showsPlaces, place: place, fill: 0.74,
                            onTouch: { f in withAnimation(Theme.tap) { place = f?.id }; if f != nil { SoundStage.shared.play(.select) } },
                            onHold: { talk.beginHold(target: $0) }, onRelease: { talk.endHold() })
+                    // Keeps the caption readable over bright suns, and ends their glow softly.
+                    .overlay(alignment: .bottom) { LinearGradient(colors: [.clear, .black.opacity(0.75), .black], startPoint: .top, endPoint: .bottom).frame(height: 96).allowsHitTesting(false) }
             } else if let image = MediaStore.shared.image(MediaStore.shared.visual(object.id)?.art, maxPixels: 1400) {
                 Color.black.overlay { Image(uiImage: image).resizable().scaledToFill() }.clipped()
                     .overlay(LinearGradient(colors: [.clear, .black], startPoint: .center, endPoint: .bottom))

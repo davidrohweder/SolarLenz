@@ -71,7 +71,8 @@ nonisolated struct AnswerEngine: Sendable {
         case .rings: "rings"
         default: nil
         }
-        if let key, var line = o.spokenFact(key, miles: miles) {
+        // Sizes in miles come from the exact radius, so that they match the figure on the page.
+        if let key, !(a == .size && miles && o.radiusKm != nil), var line = o.spokenFact(key, miles: miles) {
             if a == .gravity, let weight = o.spokenFact("weight", miles: miles) { line += " " + weight }
             return answer(line, o)
         }

@@ -4,6 +4,7 @@ struct RootView: View {
     @Environment(Explorer.self) private var explorer
     @Environment(Talk.self) private var talk
     @Environment(Preferences.self) private var prefs
+    @State private var isSettled = false
 
     var body: some View {
         @Bindable var explorer = explorer
@@ -32,7 +33,9 @@ struct RootView: View {
         .tint(Theme.sunlight)
         .preferredColorScheme(.dark)
         .onChange(of: ambience, initial: true) { _, names in SoundStage.shared.setAmbience(names) }
-        .onOpenURL { explorer.open($0) }
+        // A page pushed before the map has first been drawn would keep an empty 3D view, so a link that starts the app waits a moment.
+        .onOpenURL { url in Task { if !isSettled { try? await Task.sleep(for: .seconds(1)) }; explorer.open(url) } }
+        .task { try? await Task.sleep(for: .seconds(1)); isSettled = true }
     }
 
     private func stack(_ tab: AppTab, @ViewBuilder _ root: () -> some View) -> some View {

@@ -112,7 +112,7 @@ struct Today {
             return (n, e)
         }.min { $0.0 < $1.0 }
         if let (n, e) = coming, n <= 30 {
-            return Today(when: n == 0 ? "Tonight" : n == 1 ? "Tomorrow" : "In \(n) days", title: e.title, text: ([e.text, e.where.map { "Seen from \($0)." }] as [String?]).compactMap { $0 }.joined(separator: " "), link: nil)
+            return Today(when: n == 0 ? "Tonight" : n == 1 ? "Tomorrow" : "In \(n) days", title: e.title, text: ([e.text, e.where.map { "Where to see it: \($0)." }] as [String?]).compactMap { $0 }.joined(separator: " "), link: nil)
         }
         // Otherwise, where a planet is.
         let engine = AnswerEngine(store: store, index: Explorer.shared.index, miles: Preferences.shared.miles)
