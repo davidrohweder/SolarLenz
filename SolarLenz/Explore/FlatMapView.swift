@@ -29,7 +29,7 @@ struct FlatMapView: View {
     }
 }
 
-private struct FlatDot: Identifiable { var id: String; var name: String; var point: CGPoint; var radius: CGFloat; var color: Color }
+private struct FlatDot: Identifiable { var id: String; var name: String; var point: CGPoint; var radius: CGFloat; var color: Color; var label = CGPoint.zero }
 
 /// Orbits seen from above, evenly spread so that every one can be seen. Each planet is on its true side of the Sun.
 private struct FlatOrder: View {
@@ -70,6 +70,16 @@ private struct FlatOrder: View {
             let big: CGFloat = (o.radiusKm ?? 0) > 20_000 ? 12 : (o.radiusKm ?? 0) > 4_000 ? 8 : 6
             dots.append(FlatDot(id: o.id, name: o.name, point: CGPoint(x: c.x + r * cos(a), y: c.y - r * sin(a)), radius: big, color: Color(hex: o.color)))
         }
+        // Names go where they cover nothing: below, right, left or above.
+        var taken = dots.map { CGRect(x: $0.point.x - $0.radius, y: $0.point.y - $0.radius, width: $0.radius * 2, height: $0.radius * 2) }
+        for i in dots.indices {
+            let d = dots[i], w = CGFloat(d.name.count) * 7.6, h: CGFloat = 17, out = d.radius + 5
+            let spots = [CGPoint(x: 0, y: out + h / 2), CGPoint(x: out + w / 2, y: 0), CGPoint(x: -out - w / 2, y: 0), CGPoint(x: 0, y: -out - h / 2)]
+            func box(_ s: CGPoint) -> CGRect { CGRect(x: d.point.x + s.x - w / 2, y: d.point.y + s.y - h / 2, width: w, height: h) }
+            let free = spots.first { s in let b = box(s); return b.minX > 2 && b.maxX < size.width - 2 && !taken.contains { $0.intersects(b) } } ?? spots[0]
+            dots[i].label = free
+            taken.append(box(free))
+        }
         return dots
     }
 }
@@ -84,7 +94,7 @@ private struct FlatButton: View {
         }
         .buttonStyle(.plain)
         .overlay(alignment: .center) {
-            Text(dot.name).font(.footnote.weight(explorer.selection == dot.id ? .bold : .medium)).foregroundStyle(ink).fixedSize().offset(y: dot.radius + 11).allowsHitTesting(false)
+            Text(dot.name).font(.footnote.weight(explorer.selection == dot.id ? .bold : .medium)).foregroundStyle(ink).fixedSize().offset(x: dot.label.x, y: dot.label.y).allowsHitTesting(false)
         }
         .position(dot.point)
         .accessibilityLabel(dot.name)

@@ -226,3 +226,16 @@ def rings():
 pathlib.Path("Resources/Shaders").mkdir(parents=True, exist_ok=True)
 for make in (world, star, air, clouds, rings):
     make()
+
+
+def lab():
+    g = Graph("LabConst"); g.finish(g.color("Tint", (1, 0.5, 0.1)))
+    g = Graph("LabTex"); g.finish(g.texture("ColorMap"))
+    g = Graph("LabCut"); g.finish(g.texture("ColorMap"), g.clamp(g.param("Cover", "float", 1)), 0.5)
+    g = Graph("LabNormal"); n = g.normal(); x, y, z = g.split(n, "vector3", 0); g.finish(g.combine("color3", x * 0.5 + 0.5, y * 0.5 + 0.5, z * 0.5 + 0.5))
+    g = Graph("LabPosition"); x, y, z = g.split(g.position(), "vector3", 0); g.finish(g.combine("color3", x * 0.5 + 0.5, y * 0.5 + 0.5, z * 0.5 + 0.5))
+    g = Graph("LabCamera"); f = g.clamp(g.dot(g.normal(), g.norm(g.camera() - g.position()))); g.finish(g.splat(f, "color3"))
+    g = Graph("LabFive"); g.finish((g.texture("ColorMap") + g.texture("ThermalMap") + g.texture("NightMap")) * 0.4 + g.texture("RoughnessMap") * 0.1)
+
+
+lab()

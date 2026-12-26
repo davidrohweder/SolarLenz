@@ -51,6 +51,9 @@ nonisolated struct AnswerEngine: Sendable {
     // MARK: One property
 
     func attribute(_ a: Attribute, of id: String, level: ReadingLevel = .student, now: Date = .now) -> Answer? {
+        if a == .size, case .feature(let f, let on)? = index.record(id), let km = f.diameterKm {
+            return Answer(text: "\(f.name) is about \(Say.distance(km: km, miles: miles)) across.", about: [id, on.id], sources: on.sources ?? [])
+        }
         guard let o = object(id) else { return nil }
         let p = o.physical, name = subject(o), earth = object("earth")
         // The content's own sentence, when there is one. Distances are worked out for today instead.

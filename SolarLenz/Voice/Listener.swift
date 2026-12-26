@@ -87,7 +87,7 @@ final class Listener {
         node.removeTap(onBus: 0)
         // Runs on the audio thread: it touches only what it captures.
         node.installTap(onBus: 0, bufferSize: 1024, format: native, block: Self.tap(converter, continuation) { [weak self] loud in
-            Task { @MainActor in
+            Task { @MainActor [weak self] in
                 guard let self else { return }
                 self.level = self.level * 0.55 + loud * 0.45
                 self.averageLevel = self.averageLevel * 0.97 + loud * 0.03

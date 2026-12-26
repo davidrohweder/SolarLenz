@@ -84,19 +84,21 @@ nonisolated struct Understanding: Sendable {
     }
 
     /// A ready answer to a question put another way: every important word of ours was said, and few others were.
-    private func ready(for text: String) -> ContentStore.ReadyAnswer? {
-        let said = AnswerEngine.content(text)
-        return ready.filter { $0.words.isSubset(of: said) && $0.words.count >= 2 && Double($0.words.count) / Double(said.count) >= 0.7 }
+    /// `names` are the words that name something: an answer that leaves one out is about something else.
+    private func ready(for text: String, names: Set<String>) -> ContentStore.ReadyAnswer? {
+        let said = AnswerEngine.content(text), named = names.intersection(said)
+        return ready.filter { $0.words.isSubset(of: said) && named.isSubset(of: $0.words) && $0.words.count >= 2 && Double($0.words.count) / Double(said.count) >= 0.7 }
             .max { $0.words.count < $1.words.count }?.answer
     }
 
     func parse(_ text: String, context: TalkContext, now: Date = .now) -> Intent {
         var clean = TextTools.normalize(text)
-        for filler in ["hey solar lens ", "hey solarlenz ", "hey ", "please ", "can you ", "could you ", "would you ", "i want to ", "i would like to ", "id like to ", "um ", "uh ", "so ", "ok ", "okay "] where clean.hasPrefix(filler) {
+        for filler in ["hey solar lens ", "hey solarlenz ", "hey ", "please ", "can you ", "could you ", "would you ", "i want to ", "i would like to ", "id like to ", "let me ", "um ", "uh ", "so ", "ok ", "okay "] where clean.hasPrefix(filler) {
             clean = String(clean.dropFirst(filler.count))
         }
         if clean.hasSuffix(" please") { clean = String(clean.dropLast(7)) }
         guard !clean.isEmpty else { return .nothing }
+        for (short, long) in [("isnt", "is not"), ("arent", "are not"), ("wasnt", "was not"), ("doesnt", "does not")] { clean = clean.split(separator: " ").map { $0 == short ? long : String($0) }.joined(separator: " ") }
         // A question the content answers word for word beats any guess about it.
         if let ready = exact[clean] { return .ready(ready) }
         let words = clean.split(separator: " ").map(String.init)
@@ -142,6 +144,7 @@ nonisolated struct Understanding: Sendable {
         if says("the sun", "around the sun", "from the sun", "from sun", "to the sun"), named.count > 1 { named = named.filter { $0 != "sun" } + ["sun"] }
         // "Jupiter's moon Io" is about Io; "the Great Red Spot on Jupiter" is about the spot.
         if named.count == 2, let inner = named.first(where: { n in named.contains { $0 != n && isInside(n, $0) } }), !says("compare", "between", "than", "or", "versus", "vs", "how far") { named = [inner] }
+        let objectWords = Set(mentions.filter { $0.ids.contains { store.object($0) != nil } }.flatMap { words[$0.range] }.filter { !["planet", "star", "galaxy", "nebula"].contains($0) }.map(SearchIndex.stem))
         let pointing = says("this", "that", "it", "its", "there", "here", "them", "the other one", "these")
         let focus = context.focus
 
@@ -155,7 +158,9 @@ nonisolated struct Understanding: Sendable {
 
         // Comparing.
         if says("compare", "versus", "vs", "difference between", "compared to", "compared with", "next to") {
+            let named = named.filter { store.object($0) != nil }
             if named.count >= 2 { return .compare(named[0], named[1]) }
+            if named.isEmpty, !mentions.isEmpty { return .question(text) }
             if let one = named.first, let f = focus, f != one { return .compare(f, one) }
             if named.count == 1, named[0] != "earth" { return .compare(named[0], "earth") }
             if named.isEmpty, context.recent.count >= 2 { return .compare(context.recent[0], context.recent[1]) }
@@ -173,7 +178,9 @@ nonisolated struct Understanding: Sendable {
             if among.count >= 2 { return .which(a, more: more, among: Array(among.prefix(2))) }
         }
         let isCommand = starts("show", "find", "open", "go", "take", "fly", "put", "compare", "visit", "bring", "zoom")
-        if !isCommand, !(named.isEmpty && pointing && attribute(clean) != nil), let r = ready(for: clean) { return .ready(r) }
+        if !isCommand, !(named.isEmpty && pointing && attribute(clean) != nil), let r = ready(for: clean, names: objectWords) { return .ready(r) }
+        // "What are Saturn's rings made of?" is about the rings, not the planet.
+        if says("rings"), says("made of", "made from", "made out of") { return .question(text) }
         if let s = superlative(clean) { return s }
         if starts("how many"), let kind = kind(in: clean), named.isEmpty, !pointing || kind == .planet { return .count(kind) }
 
@@ -197,6 +204,9 @@ nonisolated struct Understanding: Sendable {
         if isJust("zoom out", "go further out", "further out", "pull back", "zoom way out", "step back") { return .zoom(-1) }
         if isJust("zoom in", "closer", "go closer", "get closer", "zoom closer") { return .zoom(1) }
         let moving = starts("show me", "show", "go to", "take me to", "zoom out to", "zoom in to", "zoom to", "fly to", "back to", "see", "view") || words.count <= 3
+        if says("center of the galaxy", "centre of the galaxy", "middle of the galaxy", "center of the milky way", "centre of the milky way", "middle of the milky way", "center of our galaxy", "centre of our galaxy"), moving || starts("whats at", "what is at") {
+            return moving ? .goTo("sagittarius-a-star") : .identify("sagittarius-a-star")
+        }
         if moving {
             if says("inner planets", "inner solar system") { return .scale(.inner) }
             if says("solar system", "all the planets", "whole system") { return .scale(.solarSystem) }
@@ -206,9 +216,9 @@ nonisolated struct Understanding: Sendable {
         }
 
         // Someone said two things that sound alike.
-        if let vague = mentions.first(where: { $0.score < 0.82 }), named.count == 1, let a = pick(vague.ids, for: clean) {
-            let options = [a] + index.search(words[vague.range].joined(separator: " "), limit: 6).map(\.record.id).filter { $0 != a && store.object($0) != nil }
-            return .choose(Array(options.prefix(3)), text)
+        if let vague = mentions.first(where: { $0.score < 0.8 }), named.count == 1, let a = pick(vague.ids, for: clean) {
+            let options = [a] + index.search(words[vague.range].joined(separator: " "), limit: 6).filter { $0.score >= 5 }.map(\.record.id).filter { $0 != a && store.object($0) != nil }
+            if options.count > 1 { return .choose(Array(options.prefix(3)), text) }
         }
 
         let subject = named.first ?? (pointing || context.lastAttribute != nil || words.count <= 6 ? focus : nil)
@@ -219,7 +229,7 @@ nonisolated struct Understanding: Sendable {
         if let a = attribute(clean) {
             // "How far away is Mars" beats a general article, but "why is the sky blue" is a topic.
             if let first = named.first(where: { store.object($0) != nil }) { return .attribute(a, of: first) }
-            if named.isEmpty, let s = subject, store.object(s) != nil, pointing || isShort(words) { return .attribute(a, of: s) }
+            if named.isEmpty, let s = subject, pointing || isShort(words), store.object(s) != nil || (a == .size && isFeature(s)) { return .attribute(a, of: s) }
         }
 
         if says("take me there", "go there", "fly there", "show me it", "show it to me", "show me that", "open it", "open this", "go to it") , let f = focus { return .goTo(f) }
@@ -229,6 +239,7 @@ nonisolated struct Understanding: Sendable {
             return focus.map(Intent.identify) ?? .question(text)
         }
 
+        if says("who is", "who was", "whos"), let n = named.first, case .person? = index.record(n) { return .identify(n) }
         if let n = named.first {
             let covered = mentions.reduce(0) { $0 + $1.range.count }
             let rest = words.filter { !TextTools.common.contains($0) }.count - covered
@@ -243,6 +254,7 @@ nonisolated struct Understanding: Sendable {
     private func isInside(_ a: String, _ b: String) -> Bool { a.hasPrefix(b + ".") || store.object(a)?.parent == b && b != "sun" }
 
     private func has(_ text: String, _ phrase: String) -> Bool { (" " + text + " ").contains(" " + phrase + " ") }
+    private func isFeature(_ id: String) -> Bool { if case .feature? = index.record(id) { true } else { false } }
     private func isShort(_ words: [String]) -> Bool { words.count <= 8 }
 
     /// One name can belong to several things: Titan the moon, Mercury the planet, Atlas the moon or the star.
@@ -251,7 +263,7 @@ nonisolated struct Understanding: Sendable {
         func rank(_ id: String) -> Int {
             guard let r = index.record(id) else { return 99 }
             if case .feature = r { return has(text, "crater") || has(text, "sea") || has(text, "mount") ? 0 : 7 }
-            if case .person = r { return text.hasPrefix("who") ? 0 : 7 }
+            if case .person = r { return text.hasPrefix("who") ? 0 : 8 }
             if case .term = r { return 10 }
             if case .topic = r { return has(text, "what") || has(text, "why") || has(text, "how") ? 2 : 6 }
             if case .mission = r { return has(text, "mission") || has(text, "spacecraft") || has(text, "launch") ? 0 : 7 }

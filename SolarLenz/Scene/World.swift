@@ -69,7 +69,6 @@ final class World {
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
     private var sun = SIMD3<Float>.zero, isLit = false
 
-    static let probe = UserDefaults.standard.string(forKey: "probe")
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
 
     /// Worlds much smaller than Mimas are too light to be round.
@@ -109,7 +108,8 @@ final class World {
         guard !isLoaded else { return }
         isLoaded = true
         let library = MaterialLibrary.shared, media = MediaStore.shared
-        let id = object.id
+        let id = object.id, began = ContinuousClock.now
+        defer { Log.scene.notice("\(id) loaded in \(String(describing: ContinuousClock.now - began))") }
         if !isRound, let url = media.model(id), let model = try? await Entity(contentsOf: url) {
             // Measured shapes, such as comets that spacecraft have visited. Fit the longest side to the globe's width.
             let box = model.visualBounds(relativeTo: nil)
@@ -123,7 +123,7 @@ final class World {
             await addInside()
             return
         }
-        guard var m = await library.shader(isStar && Self.probe == "3" ? "Star" : "World") else { return }
+        guard var m = await library.shader("World") else { return }
         func set(_ name: String, _ t: TextureResource?) { if let t { m.put(name, t) } else { Log.scene.error("\(id) has no picture for \(name)") } }
 
         var color: TextureResource?
@@ -136,33 +136,33 @@ final class World {
         let heat = object.physical
         set("ThermalMap", await library.texture("heat-\(id)") { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) })
 
-        if isStar, Self.probe != "3" { m.put("Glowing", 1) }
-        if isStar { m.put("EdgeColor", UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25)) }
-        if Self.probe != "3" {
-            let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
-            let white = await library.texture("white") { Painter.solid(.white) }
-            let black = await library.texture("black") { Painter.solid(.black) }
-            if let url = media.texture(id, "normal"), let t = await library.texture(url, raw: true) {
-                set("NormalMap", t)
-                m.put("Relief", 1)
-            } else { set("NormalMap", flat) }
-            if let url = media.texture(id, "night"), let t = await library.texture(url) {
-                set("NightMap", t)
-                m.put("Night", 1.3)
-            } else { set("NightMap", black) }
-            if let url = media.texture(id, "roughness"), let t = await library.texture(url, raw: true) {
-                set("RoughnessMap", t)
-                m.put("Glint", 0.55)
-            } else { set("RoughnessMap", white) }
-            if let a = airStyle {
-                m.put("Air", a.strength)
-                m.put("AirColor", a.color)
-                m.put("Softness", a.soft)
-            }
+        if isStar {
+            m.put("Glowing", 1)
+            m.put("EdgeColor", UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25))
+        }
+        let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
+        let white = await library.texture("white") { Painter.solid(.white) }
+        let black = await library.texture("black") { Painter.solid(.black) }
+        if let url = media.texture(id, "normal"), let t = await library.texture(url, raw: true) {
+            set("NormalMap", t)
+            m.put("Relief", 1)
+        } else { set("NormalMap", flat) }
+        if let url = media.texture(id, "night"), let t = await library.texture(url) {
+            set("NightMap", t)
+            m.put("Night", 1.3)
+        } else { set("NightMap", black) }
+        if let url = media.texture(id, "roughness"), let t = await library.texture(url, raw: true) {
+            set("RoughnessMap", t)
+            m.put("Glint", 0.55)
+        } else { set("RoughnessMap", white) }
+        if let a = airStyle {
+            m.put("Air", a.strength)
+            m.put("AirColor", a.color)
+            m.put("Softness", a.soft)
         }
         globe.model?.materials = [m]
 
-        if isStar { if Self.probe == nil { await addGlow() } } else {
+        if isStar { await addGlow() } else {
             await addClouds()
             await addAir()
             await addRings()

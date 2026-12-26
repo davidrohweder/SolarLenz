@@ -33,20 +33,23 @@ nonisolated enum TextTools {
     }
 
     /// 1 for the same text, 0 for nothing in common. Swapped neighbours count as one slip.
-    static func similarity(_ a: String, _ b: String) -> Double {
-        if a == b { return 1 }
-        let x = Array(a.utf16), y = Array(b.utf16), n = max(x.count, y.count)
+    static func similarity(_ a: String, _ b: String) -> Double { a == b ? 1 : similarity(Array(a.utf8), Array(b.utf8)) }
+
+    static func similarity(_ x: [UInt8], _ y: [UInt8]) -> Double {
+        if x == y { return 1 }
+        let n = max(x.count, y.count)
         guard !x.isEmpty, !y.isEmpty, abs(x.count - y.count) * 2 <= n else { return 0 }
-        var d = [[Int]](repeating: [Int](repeating: 0, count: y.count + 1), count: x.count + 1)
-        for i in 0...x.count { d[i][0] = i }
-        for j in 0...y.count { d[0][j] = j }
+        var before = [Int](repeating: 0, count: y.count + 1), last = Array(0...y.count), row = before
         for i in 1...x.count {
+            row[0] = i
             for j in 1...y.count {
-                d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (x[i - 1] == y[j - 1] ? 0 : 1))
-                if i > 1, j > 1, x[i - 1] == y[j - 2], x[i - 2] == y[j - 1] { d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1) }
+                var best = min(last[j] + 1, row[j - 1] + 1, last[j - 1] + (x[i - 1] == y[j - 1] ? 0 : 1))
+                if i > 1, j > 1, x[i - 1] == y[j - 2], x[i - 2] == y[j - 1] { best = min(best, before[j - 2] + 1) }
+                row[j] = best
             }
+            (before, last, row) = (last, row, before)
         }
-        return 1 - Double(d[x.count][y.count]) / Double(n)
+        return 1 - Double(last[y.count]) / Double(n)
     }
 
     static let common: Set<String> = Set("""
@@ -61,7 +64,7 @@ nonisolated enum TextTools {
 
 /// Finds records by name, by sound and by what they say.
 nonisolated final class SearchIndex: Sendable {
-    struct Name: Sendable { var text: String; var joined: String; var sound: String; var id: String; var isMain: Bool }
+    struct Name: Sendable { var text: String; var joined: [UInt8]; var sound: [UInt8]; var id: String; var isMain: Bool }
     struct Hit: Sendable, Hashable { var record: Record; var score: Double }
 
     let names: [Name]
@@ -84,7 +87,14 @@ nonisolated final class SearchIndex: Sendable {
                 if case .object = r {} else if forms[0].count > 4 { forms.append(forms[0].hasSuffix("s") ? String(forms[0].dropLast()) : forms[0] + "s") }
                 for form in forms where !form.isEmpty {
                     if !(exact[form]?.contains(r.id) ?? false) { exact[form, default: []].append(r.id) }
-                    if !isTerm { names.append(Name(text: form, joined: form.replacingOccurrences(of: " ", with: ""), sound: TextTools.sound(form), id: r.id, isMain: i == 0)) }
+                    if !isTerm { names.append(Name(text: form, joined: Array(form.replacingOccurrences(of: " ", with: "").utf8), sound: Array(TextTools.sound(form).utf8), id: r.id, isMain: i == 0)) }
+                }
+            }
+            // People go by their surname, and two of them by their first name.
+            if case .person = r {
+                let parts = TextTools.words(r.title)
+                for name in [parts.last, ["galileo", "tycho"].contains(parts.first) ? parts.first : nil] {
+                    if let name, name.count > 4, !(exact[name]?.contains(r.id) ?? false) { exact[name, default: []].append(r.id) }
                 }
             }
             var weights: [String: Double] = [:]
@@ -109,7 +119,7 @@ nonisolated final class SearchIndex: Sendable {
     func search(_ query: String, limit: Int = 40) -> [Hit] {
         let q = TextTools.normalize(query)
         guard !q.isEmpty else { return [] }
-        let joined = q.replacingOccurrences(of: " ", with: "")
+        let joined = Array(q.replacingOccurrences(of: " ", with: "").utf8)
         var scores: [String: Double] = [:]
         func raise(_ id: String, _ s: Double) { scores[id] = max(scores[id] ?? 0, s) }
         for n in names {
@@ -142,46 +152,60 @@ nonisolated final class SearchIndex: Sendable {
 
     /// Names heard in a sentence, in order. Allows for words the recogniser split or misheard.
     func mentions(in words: [String]) -> [Mention] {
-        var found: [Mention] = [], i = 0
+        // Names that were heard exactly come first, so that a loose match never swallows one of their words.
+        var found: [Mention] = [], gaps: [Range<Int>] = [], i = 0, open = 0
         while i < words.count {
             var best: Mention?
             for n in stride(from: min(7, words.count - i), through: 1, by: -1) {
-                let part = Array(words[i..<(i + n)]), text = part.joined(separator: " ")
-                if let ids = exact[text], ids.contains(where: { isPlaceOrTopic($0) }) {
-                    best = Mention(ids: ids.filter(isPlaceOrTopic), range: i..<(i + n), score: 1)
+                if let ids = exact[words[i..<(i + n)].joined(separator: " ")]?.filter(isPlaceOrTopic), !ids.isEmpty {
+                    best = Mention(ids: ids, range: i..<(i + n), score: 1)
                     break
                 }
             }
             // Possessives: "Saturn's rings" arrives as "saturns".
-            if best == nil, words[i].hasSuffix("s"), let ids = exact[String(words[i].dropLast())] {
-                let ok = ids.filter(isPlaceOrTopic)
-                if !ok.isEmpty { best = Mention(ids: ok, range: i..<(i + 1), score: 1) }
+            if best == nil, words[i].hasSuffix("s"), let ids = exact[String(words[i].dropLast())]?.filter(isPlaceOrTopic), !ids.isEmpty {
+                best = Mention(ids: ids, range: i..<(i + 1), score: 1)
             }
-            if best == nil { best = near(words, from: i) }
-            if let b = best { found.append(b); i = b.range.upperBound } else { i += 1 }
+            guard let b = best else { i += 1; continue }
+            if open < i { gaps.append(open..<i) }
+            found.append(b)
+            i = b.range.upperBound
+            open = i
         }
-        return found
+        if open < words.count { gaps.append(open..<words.count) }
+        while let gap = gaps.popLast() {
+            guard let b = near(words, in: gap) else { continue }
+            found.append(b)
+            if gap.lowerBound < b.range.lowerBound { gaps.append(gap.lowerBound..<b.range.lowerBound) }
+            if b.range.upperBound < gap.upperBound { gaps.append(b.range.upperBound..<gap.upperBound) }
+        }
+        return found.sorted { $0.range.lowerBound < $1.range.lowerBound }
     }
 
     private func isPlaceOrTopic(_ id: String) -> Bool { !id.hasPrefix("event-") }
 
-    private func near(_ words: [String], from i: Int) -> Mention? {
+    /// The closest name to any run of up to four words.
+    private func near(_ words: [String], in gap: Range<Int>) -> Mention? {
         var best: Mention?
-        for n in 1...min(4, words.count - i) {
-            let part = Array(words[i..<(i + n)])
-            // Ordinary words on their own are never a misheard name, and a window mustn't start or end on filler it doesn't need.
-            if part.allSatisfy(TextTools.common.contains) && n < 3 { continue }
-            if n > 1, let last = part.last, TextTools.common.contains(last), last.count > 2 { continue }
-            let joined = part.joined()
-            guard joined.count >= 4 else { continue }
-            let sound = TextTools.sound(joined)
-            for name in names where name.joined.count >= 4 && abs(name.joined.count - joined.count) <= 4 {
-                let spelled = TextTools.similarity(joined, name.joined)
-                let heard = sound.count >= 3 ? TextTools.similarity(sound, name.sound) : 0
-                // Hearing alone is loose, so it needs some help from the spelling.
-                let score = max(spelled, heard == 1 && spelled >= 0.4 ? 0.86 : 0, heard * 0.6 + spelled * 0.4) - (n > 1 && !name.text.contains(" ") ? 0.02 * Double(n) : 0)
-                if score >= 0.76, score > (best?.score ?? 0) { best = Mention(ids: [name.id], range: i..<(i + n), score: score) } else if score == best?.score, let b = best, !b.ids.contains(name.id), b.ids.count < 3 {
-                    best = Mention(ids: b.ids + [name.id], range: b.range, score: score)
+        for i in gap {
+            for n in 1...min(4, gap.upperBound - i) {
+                let part = Array(words[i..<(i + n)])
+                // Ordinary words are never a misheard name, and a run mustn't end on filler it doesn't need.
+                if part.allSatisfy(TextTools.common.contains) { continue }
+                if n > 1, let last = part.last, TextTools.common.contains(last), last.count > 2 { continue }
+                let text = part.joined(), joined = Array(text.utf8)
+                guard joined.count >= 4 else { continue }
+                let sound = Array(TextTools.sound(text).utf8)
+                for name in names where name.joined.count >= 4 && abs(name.joined.count - joined.count) <= 4 {
+                    let heard = sound.count >= 3 ? TextTools.similarity(sound, name.sound) : 0
+                    // Too different in both sound and length to reach the mark, so skip the slower check.
+                    if heard < 0.6, 1 - Double(abs(name.joined.count - joined.count)) / Double(max(name.joined.count, joined.count)) < 0.76 { continue }
+                    let spelled = TextTools.similarity(joined, name.joined)
+                    // Hearing alone is loose, so it needs some help from the spelling.
+                    let score = max(spelled, heard == 1 && spelled >= 0.4 ? 0.86 : 0, heard * 0.6 + spelled * 0.4) - (n > 1 && !name.text.contains(" ") ? 0.02 * Double(n) : 0)
+                    if score >= 0.76, score > (best?.score ?? 0) { best = Mention(ids: [name.id], range: i..<(i + n), score: score) } else if score == best?.score, let b = best, b.range == i..<(i + n), !b.ids.contains(name.id), b.ids.count < 3 {
+                        best = Mention(ids: b.ids + [name.id], range: b.range, score: score)
+                    }
                 }
             }
         }

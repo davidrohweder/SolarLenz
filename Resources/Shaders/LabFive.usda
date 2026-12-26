@@ -1,0 +1,130 @@
+#usda 1.0
+(
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    def Material "LabFive"
+    {
+        asset inputs:ColorMap
+        asset inputs:ThermalMap
+        asset inputs:NightMap
+        asset inputs:RoughnessMap
+        token outputs:mtlx:surface.connect = </Root/LabFive/Surface.outputs:out>
+
+        def Shader "n1"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n2"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/LabFive.inputs:ColorMap>
+            float2 inputs:texcoord.connect = </Root/LabFive/n1.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n3"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n4"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/LabFive.inputs:ThermalMap>
+            float2 inputs:texcoord.connect = </Root/LabFive/n3.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n5"
+        {
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/LabFive/n2.outputs:out>
+            color3f inputs:in2.connect = </Root/LabFive/n4.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n6"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n7"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/LabFive.inputs:NightMap>
+            float2 inputs:texcoord.connect = </Root/LabFive/n6.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n8"
+        {
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/LabFive/n5.outputs:out>
+            color3f inputs:in2.connect = </Root/LabFive/n7.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n9"
+        {
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/LabFive/n8.outputs:out>
+            float inputs:in2 = 0.4
+            color3f outputs:out
+        }
+
+        def Shader "n10"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n11"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/LabFive.inputs:RoughnessMap>
+            float2 inputs:texcoord.connect = </Root/LabFive/n10.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n12"
+        {
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/LabFive/n11.outputs:out>
+            float inputs:in2 = 0.1
+            color3f outputs:out
+        }
+
+        def Shader "n13"
+        {
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/LabFive/n9.outputs:out>
+            color3f inputs:in2.connect = </Root/LabFive/n12.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "Surface"
+        {
+            uniform token info:id = "ND_realitykit_unlit_surfaceshader"
+            bool inputs:applyPostProcessToneMap = 0
+            color3f inputs:color.connect = </Root/LabFive/n13.outputs:out>
+            token outputs:out
+        }
+    }
+}
