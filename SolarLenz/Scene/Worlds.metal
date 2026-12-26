@@ -103,9 +103,9 @@ static float inLens(Spot s, constant Look &look) { return dot(-s.view, look.lens
 /// A thin shell just above the surface: bright on the day side, gone at its own outer edge.
 [[stitchable]] void airSurface(realitykit::surface_parameters p, constant Look &look) {
     Spot s = spot(p, look);
-    float glow = smoothstep(0.0, 0.42, s.facing) * (1 - smoothstep(0.3, 0.75, s.facing));
+    float glow = smoothstep(0.0, 0.26, s.facing) * (1 - smoothstep(0.26, 0.55, s.facing));
     float sunset = smoothstep(-0.25, 0.05, s.sunward) * (1 - smoothstep(0.05, 0.35, s.sunward));
-    p.surface().set_emissive_color(half3(mix(look.air.rgb, float3(1, 0.45, 0.2), sunset * 0.6)));
+    p.surface().set_emissive_color(half3(mix(look.air.rgb, float3(1, 0.45, 0.2), sunset * 0.35)));
     p.surface().set_opacity(half(glow * smoothstep(-0.25, 0.35, s.sunward) * look.air.w * (1 - inLens(s, look) * look.show.z)));
 }
 

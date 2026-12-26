@@ -56,7 +56,7 @@ struct WorldPage: View {
     @ViewBuilder private func hero(height: CGFloat) -> some View {
         ZStack(alignment: .bottom) {
             if isGlobe {
-                WorldStage(object: object, control: control, showsPlaces: showsPlaces, place: place, fill: 0.74,
+                WorldStage(object: object, control: control, showsPlaces: showsPlaces, place: place, fill: 0.66,
                            onTouch: { f in withAnimation(Theme.tap) { place = f?.id }; if f != nil { SoundStage.shared.play(.select) } },
                            onHold: { talk.beginHold(target: $0) }, onRelease: { talk.endHold() })
                     // Keeps the caption readable over bright suns, and ends their glow softly.

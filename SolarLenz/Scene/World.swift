@@ -83,6 +83,8 @@ final class World {
     private var clouds: ModelEntity?, air: ModelEntity?, rings: ModelEntity?, glow: ModelEntity?, slice: ModelEntity?, measured: Entity?
     private var look = Look()
     private(set) var isLoaded = false
+    /// The Lens waits for this, so that it never opens onto an empty picture.
+    private var isComplete = false
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
 
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
@@ -186,7 +188,8 @@ final class World {
         if let cut = await insidePicture() { m.ambientOcclusion.texture = .init(cut) }
         look.surface = [relief == nil ? 0 : 1, look.surface.y, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
         globe.model?.materials = [m]
-        applyLook()
+        isComplete = true
+        applyLens()
 
         if isStar { await addGlow() } else {
             await addClouds()
@@ -329,8 +332,8 @@ final class World {
 
     private func applyLens() {
         look.lens = SIMD4(lens?.direction ?? [0, 0, -1], lens?.cosine ?? 2)
-        look.show.x = lens?.layer == .interior ? 1 : 0
-        look.show.y = lens?.layer == .temperature ? 1 : 0
+        look.show.x = isComplete && lens?.layer == .interior ? 1 : 0
+        look.show.y = isComplete && lens?.layer == .temperature ? 1 : 0
         look.show.z = lens == nil ? 0 : 1
         slice?.isEnabled = lens?.layer == .interior
         measured?.isEnabled = slice == nil || lens?.layer != .interior

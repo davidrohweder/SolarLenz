@@ -87,11 +87,9 @@ final class WorldStageUIView: UIView, UIGestureRecognizerDelegate {
         arView.scene.addAnchor(rig.anchor)
         turned = world.front
         world.spin.orientation = axis
-        Task { [weak self] in
-            await self?.world.load()
-            guard let self else { return }
-            world.light(from: sun)
-        }
+        // The light comes first, so that the world is never dark while its finer maps load.
+        world.light(from: sun)
+        Task { [weak self] in await self?.world.load() }
         updates = arView.scene.subscribe(to: SceneEvents.Update.self) { [weak self] e in self?.tick(Float(e.deltaTime)) }
         let pan = UIPanGestureRecognizer(target: self, action: #selector(drag)), pinch = UIPinchGestureRecognizer(target: self, action: #selector(pinch))
         let tap = UITapGestureRecognizer(target: self, action: #selector(tap)), hold = UILongPressGestureRecognizer(target: self, action: #selector(hold))

@@ -238,7 +238,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
         spun = w.front
         lensOn = nil
         stage.addChild(shadow(0.17))
-        Task { await w.load(); w.light(from: self.sunPlace) }
+        Task { w.light(from: self.sunPlace); await w.load() }
     }
     private var sunPlace: SIMD3<Float> { stage.position + [-6, 3, 5] }
 
