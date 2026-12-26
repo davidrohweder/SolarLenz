@@ -51,6 +51,8 @@ final class MaterialLibrary {
     func texture(_ url: URL, raw: Bool = false) async -> TextureResource? {
         if let t = files[url.path] { return await t.value }
         let work = Task { () -> TextureResource? in
+            Log.scene.notice("PROBE start \(url.lastPathComponent)")
+            defer { Log.scene.notice("PROBE end \(url.lastPathComponent)") }
             do { return try await TextureResource(contentsOf: url, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll)) } catch {
                 Log.scene.error("Texture \(url.lastPathComponent) failed: \(String(describing: error))")
                 return nil
@@ -62,6 +64,8 @@ final class MaterialLibrary {
 
     func texture(_ key: String, raw: Bool = false, draw: () -> CGImage) async -> TextureResource? {
         if let t = textures[key] { return t }
+        Log.scene.notice("PROBE draw \(key)")
+        defer { Log.scene.notice("PROBE drawn \(key)") }
         let t = try? await TextureResource(image: draw(), withName: nil, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll))
         textures[key] = t
         return t

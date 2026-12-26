@@ -23,3 +23,4 @@ for spec in "$@"; do
   echo "SHOT-BEGIN $name"; base64 -b 20000 -i "shots/$name.jpg"; echo "SHOT-END $name"
 done
 limit 40 xcrun simctl spawn "$udid" log show --last 15m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | cut -c24-420 | sed -E 's/\[[0-9]+:[0-9a-f]+\]//' | grep -v "loaded in\|Glow from" | sort | uniq -c | head -70
+echo "PROBE"; limit 40 xcrun simctl spawn "$udid" log show --last 15m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | cut -c12-200 | grep -E "PROBE|loaded in" | tail -300
