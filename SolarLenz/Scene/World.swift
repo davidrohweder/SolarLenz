@@ -29,7 +29,7 @@ final class MaterialLibrary {
     private let code = MTLCreateSystemDefaultDevice()?.makeDefaultLibrary()
     // Worlds load side by side and ask for the same things, so the work itself is shared.
     private var files: [String: Task<TextureResource?, Never>] = [:]
-    private var textures: [String: TextureResource] = [:]
+    private var drawn: [String: Task<TextureResource?, Never>] = [:]
 
     func shader(_ name: Shader) -> CustomMaterial? {
         if let m = shaders[name] { return m }
@@ -48,28 +48,34 @@ final class MaterialLibrary {
         }
     }
 
-    func texture(_ url: URL, raw: Bool = false) async -> TextureResource? {
-        if let t = files[url.path] { return await t.value }
+    /// Starts reading a map without waiting for it. Asking for it again joins the same work.
+    @discardableResult
+    func fetch(_ url: URL, raw: Bool = false) -> Task<TextureResource?, Never> {
+        if let t = files[url.path] { return t }
         let work = Task { () -> TextureResource? in
-            Log.scene.notice("PROBE start \(url.lastPathComponent)")
-            defer { Log.scene.notice("PROBE end \(url.lastPathComponent)") }
             do { return try await TextureResource(contentsOf: url, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll)) } catch {
                 Log.scene.error("Texture \(url.lastPathComponent) failed: \(String(describing: error))")
                 return nil
             }
         }
         files[url.path] = work
-        return await work.value
+        return work
     }
+    func texture(_ url: URL, raw: Bool = false) async -> TextureResource? { await fetch(url, raw: raw).value }
 
-    func texture(_ key: String, raw: Bool = false, draw: () -> CGImage) async -> TextureResource? {
-        if let t = textures[key] { return t }
-        Log.scene.notice("PROBE draw \(key)")
-        defer { Log.scene.notice("PROBE drawn \(key)") }
-        let t = try? await TextureResource(image: draw(), withName: nil, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll))
-        textures[key] = t
-        return t
+    @discardableResult
+    func paint(_ key: String, raw: Bool = false, draw: @escaping () -> CGImage) -> Task<TextureResource?, Never> {
+        if let t = drawn[key] { return t }
+        let work = Task { () -> TextureResource? in
+            do { return try await TextureResource(image: draw(), withName: nil, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll)) } catch {
+                Log.scene.error("Drawing \(key) failed: \(String(describing: error))")
+                return nil
+            }
+        }
+        drawn[key] = work
+        return work
     }
+    func texture(_ key: String, raw: Bool = false, draw: @escaping () -> CGImage) async -> TextureResource? { await paint(key, raw: raw, draw: draw).value }
 
     /// Frees full-size maps when memory is short. Small drawn textures stay.
     func trim() { files = [:] }
@@ -154,7 +160,7 @@ final class World {
             spin.addChild(holder)
             globe.isEnabled = false
             measured = holder
-            if let t = await insidePicture() { addSlice(t) }
+            if let t = await inside()?.value { addSlice(t) }
             return
         }
         guard var m = library.shader(.world) else { return }
@@ -162,15 +168,22 @@ final class World {
             guard let url = media.texture(id, kind) else { return nil }
             return await library.texture(url, raw: raw)
         }
-        var picture = await map("color")
+        // Each texture takes a few frames to arrive, so everything is asked for at once, colours first.
+        let coloured = media.texture(id, "color").map { library.fetch($0) }
+        let level = library.paint("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
+        let plain = library.paint("white", raw: true) { Painter.solid(.white) }
+        let dark = library.paint("black") { Painter.solid(.black) }
+        for (kind, raw) in [("normal", true), ("night", false), ("roughness", true), ("clouds", false), ("ring", false)] {
+            if let url = media.texture(id, kind) { library.fetch(url, raw: raw) }
+        }
+        let heat = object.physical, warmed = library.paint("heat-\(id)") { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }
+        let opened = inside()
+        var picture = await coloured?.value
         if picture == nil {
             let hex = object.color, banded = (object.radiusKm ?? 0) > 20_000
             picture = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }
         }
-        let level = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
-        let plain = await library.texture("white", raw: true) { Painter.solid(.white) }
-        let dark = await library.texture("black") { Painter.solid(.black) }
-        guard let color = picture, let flat = level, let white = plain, let black = dark else { Log.scene.error("\(id) has no pictures"); return }
+        guard let color = picture, let flat = await level.value, let white = await plain.value, let black = await dark.value else { Log.scene.error("\(id) has no pictures"); return }
         m.baseColor.texture = .init(color)
         m.normal.texture = .init(flat)
         m.emissiveColor.texture = .init(black)
@@ -184,12 +197,12 @@ final class World {
         // Show the world as soon as its colours are here, and add the finer maps when they arrive.
         globe.model?.materials = [m]
         applyLook()
-        let relief = await map("normal", raw: true), night = await map("night"), rough = await map("roughness", raw: true), heat = object.physical
+        let relief = await map("normal", raw: true), night = await map("night"), rough = await map("roughness", raw: true)
         if let relief { m.normal.texture = .init(relief) }
         if let night { m.emissiveColor.texture = .init(night) }
         if let rough { m.roughness.texture = .init(rough) }
-        if let warmth = await library.texture("heat-\(id)", draw: { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }) { m.custom.texture = .init(warmth) }
-        if let cut = await insidePicture() { m.ambientOcclusion.texture = .init(cut) }
+        if let warmth = await warmed.value { m.custom.texture = .init(warmth) }
+        if let cut = await opened?.value { m.ambientOcclusion.texture = .init(cut) }
         look.surface = [relief == nil ? 0 : 1, look.surface.y, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
         globe.model?.materials = [m]
         isComplete = true
@@ -269,10 +282,10 @@ final class World {
         return m
     }
 
-    private func insidePicture() async -> TextureResource? {
+    private func inside() -> Task<TextureResource?, Never>? {
         guard let layers = object.layers, !layers.isEmpty else { return nil }
         let hex = object.color
-        return await MaterialLibrary.shared.texture("inside-\(object.id)") { Painter.crossSection(layers, base: hex) }
+        return MaterialLibrary.shared.paint("inside-\(object.id)") { Painter.crossSection(layers, base: hex) }
     }
 
     /// Measured rocks are ordinary models that the shader can't cut, so the slice takes their place.
