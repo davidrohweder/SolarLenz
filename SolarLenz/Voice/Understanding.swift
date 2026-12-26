@@ -9,7 +9,7 @@ nonisolated enum ScaleStep: Int, CaseIterable, Identifiable, Codable, Sendable {
         switch self {
         case .inner: "Light crosses it in about half an hour"
         case .solarSystem: "Light crosses it in about 11 hours"
-        case .stars: "From 4 to about 6,000 light-years away"
+        case .stars: "4 to 6,000 light-years away"
         case .galaxy: "About 100,000 light-years across"
         case .universe: "About 93 billion light-years across"
         }
@@ -98,7 +98,9 @@ nonisolated struct Understanding: Sendable {
         }
         if clean.hasSuffix(" please") { clean = String(clean.dropLast(7)) }
         guard !clean.isEmpty else { return .nothing }
-        for (short, long) in [("isnt", "is not"), ("arent", "are not"), ("wasnt", "was not"), ("doesnt", "does not")] { clean = clean.split(separator: " ").map { $0 == short ? long : String($0) }.joined(separator: " ") }
+        // The JUICE spacecraft would claim half of this one.
+        clean = clean.replacingOccurrences(of: "beetle juice", with: "beetlejuice")
+        for (short, long) in [("isnt", "is not"), ("arent", "are not"), ("wasnt", "was not"), ("doesnt", "does not"), ("beetlejuice", "betelgeuse")] { clean = clean.split(separator: " ").map { $0 == short ? long : String($0) }.joined(separator: " ") }
         // A question the content answers word for word beats any guess about it.
         if let ready = exact[clean] { return .ready(ready) }
         let words = clean.split(separator: " ").map(String.init)
@@ -141,6 +143,8 @@ nonisolated struct Understanding: Sendable {
         // "The moon" alone is Earth's; "Saturn's moons" is about Saturn.
         var named = mentions.compactMap { pick($0.ids, for: clean) }
         if says("moons", "how many moons", "biggest moon", "largest moon") { let rest = named.filter { $0 != "moon" }; named = rest }
+        // "Jupiter's moon Io" names one moon, not three things.
+        if says("moon"), !says("compare", "than", "or", "versus", "vs"), named.contains(where: { $0 != "moon" && store.object($0)?.kind == .moon }) { named.removeAll { $0 == "moon" } }
         if says("the sun", "around the sun", "from the sun", "from sun", "to the sun"), named.count > 1 { named = named.filter { $0 != "sun" } + ["sun"] }
         // "Jupiter's moon Io" is about Io; "the Great Red Spot on Jupiter" is about the spot.
         if named.count == 2, let inner = named.first(where: { n in named.contains { $0 != n && isInside(n, $0) } }), !says("compare", "between", "than", "or", "versus", "vs", "how far") { named = [inner] }

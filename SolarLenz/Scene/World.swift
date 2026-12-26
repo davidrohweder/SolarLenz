@@ -144,30 +144,35 @@ final class World {
             guard let url = media.texture(id, kind) else { return nil }
             return await library.texture(url, raw: raw)
         }
-        var color = await map("color")
-        if color == nil {
+        var picture = await map("color")
+        if picture == nil {
             let hex = object.color, banded = (object.radiusKm ?? 0) > 20_000
-            color = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }
+            picture = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }
         }
-        let relief = await map("normal", raw: true), night = await map("night"), rough = await map("roughness", raw: true), heat = object.physical
-        let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
-        let white = await library.texture("white", raw: true) { Painter.solid(.white) }
-        let black = await library.texture("black") { Painter.solid(.black) }
-        guard let color, let normal = relief ?? flat, let lights = night ?? black, let shine = rough ?? white,
-              let warmth = await library.texture("heat-\(id)", draw: { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }) else {
-            Log.scene.error("\(id) has no pictures")
-            return
-        }
+        let level = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
+        let plain = await library.texture("white", raw: true) { Painter.solid(.white) }
+        let dark = await library.texture("black") { Painter.solid(.black) }
+        guard let color = picture, let flat = level, let white = plain, let black = dark else { Log.scene.error("\(id) has no pictures"); return }
         m.baseColor.texture = .init(color)
-        m.normal.texture = .init(normal)
-        m.emissiveColor.texture = .init(lights)
-        m.roughness.texture = .init(shine)
-        m.custom.texture = .init(warmth)
-        look.surface = [relief == nil ? 0 : 1, airStyle?.soft ?? 0.05, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
+        m.normal.texture = .init(flat)
+        m.emissiveColor.texture = .init(black)
+        m.roughness.texture = .init(white)
+        m.custom.texture = .init(black)
         if let a = airStyle { look.air = SIMD4(a.color, a.strength) }
         if isStar { look.edge = SIMD4(UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25), 1) }
+        look.surface.y = airStyle?.soft ?? 0.05
         look.show.w = isRound ? 0 : 1
+        // Show the world as soon as its colours are here, and add the finer maps when they arrive.
         globe.model?.materials = [m]
+        applyLook()
+        let relief = await map("normal", raw: true), night = await map("night"), rough = await map("roughness", raw: true), heat = object.physical
+        if let relief { m.normal.texture = .init(relief) }
+        if let night { m.emissiveColor.texture = .init(night) }
+        if let rough { m.roughness.texture = .init(rough) }
+        if let warmth = await library.texture("heat-\(id)", draw: { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }) { m.custom.texture = .init(warmth) }
+        look.surface = [relief == nil ? 0 : 1, look.surface.y, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
+        globe.model?.materials = [m]
+        applyLook()
 
         if isStar { await addGlow() } else {
             await addClouds()

@@ -31,6 +31,8 @@ final class MapOverlay: UIView {
     private let lineLayer = CALayer()
     /// The free part of the screen, where names may go.
     var insetTop: CGFloat = 0, insetBottom: CGFloat = 0
+    /// Places inside it where names may not go.
+    var reserved: [CGRect] = []
 
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -75,8 +77,8 @@ final class MapOverlay: UIView {
             let c = color(path.id)
             pair.whole.path = whole
             pair.trail.path = trail
-            pair.whole.strokeColor = c.withAlphaComponent(isSelected ? 0.55 : path.isMoon ? 0.22 : 0.20).cgColor
-            pair.trail.strokeColor = c.withAlphaComponent(isSelected ? 0.95 : 0.42).cgColor
+            pair.whole.strokeColor = c.withAlphaComponent(isSelected ? 0.55 : path.isFaint ? 0.07 : 0.22).cgColor
+            pair.trail.strokeColor = c.withAlphaComponent(isSelected ? 0.95 : path.isFaint ? 0.16 : 0.42).cgColor
             pair.whole.lineWidth = isSelected ? 1.5 : 1
             pair.trail.lineWidth = isSelected ? 2 : 1.2
         }
@@ -84,7 +86,7 @@ final class MapOverlay: UIView {
     }
 
     func drawLabels(_ wanted: [Label], selected: String) {
-        var taken: [CGRect] = [], shown: Set<String> = []
+        var taken = reserved, shown: Set<String> = []
         let area = bounds.inset(by: UIEdgeInsets(top: insetTop, left: 4, bottom: insetBottom, right: 4))
         for l in wanted.sorted(by: { ($0.id == selected ? -1 : $0.rank, $0.id) < ($1.id == selected ? -1 : $1.rank, $1.id) }) {
             let view = labels[l.id] ?? make(l)

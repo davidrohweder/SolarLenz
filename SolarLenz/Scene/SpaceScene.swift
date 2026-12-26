@@ -39,7 +39,8 @@ final class SpaceScene {
     var trueSizes = false { didSet { if trueSizes != oldValue { resize() } } }
 
     /// A line on the map, starting at the body and running back the way it came.
-    struct Path { var id: String; var points: [SIMD3<Float>]; var closed: Bool; var isMoon: Bool }
+    struct Path { var id: String; var points: [SIMD3<Float>]; var closed: Bool; /// Dwarf planets, whose tilted paths would hide the planets'.
+        var isFaint: Bool }
 
     init(store: ContentStore = .shared, step: ScaleStep) {
         self.store = store
@@ -411,10 +412,10 @@ final class SpaceScene {
                     let r = simd_length(p)
                     return base + turnToEquator(OrbitMath.scene(p / max(r, 1e-12)), n, host) * moonDistance(n, host, stretch: Float(r / max(el.a, 1e-12)))
                 }
-                return Path(id: n.object.id, points: points, closed: true, isMoon: true)
+                return Path(id: n.object.id, points: points, closed: true, isFaint: false)
             }
             guard n.rank <= 2 || n.object.id == highlighted else { return nil }
-            return Path(id: n.object.id, points: OrbitMath.path(el, points: el.e > 0.6 ? 260 : 140).map(Self.squeeze), closed: el.e < 1, isMoon: false)
+            return Path(id: n.object.id, points: OrbitMath.path(el, points: el.e > 0.6 ? 260 : 140).map(Self.squeeze), closed: el.e < 1, isFaint: n.rank >= 2)
         }
         orbitVersion += 1
     }

@@ -184,6 +184,9 @@ nonisolated final class SearchIndex: Sendable {
 
     private func isPlaceOrTopic(_ id: String) -> Bool { !id.hasPrefix("event-") }
 
+    /// Words people use to ask for something, which sound a little like some moons.
+    private static let commands: Set<String> = ["layer", "layers", "quiz", "test", "tour", "journey", "lesson", "teach", "temperature", "heat", "map", "table", "room", "orbit", "orbits", "labels", "names", "faster", "slower", "rings", "missions"]
+
     /// The closest name to any run of up to four words.
     private func near(_ words: [String], in gap: Range<Int>) -> Mention? {
         var best: Mention?
@@ -191,7 +194,7 @@ nonisolated final class SearchIndex: Sendable {
             for n in 1...min(4, gap.upperBound - i) {
                 let part = Array(words[i..<(i + n)])
                 // Ordinary words are never a misheard name, and a run mustn't end on filler it doesn't need.
-                if part.allSatisfy(TextTools.common.contains) { continue }
+                if part.allSatisfy(TextTools.common.contains) || part.contains(where: Self.commands.contains) { continue }
                 if n > 1, let last = part.last, TextTools.common.contains(last), last.count > 2 { continue }
                 let text = part.joined(), joined = Array(text.utf8)
                 guard joined.count >= 4 else { continue }

@@ -75,7 +75,7 @@ final class FlowTests: XCTestCase {
             continueAfterFailure = true
             try app.performAccessibilityAudit(for: [.dynamicType, .hitRegion, .sufficientElementDescription, .textClipped]) { issue in
                 print("AUDIT \(link): \(issue.compactDescription) | \(issue.element?.label.prefix(60) ?? "no element")")
-                return true
+                return false
             }
             app.terminate()
         }

@@ -62,7 +62,7 @@ final class WorldStageUIView: UIView, UIGestureRecognizerDelegate {
     private var updates: (any Cancellable)?
     private var settings: WorldStage?
     private let fill: CGFloat
-    private var isPlaced = false, turned: Float = 0, isHeld = false, heldPoint: CGPoint?, shownPlace: String?, isGround = false
+    private var isPlaced = false, placedDistance: Float = 1, turned: Float = 0, isHeld = false, heldPoint: CGPoint?, shownPlace: String?, isGround = false
     private let axis: simd_quatf
     private let sun: SIMD3<Float> = [-60, 22, 46]
 
@@ -120,10 +120,20 @@ final class WorldStageUIView: UIView, UIGestureRecognizerDelegate {
 
     override func layoutSubviews() {
         super.layoutSubviews()
-        guard bounds.height > 40 else { return }
+        // SwiftUI may lay the view out before it has a width.
+        guard bounds.height > 40, bounds.width > 40 else { return }
+        let h = home
+        if isPlaced, abs(h.distance - placedDistance) > placedDistance * 0.02 {
+            // The view changed shape, so stand where the world fills it as before.
+            rig.distanceLimits = h.distance * 0.32...h.distance * 2.2
+            var pose = rig.pose
+            pose.distance *= h.distance / placedDistance
+            placedDistance = h.distance
+            rig.set(pose)
+        }
         if !isPlaced {
             isPlaced = true
-            let h = home
+            placedDistance = h.distance
             rig.distanceLimits = h.distance * 0.32...h.distance * 2.2
             rig.pitchLimits = -1.35...1.35
             var start = h

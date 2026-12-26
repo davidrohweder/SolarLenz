@@ -81,7 +81,9 @@ final class SpaceMapUIView: UIView, UIGestureRecognizerDelegate {
     private var isPlaced = false
     override func layoutSubviews() {
         super.layoutSubviews()
-        guard bounds.height > 100, !isPlaced else { return }
+        // The title and the zoom buttons stand here.
+        overlay.reserved = [CGRect(x: 0, y: safeAreaInsets.top + 68, width: 250, height: 90), CGRect(x: bounds.width - 80, y: safeAreaInsets.top + 68, width: 80, height: 160)]
+        guard bounds.height > 100, bounds.width > 100, !isPlaced else { return }
         isPlaced = true
         rig.set(home(explorer.scale))
         // Arrive gently from a little farther out.
