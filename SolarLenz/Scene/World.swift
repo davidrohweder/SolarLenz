@@ -1,3 +1,4 @@
+import Metal
 import RealityKit
 import UIKit
 
@@ -8,27 +9,43 @@ nonisolated enum LensLayer: String, CaseIterable, Identifiable, Sendable {
     var title: String { self == .interior ? "Inside" : "Temperature" }
 }
 
-/// Loads the shader graphs and textures once and hands out copies.
+/// What the shaders in Worlds.metal need to know. Four numbers at a time, so that both sides agree on the layout.
+nonisolated struct Look: Equatable {
+    var sun = SIMD4<Float>(0, 0, 0, 0)
+    var lens = SIMD4<Float>(0, 0, -1, 2)
+    var air = SIMD4<Float>(0, 0, 0, 0)
+    var edge = SIMD4<Float>(0, 0, 0, 0)
+    var surface = SIMD4<Float>(0, 0.05, 0, 0)
+    var show = SIMD4<Float>(0, 0, 0, 0)
+    var rings = SIMD4<Float>(0, 0, 0, 0)
+}
+
+/// Loads the shaders and textures once and hands out copies.
 @MainActor
 final class MaterialLibrary {
     static let shared = MaterialLibrary()
+    enum Shader: String { case world = "worldSurface", clouds = "cloudSurface", air = "airSurface", rings = "ringSurface" }
+    private var shaders: [Shader: CustomMaterial] = [:]
+    private let code = MTLCreateSystemDefaultDevice()?.makeDefaultLibrary()
     // Worlds load side by side and ask for the same things, so the work itself is shared.
-    private var shaders: [String: Task<ShaderGraphMaterial?, Never>] = [:]
     private var files: [String: Task<TextureResource?, Never>] = [:]
     private var textures: [String: TextureResource] = [:]
 
-    func shader(_ name: String) async -> ShaderGraphMaterial? {
-        if let s = shaders[name] { return await s.value }
-        let work = Task { () -> ShaderGraphMaterial? in
-            guard let url = Bundle.main.url(forResource: name, withExtension: "usda", subdirectory: "Shaders"),
-                  let data = try? Data(contentsOf: url) else { Log.scene.error("Missing shader \(name)"); return nil }
-            do { return try await ShaderGraphMaterial(named: "/Root/\(name)", from: data) } catch {
-                Log.scene.error("Shader \(name) failed: \(String(describing: error))")
-                return nil
+    func shader(_ name: Shader) -> CustomMaterial? {
+        if let m = shaders[name] { return m }
+        guard let code else { Log.scene.error("No shaders in the app"); return nil }
+        do {
+            var m = try CustomMaterial(surfaceShader: .init(named: name.rawValue, in: code), lightingModel: .unlit)
+            if name == .world { m.opacityThreshold = 0.5 } else {
+                m.blending = .transparent(opacity: .init(scale: 1))
+                m.writesDepth = false
             }
+            shaders[name] = m
+            return m
+        } catch {
+            Log.scene.error("Shader \(name.rawValue) failed: \(String(describing: error))")
+            return nil
         }
-        shaders[name] = work
-        return await work.value
     }
 
     func texture(_ url: URL, raw: Bool = false) async -> TextureResource? {
@@ -64,10 +81,9 @@ final class World {
     let spin = Entity()
     private let globe = ModelEntity()
     private var clouds: ModelEntity?, air: ModelEntity?, rings: ModelEntity?, glow: ModelEntity?, inside: ModelEntity?
-    private var ringSpan: (Float, Float) = (0, 0)
+    private var look = Look()
     private(set) var isLoaded = false
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
-    private var sun = SIMD3<Float>.zero, isLit = false
 
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
 
@@ -123,77 +139,69 @@ final class World {
             await addInside()
             return
         }
-        guard var m = await library.shader("World") else { return }
-        func set(_ name: String, _ t: TextureResource?) { if let t { m.put(name, t) } else { Log.scene.error("\(id) has no picture for \(name)") } }
-
-        var color: TextureResource?
-        if let url = media.texture(id, "color") { color = await library.texture(url) }
+        guard var m = library.shader(.world) else { return }
+        func map(_ kind: String, raw: Bool = false) async -> TextureResource? {
+            guard let url = media.texture(id, kind) else { return nil }
+            return await library.texture(url, raw: raw)
+        }
+        var color = await map("color")
         if color == nil {
             let hex = object.color, banded = (object.radiusKm ?? 0) > 20_000
             color = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }
         }
-        set("ColorMap", color)
-        let heat = object.physical
-        set("ThermalMap", await library.texture("heat-\(id)") { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) })
-
-        if isStar {
-            m.put("Glowing", 1)
-            m.put("EdgeColor", UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25))
-        }
+        let relief = await map("normal", raw: true), night = await map("night"), rough = await map("roughness", raw: true), heat = object.physical
         let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
-        let white = await library.texture("white") { Painter.solid(.white) }
+        let white = await library.texture("white", raw: true) { Painter.solid(.white) }
         let black = await library.texture("black") { Painter.solid(.black) }
-        if let url = media.texture(id, "normal"), let t = await library.texture(url, raw: true) {
-            set("NormalMap", t)
-            m.put("Relief", 1)
-        } else { set("NormalMap", flat) }
-        if let url = media.texture(id, "night"), let t = await library.texture(url) {
-            set("NightMap", t)
-            m.put("Night", 1.3)
-        } else { set("NightMap", black) }
-        if let url = media.texture(id, "roughness"), let t = await library.texture(url, raw: true) {
-            set("RoughnessMap", t)
-            m.put("Glint", 0.55)
-        } else { set("RoughnessMap", white) }
-        if let a = airStyle {
-            m.put("Air", a.strength)
-            m.put("AirColor", a.color)
-            m.put("Softness", a.soft)
+        guard let color, let normal = relief ?? flat, let lights = night ?? black, let shine = rough ?? white,
+              let warmth = await library.texture("heat-\(id)", draw: { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }) else {
+            Log.scene.error("\(id) has no pictures")
+            return
         }
+        m.baseColor.texture = .init(color)
+        m.normal.texture = .init(normal)
+        m.emissiveColor.texture = .init(lights)
+        m.roughness.texture = .init(shine)
+        m.custom.texture = .init(warmth)
+        look.surface = [relief == nil ? 0 : 1, airStyle?.soft ?? 0.05, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
+        if let a = airStyle { look.air = SIMD4(a.color, a.strength) }
+        if isStar { look.edge = SIMD4(UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25), 1) }
+        look.show.w = isRound ? 0 : 1
         globe.model?.materials = [m]
 
         if isStar { await addGlow() } else {
             await addClouds()
-            await addAir()
+            addAir()
             await addRings()
         }
         await addInside()
-        applySun()
         applyLens()
     }
 
+    /// Clouds, air and rings are see-through and share a centre, so they need to be told their order.
+    private func shell(_ mesh: MeshResource, _ m: CustomMaterial, scale: Float, order: Int32) -> ModelEntity {
+        let e = ModelEntity(mesh: mesh, materials: [m])
+        e.scale = .one * scale
+        e.components.set(ModelSortGroupComponent(group: shells, order: order))
+        spin.addChild(e)
+        return e
+    }
+    private let shells = ModelSortGroup(depthPass: nil)
+
     private func addClouds() async {
         guard let url = MediaStore.shared.texture(object.id, "clouds"), let t = await MaterialLibrary.shared.texture(url),
-              var m = await MaterialLibrary.shared.shader("Clouds") else { return }
-        m.put("ColorMap", t)
-        let e = ModelEntity(mesh: MeshFactory.globe(), materials: [m])
-        e.scale = .one * 1.008
-        spin.addChild(e)
-        clouds = e
+              var m = MaterialLibrary.shared.shader(.clouds) else { return }
+        m.baseColor.texture = .init(t)
+        clouds = shell(MeshFactory.globe(), m, scale: 1.008, order: 1)
     }
 
-    private func addAir() async {
-        guard let a = airStyle, var m = await MaterialLibrary.shared.shader("Air") else { return }
-        m.put("AirColor", a.color)
-        m.put("Air", a.strength)
-        let e = ModelEntity(mesh: MeshFactory.globe(), materials: [m])
-        e.scale = .one * 1.035
-        spin.addChild(e)
-        air = e
+    private func addAir() {
+        guard airStyle != nil, let m = MaterialLibrary.shared.shader(.air) else { return }
+        air = shell(MeshFactory.globe(), m, scale: 1.035, order: 2)
     }
 
     private func addRings() async {
-        guard let list = object.rings, !list.isEmpty, let radius = object.radiusKm, var m = await MaterialLibrary.shared.shader("Rings") else { return }
+        guard let list = object.rings, !list.isEmpty, let radius = object.radiusKm, var m = MaterialLibrary.shared.shader(.rings) else { return }
         // Saturn's far, faint rings would dwarf the planet; show what a telescope shows.
         let shown = list.filter { $0.outerKm < radius * 2.6 }
         let media = MediaStore.shared, picture = media.texture(object.id, "ring")
@@ -209,12 +217,10 @@ final class World {
             t = await MaterialLibrary.shared.texture("ring-\(object.id)") { Painter.ringStrip(span, inner: inner, outer: outer, color: hex) }
         }
         guard let t else { return }
-        m.put("ColorMap", t)
+        m.baseColor.texture = .init(t)
         m.faceCulling = .none
-        ringSpan = (Float(inner / radius), Float(outer / radius))
-        let e = ModelEntity(mesh: MeshFactory.ring(inner: ringSpan.0, outer: ringSpan.1), materials: [m])
-        spin.addChild(e)
-        rings = e
+        look.rings = [Float(inner / radius), Float(outer / radius), 0, 0]
+        rings = shell(MeshFactory.ring(inner: look.rings.x, outer: look.rings.y), m, scale: 1, order: 3)
     }
 
     private func addGlow() async {
@@ -256,16 +262,17 @@ final class World {
     func showGround(_ on: Bool) async {
         let media = MediaStore.shared
         guard let url = media.texture(object.id, on ? "surface" : "color"), let t = await MaterialLibrary.shared.texture(url) else { return }
-        edit(globe) {
-            $0.put("ColorMap", t)
-            $0.put("Air", on ? 0.15 : airStyle?.strength ?? 0)
-        }
+        var relief: TextureResource?
+        if let url = media.texture(object.id, on ? "surface_normal" : "normal") { relief = await MaterialLibrary.shared.texture(url, raw: true) }
+        guard var m = globe.model?.materials.first as? CustomMaterial else { return }
+        m.baseColor.texture = .init(t)
+        if let relief { m.normal.texture = .init(relief) }
+        globe.model?.materials = [m]
+        look.surface.x = relief == nil ? 0 : 1
+        look.air.w = on ? 0.15 : airStyle?.strength ?? 0
         air?.isEnabled = !on
-        guard on, let relief = media.texture(object.id, "surface_normal"), let n = await MaterialLibrary.shared.texture(relief, raw: true) else {
-            edit(globe) { $0.put("Relief", 0) }
-            return
-        }
-        edit(globe) { $0.put("NormalMap", n); $0.put("Relief", 1) }
+        clouds?.isEnabled = !on
+        applyLook()
     }
 
     var hasInterior: Bool { !(object.layers ?? []).isEmpty }
@@ -273,38 +280,21 @@ final class World {
 
     // MARK: Changing things
 
-    private func edit(_ entity: ModelEntity?, _ change: (inout ShaderGraphMaterial) -> Void) {
-        guard let entity, var m = entity.model?.materials.first as? ShaderGraphMaterial else { return }
-        change(&m)
-        entity.model?.materials = [m]
-    }
-
-    /// Where the light comes from, in scene coordinates. Call again whenever the world or the Sun has moved.
-    func light(from position: SIMD3<Float>) {
-        guard position != sun || ringSpan.1 > 0 || !isLit else { return }
-        isLit = isLoaded
-        sun = position
-        applySun()
-    }
-
-    private func applySun() {
+    private func applyLook() {
         guard isLoaded else { return }
-        let sun = sun, centre = root.position(relativeTo: nil)
-        let axis = simd_normalize(spin.convert(direction: [0, 1, 0], to: nil)), radius = root.scale(relativeTo: nil).x, span = ringSpan
-        for e in [clouds, air] { edit(e) { $0.put("SunPosition", sun) } }
-        edit(globe) {
-            $0.put("SunPosition", sun)
-            $0.put("Axis", axis)
-            guard span.1 > 0 else { return }
-            $0.put("Centre", centre)
-            $0.put("RingInner", span.0 * radius)
-            $0.put("RingOuter", span.1 * radius)
+        for e in [globe, clouds, air, rings] {
+            guard let e, var m = e.model?.materials.first as? CustomMaterial else { continue }
+            m.withMutableUniforms(ofType: Look.self, stage: .surfaceShader) { values, _ in values = look }
+            e.model?.materials = [m]
         }
-        edit(rings) {
-            $0.put("SunPosition", sun)
-            $0.put("Centre", centre)
-            $0.put("Radius", radius)
-        }
+    }
+
+    /// Where the light comes from, in scene coordinates. Call again whenever the Sun has moved.
+    func light(from position: SIMD3<Float>) {
+        let sun = SIMD4(position, 0)
+        guard sun != look.sun else { return }
+        look.sun = sun
+        applyLook()
     }
 
     /// Shows a layer inside a cone from the camera. A cosine of -1 covers the whole world; nil turns the Lens off.
@@ -316,29 +306,11 @@ final class World {
     }
 
     private func applyLens() {
-        guard isLoaded else { return }
-        let lens = lens
-        let cut: Float = lens?.layer == .interior ? 1 : 0, heat: Float = lens?.layer == .temperature ? 1 : 0
-        func aim(_ m: inout ShaderGraphMaterial) {
-            m.put("LensDirection", lens?.direction ?? [0, 0, -1])
-            m.put("LensCos", lens?.cosine ?? 2)
-        }
-        edit(globe) {
-            aim(&$0)
-            $0.put("Cut", cut)
-            $0.put("Thermal", heat)
-        }
-        for e in [clouds, air] { edit(e) { aim(&$0); $0.put("Cut", lens == nil ? 0 : 1) } }
-        inside?.isEnabled = cut == 1
+        look.lens = SIMD4(lens?.direction ?? [0, 0, -1], lens?.cosine ?? 2)
+        look.show.x = lens?.layer == .interior ? 1 : 0
+        look.show.y = lens?.layer == .temperature ? 1 : 0
+        look.show.z = lens == nil ? 0 : 1
+        inside?.isEnabled = lens?.layer == .interior
+        applyLook()
     }
-}
-
-extension ShaderGraphMaterial {
-    // A misspelt name or a wrong type would otherwise go unnoticed.
-    private mutating func set(_ name: String, _ value: MaterialParameters.Value) {
-        do { try setParameter(name: name, value: value) } catch { Log.scene.error("Shader value \(name): \(String(describing: error))") }
-    }
-    mutating func put(_ name: String, _ v: Float) { set(name, .float(v)) }
-    mutating func put(_ name: String, _ v: SIMD3<Float>) { set(name, .simd3Float(v)) }
-    mutating func put(_ name: String, _ v: TextureResource) { set(name, .textureResource(v)) }
 }

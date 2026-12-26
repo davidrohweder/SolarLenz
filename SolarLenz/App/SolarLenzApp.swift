@@ -19,7 +19,7 @@ struct SolarLenzApp: App {
 
     var body: some Scene {
         WindowGroup {
-            Group { if isTesting { Color.black } else if let lab = UserDefaults.standard.string(forKey: "lab") { LabView(name: lab).ignoresSafeArea() } else { RootView() } }
+            Group { if isTesting { Color.black } else { RootView() } }
                 .environment(explorer)
                 .environment(talk)
                 .environment(explorer.prefs)

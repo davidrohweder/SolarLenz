@@ -68,7 +68,7 @@ targets = [("SolarLenz", "com.apple.product-type.application", "SolarLenz.app", 
            ("SolarLenzUITests", "com.apple.product-type.bundle.ui-testing", "SolarLenzUITests.xctest", "wrapper.cfbundle", ui)]
 
 folders = []
-for f in ("Content", "Media", "Shaders"):
+for f in ("Content", "Media"):
     folders.append(add("folder" + f, "PBXFileReference", lastKnownFileType="folder", path=f, sourceTree="<group>"))
     add("build" + f, "PBXBuildFile", fileRef=uid("folder" + f))
 add("resGroup", "PBXGroup", children=folders, path="Resources", sourceTree="<group>")
@@ -79,7 +79,7 @@ for name, ptype, prod, ftype, settings in targets:
     group = add("src" + name, "PBXFileSystemSynchronizedRootGroup", path=name, sourceTree="<group>")
     products.append(add("prod" + name, "PBXFileReference", explicitFileType=ftype, includeInIndex="0", path=prod,
                         sourceTree="BUILT_PRODUCTS_DIR"))
-    res = [uid("build" + f) for f in ("Content", "Media", "Shaders")] if name == "SolarLenz" else []
+    res = [uid("build" + f) for f in ("Content", "Media")] if name == "SolarLenz" else []
     phases = [add(p + name, p, buildActionMask="2147483647", files=(res if "Resources" in p else []),
                   runOnlyForDeploymentPostprocessing="0")
               for p in ("PBXSourcesBuildPhase", "PBXFrameworksBuildPhase", "PBXResourcesBuildPhase")]
