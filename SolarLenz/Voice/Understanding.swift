@@ -9,7 +9,7 @@ nonisolated enum ScaleStep: Int, CaseIterable, Identifiable, Codable, Sendable {
         switch self {
         case .inner: "Light crosses it in about half an hour"
         case .solarSystem: "Light crosses it in about 11 hours"
-        case .stars: "About 40 light-years across"
+        case .stars: "From 4 to about 6,000 light-years away"
         case .galaxy: "About 100,000 light-years across"
         case .universe: "About 93 billion light-years across"
         }

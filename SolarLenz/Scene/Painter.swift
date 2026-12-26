@@ -48,6 +48,20 @@ enum Painter {
 
     static let starColors: [UIColor] = ["#9DB4FF", "#BCD0FF", "#E3EAFF", "#FFFDF6", "#FFF1D6", "#FFDDB0", "#FFC58A", "#FF9E6B"].map { UIColor(hex: $0) }
 
+    /// An illustration that fades out before its edges, so that it can float in space.
+    static func vignette(_ path: String, color: UIColor) -> CGImage {
+        guard let picture = MediaStore.shared.image(path, maxPixels: 512) else { return glow(color) }
+        return image(CGSize(width: 512, height: 512)) { c in
+            let k = 512 / min(picture.size.width, picture.size.height), w = picture.size.width * k, h = picture.size.height * k
+            UIGraphicsPushContext(c)
+            picture.draw(in: CGRect(x: (512 - w) / 2, y: (512 - h) / 2, width: w, height: h))
+            UIGraphicsPopContext()
+            c.setBlendMode(.destinationIn)
+            let fade = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [UIColor.black.cgColor, UIColor.black.cgColor, UIColor.clear.cgColor] as CFArray, locations: [0, 0.45, 1])!
+            c.drawRadialGradient(fade, startCenter: CGPoint(x: 256, y: 256), startRadius: 0, endCenter: CGPoint(x: 256, y: 256), endRadius: 254, options: [.drawsAfterEndLocation])
+        }
+    }
+
     /// The inside of a world, seen as if cut through the middle.
     static func crossSection(_ layers: [SpaceObject.Layer], base: String) -> CGImage {
         image(CGSize(width: 1024, height: 1024)) { c in

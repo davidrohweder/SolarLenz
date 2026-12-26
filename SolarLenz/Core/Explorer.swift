@@ -135,6 +135,14 @@ final class Explorer {
         if paths[tab]?.last != route { paths[tab, default: []].append(route) }
     }
 
+    /// Opens a world's page with its named places showing, turned to one of them.
+    private(set) var place: String?
+    func showPlace(_ id: String?, on world: String) {
+        place = id ?? ""
+        open(world)
+    }
+    func clearPlace() { place = nil }
+
     func setScale(_ step: ScaleStep) {
         guard step != scale else { return }
         scale = step
@@ -168,7 +176,7 @@ final class Explorer {
         if o.id == "oort-cloud" { return .stars }
         if let ly = o.sky?.distanceLy {
             if ly > 120_000 || o.kind == .galaxy || o.kind == .cosmicStructure { return .universe }
-            return ly <= 45 ? .stars : .galaxy
+            return [.nebula, .starCluster, .blackHole, .neutronStar].contains(o.kind) ? .galaxy : .stars
         }
         switch o.kind {
         case .galaxy, .cosmicStructure: return .universe

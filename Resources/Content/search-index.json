@@ -3388,9 +3388,11 @@
   {
    "id": "charon.mordor-macula",
    "type": "feature",
-   "name": "Mordor Macula",
+   "name": "Neverland Regio",
    "terms": [
-    "mordor macula"
+    "neverland regio",
+    "mordor macula",
+    "mordor"
    ],
    "parent": "charon"
   },

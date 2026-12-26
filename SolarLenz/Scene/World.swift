@@ -60,7 +60,7 @@ final class World {
     private var ringSpan: (Float, Float) = (0, 0)
     private(set) var isLoaded = false
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
-    private var sun = SIMD3<Float>.zero
+    private var sun = SIMD3<Float>.zero, isLit = false
 
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
 
@@ -257,6 +257,8 @@ final class World {
 
     /// Where the light comes from, in scene coordinates. Call again whenever the world or the Sun has moved.
     func light(from position: SIMD3<Float>) {
+        guard position != sun || ringSpan.1 > 0 || !isLit else { return }
+        isLit = isLoaded
         sun = position
         applySun()
     }

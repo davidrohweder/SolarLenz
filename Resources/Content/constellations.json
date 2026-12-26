@@ -1210,14 +1210,14 @@
    "name": "Volans",
    "genitive": "Volantis",
    "meaning": "The flying fish",
-   "brightestStar": "Beta Volantis",
+   "brightestStar": "Gamma Volantis",
    "bestMonth": 3,
    "hemisphere": "southern",
    "zodiac": false,
    "areaSqDeg": 141,
    "raDeg": 117.0,
    "decDeg": -70.0,
-   "spoken": "Volans means the flying fish. Its brightest star is Beta Volantis, and evenings in March are a good time to see it."
+   "spoken": "Volans means the flying fish. Its brightest star is Gamma Volantis, and evenings in March are a good time to see it."
   },
   {
    "id": "vul",

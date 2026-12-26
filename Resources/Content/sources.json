@@ -12,8 +12,8 @@
    "id": "nssdc",
    "title": "NASA Planetary Fact Sheets",
    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
-   "consulted": false,
-   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
   },
   {
    "id": "nasa-moons",
@@ -33,8 +33,8 @@
    "id": "usgs-names",
    "title": "IAU Gazetteer of Planetary Nomenclature (USGS)",
    "url": "https://planetarynames.wr.usgs.gov/",
-   "consulted": false,
-   "note": "Named as a place to check. The values were written from general knowledge and not read from this source for this release."
+   "consulted": true,
+   "note": "Pages from this source were read in December 2026."
   },
   {
    "id": "nasa-exoplanet-archive",

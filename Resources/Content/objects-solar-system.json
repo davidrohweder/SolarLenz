@@ -275,16 +275,16 @@
      "id": "mercury.caloris-basin",
      "name": "Caloris Basin",
      "type": "basin",
-     "latDeg": 30.5,
-     "lonDeg": 170.2,
-     "diameterKm": 1550.0,
+     "latDeg": 31.65,
+     "lonDeg": 161.98,
+     "diameterKm": 1500.0,
      "note": "One of the largest impact basins in the solar system. The blow was so strong that it broke up the ground on the opposite side of the planet."
     },
     {
      "id": "mercury.rachmaninoff",
      "name": "Rachmaninoff",
      "type": "crater",
-     "latDeg": 27.67,
+     "latDeg": 27.66,
      "lonDeg": 57.37,
      "diameterKm": 305.0,
      "note": "A large double-ringed basin with smooth plains that may be some of the youngest lava on Mercury."
@@ -293,17 +293,17 @@
      "id": "mercury.rembrandt",
      "name": "Rembrandt",
      "type": "basin",
-     "latDeg": -33.0,
-     "lonDeg": 88.0,
-     "diameterKm": 715.0,
+     "latDeg": -32.89,
+     "lonDeg": 87.87,
+     "diameterKm": 716.0,
      "note": "A huge basin, first seen by the MESSENGER spacecraft in 2008."
     },
     {
      "id": "mercury.kuiper",
      "name": "Kuiper",
      "type": "crater",
-     "latDeg": -11.3,
-     "lonDeg": -31.2,
+     "latDeg": -11.34,
+     "lonDeg": -31.32,
      "diameterKm": 62.0,
      "note": "One of the brightest craters on Mercury, with fresh rays of debris."
     },
@@ -311,8 +311,8 @@
      "id": "mercury.beethoven",
      "name": "Beethoven",
      "type": "basin",
-     "latDeg": -20.8,
-     "lonDeg": -123.9,
+     "latDeg": -20.86,
+     "lonDeg": -124.21,
      "diameterKm": 630.0,
      "note": "A big old basin named after the composer Ludwig van Beethoven."
     },
@@ -320,16 +320,16 @@
      "id": "mercury.tolstoj",
      "name": "Tolstoj",
      "type": "basin",
-     "latDeg": -16.2,
-     "lonDeg": -164.7,
-     "diameterKm": 356.0,
+     "latDeg": -16.23,
+     "lonDeg": -164.64,
+     "diameterKm": 355.0,
      "note": "An ancient basin named after the writer Leo Tolstoy."
     },
     {
      "id": "mercury.hokusai",
      "name": "Hokusai",
      "type": "crater",
-     "latDeg": 57.8,
+     "latDeg": 57.84,
      "lonDeg": 16.65,
      "diameterKm": 114.0,
      "note": "A young crater whose bright rays stretch more than a thousand kilometres."
@@ -553,9 +553,9 @@
      "id": "venus.alpha-regio",
      "name": "Alpha Regio",
      "type": "highland",
-     "latDeg": -25.5,
-     "lonDeg": 1.3,
-     "diameterKm": 1897.0,
+     "latDeg": -22,
+     "lonDeg": 5,
+     "diameterKm": 1500.0,
      "note": "Crumpled old ground, one of the first features found on Venus by radar from Earth."
     },
     {
@@ -769,8 +769,8 @@
      "id": "earth.mount-everest",
      "name": "Mount Everest",
      "type": "mountain",
-     "latDeg": 27.99,
-     "lonDeg": 86.93,
+     "latDeg": 27.988,
+     "lonDeg": 86.925,
      "diameterKm": 30.0,
      "note": "The highest mountain above sea level, 8,849 metres tall.",
      "noteImperial": "The highest mountain above sea level, 29,000 feet tall."
@@ -789,8 +789,8 @@
      "id": "earth.amazon-rainforest",
      "name": "Amazon Rainforest",
      "type": "forest",
-     "latDeg": -3.5,
-     "lonDeg": -62.0,
+     "latDeg": -3.0,
+     "lonDeg": -60.0,
      "diameterKm": 3000.0,
      "note": "The largest tropical rainforest on Earth, home to about one in ten known species."
     },
@@ -800,7 +800,7 @@
      "type": "desert",
      "latDeg": 23.0,
      "lonDeg": 13.0,
-     "diameterKm": 4500.0,
+     "diameterKm": 4800.0,
      "note": "The largest hot desert on Earth, about as big as the United States."
     },
     {
@@ -843,8 +843,8 @@
      "id": "earth.grand-canyon",
      "name": "Grand Canyon",
      "type": "canyon",
-     "latDeg": 36.1,
-     "lonDeg": -112.1,
+     "latDeg": 36.3,
+     "lonDeg": -112.75,
      "diameterKm": 446.0,
      "note": "A canyon carved by the Colorado River, showing nearly two billion years of rock."
     },
@@ -854,7 +854,7 @@
      "type": "crater",
      "latDeg": 21.4,
      "lonDeg": -89.5,
-     "diameterKm": 180.0,
+     "diameterKm": 190.0,
      "say": "CHEEK-shoo-loob",
      "note": "A buried crater left by the asteroid that helped end the age of the dinosaurs 66 million years ago."
     },
@@ -1071,9 +1071,9 @@
      "id": "mars.valles-marineris",
      "name": "Valles Marineris",
      "type": "canyon",
-     "latDeg": -14.0,
-     "lonDeg": -59.0,
-     "diameterKm": 4000.0,
+     "latDeg": -14.01,
+     "lonDeg": -58.59,
+     "diameterKm": 3761.0,
      "say": "VAL-iss mar-ih-NAIR-iss",
      "note": "A canyon system that would stretch across the United States. In places it is 7 kilometres deep.",
      "noteImperial": "A canyon system that would stretch across the United States. In places it is 4.3 miles deep."
@@ -1082,18 +1082,18 @@
      "id": "mars.tharsis-montes",
      "name": "Tharsis Montes",
      "type": "volcano",
-     "latDeg": 1.0,
-     "lonDeg": -112.5,
-     "diameterKm": 1840.0,
+     "latDeg": 1.57,
+     "lonDeg": -112.58,
+     "diameterKm": 2059.0,
      "note": "Three giant volcanoes in a row on a huge bulge."
     },
     {
      "id": "mars.ascraeus-mons",
      "name": "Ascraeus Mons",
      "type": "volcano",
-     "latDeg": 11.9,
-     "lonDeg": -104.1,
-     "diameterKm": 460.0,
+     "latDeg": 11.92,
+     "lonDeg": -104.08,
+     "diameterKm": 456.0,
      "note": "The second highest volcano on Mars, about 18 kilometres tall.",
      "noteImperial": "The second highest volcano on Mars, about 11 miles tall."
     },
@@ -1101,36 +1101,36 @@
      "id": "mars.pavonis-mons",
      "name": "Pavonis Mons",
      "type": "volcano",
-     "latDeg": 1.5,
+     "latDeg": 1.48,
      "lonDeg": -112.96,
-     "diameterKm": 375.0,
+     "diameterKm": 367.0,
      "note": "The middle volcano of the Tharsis three, sitting almost on the equator."
     },
     {
      "id": "mars.arsia-mons",
      "name": "Arsia Mons",
      "type": "volcano",
-     "latDeg": -8.35,
-     "lonDeg": -120.1,
-     "diameterKm": 435.0,
+     "latDeg": -8.26,
+     "lonDeg": -120.09,
+     "diameterKm": 470.0,
      "note": "A giant volcano known for the long white cloud that forms beside it each year."
     },
     {
      "id": "mars.elysium-mons",
      "name": "Elysium Mons",
      "type": "volcano",
-     "latDeg": 25.0,
-     "lonDeg": 147.2,
-     "diameterKm": 400.0,
+     "latDeg": 25.02,
+     "lonDeg": 147.21,
+     "diameterKm": 401.0,
      "note": "The largest volcano on the Elysium side of Mars."
     },
     {
      "id": "mars.hellas-planitia",
      "name": "Hellas Planitia",
      "type": "basin",
-     "latDeg": -42.4,
+     "latDeg": -42.43,
      "lonDeg": 70.5,
-     "diameterKm": 2300.0,
+     "diameterKm": 2299.0,
      "note": "One of the biggest impact basins in the solar system, and the lowest place on Mars, about 7 kilometres deep.",
      "noteImperial": "One of the biggest impact basins in the solar system, and the lowest place on Mars, about 4.3 miles deep."
     },
@@ -1139,43 +1139,43 @@
      "name": "Argyre Planitia",
      "type": "basin",
      "latDeg": -49.7,
-     "lonDeg": -43.4,
-     "diameterKm": 1800.0,
+     "lonDeg": -44.0,
+     "diameterKm": 1700.0,
      "note": "A deep impact basin that may once have held a lake."
     },
     {
      "id": "mars.isidis-planitia",
      "name": "Isidis Planitia",
      "type": "basin",
-     "latDeg": 12.9,
-     "lonDeg": 87.0,
-     "diameterKm": 1200.0,
+     "latDeg": 13.94,
+     "lonDeg": 88.38,
+     "diameterKm": 1225.0,
      "note": "An ancient impact basin. Jezero Crater lies on its edge."
     },
     {
      "id": "mars.utopia-planitia",
      "name": "Utopia Planitia",
      "type": "plain",
-     "latDeg": 46.7,
-     "lonDeg": 117.5,
-     "diameterKm": 3300.0,
+     "latDeg": 46.74,
+     "lonDeg": 117.52,
+     "diameterKm": 3560.0,
      "note": "A vast buried basin where Viking 2 and China's Zhurong rover landed. It holds a lot of underground ice."
     },
     {
      "id": "mars.syrtis-major",
      "name": "Syrtis Major",
      "type": "dark region",
-     "latDeg": 8.4,
-     "lonDeg": 69.5,
-     "diameterKm": 1500.0,
+     "latDeg": 9.2,
+     "lonDeg": 67.1,
+     "diameterKm": 1215.0,
      "note": "A dark volcanic plain, and the first feature ever drawn on another planet, in 1659."
     },
     {
      "id": "mars.gale-crater",
      "name": "Gale Crater",
      "type": "crater",
-     "latDeg": -5.4,
-     "lonDeg": 137.8,
+     "latDeg": -5.37,
+     "lonDeg": 137.81,
      "diameterKm": 154.0,
      "note": "The crater where the Curiosity rover is exploring. It once held a lake."
     },
@@ -1185,7 +1185,7 @@
      "type": "mountain",
      "latDeg": -5.08,
      "lonDeg": 137.85,
-     "diameterKm": 90.0,
+     "diameterKm": 89.0,
      "note": "A layered mountain in Gale Crater, 5 kilometres tall. Its official name is Aeolis Mons.",
      "noteImperial": "A layered mountain in Gale Crater, 3.1 miles tall. Its official name is Aeolis Mons."
     },
@@ -1193,9 +1193,9 @@
      "id": "mars.jezero-crater",
      "name": "Jezero Crater",
      "type": "crater",
-     "latDeg": 18.38,
-     "lonDeg": 77.58,
-     "diameterKm": 49.0,
+     "latDeg": 18.41,
+     "lonDeg": 77.69,
+     "diameterKm": 47.5,
      "say": "YEH-zuh-roh",
      "note": "The crater where the Perseverance rover is looking for signs of ancient life. A river once made a delta here."
     },
@@ -1203,35 +1203,35 @@
      "id": "mars.meridiani-planum",
      "name": "Meridiani Planum",
      "type": "plain",
-     "latDeg": -0.2,
-     "lonDeg": -2.5,
-     "diameterKm": 1060.0,
+     "latDeg": -0.04,
+     "lonDeg": -3.14,
+     "diameterKm": 1059.0,
      "note": "The plain where the Opportunity rover drove for more than 14 years."
     },
     {
      "id": "mars.gusev-crater",
      "name": "Gusev Crater",
      "type": "crater",
-     "latDeg": -14.5,
-     "lonDeg": 175.4,
-     "diameterKm": 166.0,
+     "latDeg": -14.53,
+     "lonDeg": 175.52,
+     "diameterKm": 158.0,
      "note": "The landing place of the Spirit rover in 2004."
     },
     {
      "id": "mars.chryse-planitia",
      "name": "Chryse Planitia",
      "type": "plain",
-     "latDeg": 28.4,
-     "lonDeg": -40.3,
-     "diameterKm": 1550.0,
+     "latDeg": 28.43,
+     "lonDeg": -40.31,
+     "diameterKm": 1542.0,
      "note": "A smooth plain where Viking 1 made the first successful long-lasting landing on Mars, in 1976."
     },
     {
      "id": "mars.cydonia",
      "name": "Cydonia",
      "type": "region",
-     "latDeg": 40.7,
-     "lonDeg": -9.5,
+     "latDeg": 40.75,
+     "lonDeg": -9.46,
      "diameterKm": 1200.0,
      "note": "Home of the so-called Face on Mars, which sharper pictures showed is just a hill."
     },
@@ -1239,8 +1239,8 @@
      "id": "mars.noctis-labyrinthus",
      "name": "Noctis Labyrinthus",
      "type": "canyon",
-     "latDeg": -6.9,
-     "lonDeg": -102.0,
+     "latDeg": -6.36,
+     "lonDeg": -101.19,
      "diameterKm": 1190.0,
      "note": "A maze of canyons, often filled with morning mist."
     },
@@ -1248,18 +1248,18 @@
      "id": "mars.planum-boreum",
      "name": "Planum Boreum",
      "type": "ice cap",
-     "latDeg": 87.3,
-     "lonDeg": 54.0,
-     "diameterKm": 1100.0,
+     "latDeg": 88.0,
+     "lonDeg": 15.0,
+     "diameterKm": 1200.0,
      "note": "The north polar cap, mostly water ice, with a thin layer of dry ice in winter."
     },
     {
      "id": "mars.planum-australe",
      "name": "Planum Australe",
      "type": "ice cap",
-     "latDeg": -83.9,
-     "lonDeg": 160.0,
-     "diameterKm": 1450.0,
+     "latDeg": -83.35,
+     "lonDeg": 157.7,
+     "diameterKm": 1430.0,
      "note": "The south polar cap, made of water ice and frozen carbon dioxide."
     }
    ],
@@ -1489,7 +1489,7 @@
      "id": "jupiter.south-equatorial-belt",
      "name": "South Equatorial Belt",
      "type": "cloud band",
-     "latDeg": -15.0,
+     "latDeg": -13.0,
      "note": "A dark belt that sometimes fades away and then comes back."
     },
     {
@@ -2268,8 +2268,8 @@
      "id": "ceres.occator",
      "name": "Occator",
      "type": "crater",
-     "latDeg": 19.8,
-     "lonDeg": -120.7,
+     "latDeg": 19.82,
+     "lonDeg": -120.67,
      "diameterKm": 92.0,
      "note": "A crater holding the brightest spots on Ceres, made of sodium carbonate salt."
     },
@@ -2277,8 +2277,8 @@
      "id": "ceres.ahuna-mons",
      "name": "Ahuna Mons",
      "type": "mountain",
-     "latDeg": -10.5,
-     "lonDeg": -44.2,
+     "latDeg": -10.48,
+     "lonDeg": -43.8,
      "diameterKm": 20.0,
      "note": "A lonely mountain about 4 kilometres high, probably a volcano that erupted icy mud.",
      "noteImperial": "A lonely mountain about 2.5 miles high, probably a volcano that erupted icy mud."
@@ -2287,9 +2287,9 @@
      "id": "ceres.kerwan",
      "name": "Kerwan",
      "type": "crater",
-     "latDeg": -10.8,
-     "lonDeg": 124.0,
-     "diameterKm": 284.0,
+     "latDeg": -10.77,
+     "lonDeg": 123.99,
+     "diameterKm": 280.0,
      "note": "The largest clear crater on Ceres."
     }
    ],
@@ -2430,9 +2430,9 @@
      "id": "pluto.tombaugh-regio",
      "name": "Tombaugh Regio",
      "type": "region",
-     "latDeg": 20.0,
-     "lonDeg": 179.0,
-     "diameterKm": 1800.0,
+     "latDeg": 7.62,
+     "lonDeg": -176.78,
+     "diameterKm": 2300.0,
      "say": "TOM-baw",
      "note": "Pluto's famous heart. It is named after Clyde Tombaugh, who discovered Pluto."
     },
@@ -2440,18 +2440,18 @@
      "id": "pluto.sputnik-planitia",
      "name": "Sputnik Planitia",
      "type": "plain",
-     "latDeg": 25.0,
-     "lonDeg": 175.0,
-     "diameterKm": 1300.0,
+     "latDeg": 19.51,
+     "lonDeg": 178.69,
+     "diameterKm": 1492.0,
      "note": "The left half of the heart: a basin of nitrogen ice that slowly churns like a lava lamp."
     },
     {
      "id": "pluto.tenzing-montes",
      "name": "Tenzing Montes",
      "type": "mountain",
-     "latDeg": -15.0,
-     "lonDeg": 175.0,
-     "diameterKm": 155.0,
+     "latDeg": -15.61,
+     "lonDeg": 177.38,
+     "diameterKm": 283.0,
      "note": "Water-ice mountains over 6 kilometres high, named after Everest climber Tenzing Norgay.",
      "noteImperial": "Water-ice mountains over 3.7 miles high, named after Everest climber Tenzing Norgay."
     },
@@ -2459,27 +2459,27 @@
      "id": "pluto.hillary-montes",
      "name": "Hillary Montes",
      "type": "mountain",
-     "latDeg": 3.0,
-     "lonDeg": 170.0,
-     "diameterKm": 113.0,
+     "latDeg": 3.26,
+     "lonDeg": 169.58,
+     "diameterKm": 388.0,
      "note": "Ice mountains named after Everest climber Edmund Hillary."
     },
     {
      "id": "pluto.belton-regio",
      "name": "Belton Regio",
      "type": "region",
-     "latDeg": -7.0,
-     "lonDeg": 105.0,
-     "diameterKm": 3000.0,
+     "latDeg": -9.21,
+     "lonDeg": 91.42,
+     "diameterKm": 3255.0,
      "note": "A dark, whale-shaped region stained red by sunlight acting on methane."
     },
     {
      "id": "pluto.wright-mons",
      "name": "Wright Mons",
      "type": "mountain",
-     "latDeg": -22.0,
-     "lonDeg": 173.0,
-     "diameterKm": 155.0,
+     "latDeg": -21.36,
+     "lonDeg": 173.24,
+     "diameterKm": 165.0,
      "note": "A broad mound with a hole in the middle, probably an ice volcano."
     }
    ],
@@ -3277,9 +3277,9 @@
      "id": "moon.sea-of-tranquility",
      "name": "Sea of Tranquility",
      "type": "sea",
-     "latDeg": 8.5,
-     "lonDeg": 31.4,
-     "diameterKm": 873.0,
+     "latDeg": 8.35,
+     "lonDeg": 30.83,
+     "diameterKm": 876.0,
      "note": "The dark lava plain where Apollo 11 landed in 1969. Its Latin name is Mare Tranquillitatis.",
      "aliases": [
       "Mare Tranquillitatis"
@@ -3298,8 +3298,8 @@
      "id": "moon.sea-of-serenity",
      "name": "Sea of Serenity",
      "type": "sea",
-     "latDeg": 28.0,
-     "lonDeg": 17.5,
+     "latDeg": 27.29,
+     "lonDeg": 18.36,
      "diameterKm": 674.0,
      "note": "A round, dark plain of old lava. Its Latin name is Mare Serenitatis.",
      "aliases": [
@@ -3310,9 +3310,9 @@
      "id": "moon.sea-of-crises",
      "name": "Sea of Crises",
      "type": "sea",
-     "latDeg": 17.0,
+     "latDeg": 16.18,
      "lonDeg": 59.1,
-     "diameterKm": 555.0,
+     "diameterKm": 556.0,
      "note": "An oval lava plain near the Moon's edge, easy to see without a telescope. Its Latin name is Mare Crisium.",
      "aliases": [
       "Mare Crisium"
@@ -3322,8 +3322,8 @@
      "id": "moon.sea-of-rains",
      "name": "Sea of Rains",
      "type": "sea",
-     "latDeg": 32.8,
-     "lonDeg": -15.6,
+     "latDeg": 34.72,
+     "lonDeg": -14.91,
      "diameterKm": 1146.0,
      "note": "A huge lava-filled impact basin. Its Latin name is Mare Imbrium.",
      "aliases": [
@@ -3334,8 +3334,8 @@
      "id": "moon.ocean-of-storms",
      "name": "Ocean of Storms",
      "type": "sea",
-     "latDeg": 18.4,
-     "lonDeg": -57.4,
+     "latDeg": 20.67,
+     "lonDeg": -56.68,
      "diameterKm": 2592.0,
      "note": "The largest dark area on the Moon. Its Latin name is Oceanus Procellarum.",
      "aliases": [
@@ -3346,8 +3346,8 @@
      "id": "moon.sea-of-clouds",
      "name": "Sea of Clouds",
      "type": "sea",
-     "latDeg": -21.3,
-     "lonDeg": -16.6,
+     "latDeg": -20.59,
+     "lonDeg": -17.29,
      "diameterKm": 715.0,
      "note": "A dark plain in the south of the near side. Its Latin name is Mare Nubium.",
      "aliases": [
@@ -3358,9 +3358,9 @@
      "id": "moon.sea-of-nectar",
      "name": "Sea of Nectar",
      "type": "sea",
-     "latDeg": -15.2,
-     "lonDeg": 35.5,
-     "diameterKm": 333.0,
+     "latDeg": -15.19,
+     "lonDeg": 34.6,
+     "diameterKm": 339.0,
      "note": "A small, round lava plain. Its Latin name is Mare Nectaris.",
      "aliases": [
       "Mare Nectaris"
@@ -3370,9 +3370,9 @@
      "id": "moon.sea-of-fertility",
      "name": "Sea of Fertility",
      "type": "sea",
-     "latDeg": -7.8,
-     "lonDeg": 51.3,
-     "diameterKm": 909.0,
+     "latDeg": -7.83,
+     "lonDeg": 53.67,
+     "diameterKm": 840.0,
      "note": "A lava plain near the eastern edge. The Soviet Luna 16 probe took samples here in 1970. Its Latin name is Mare Fecunditatis.",
      "aliases": [
       "Mare Fecunditatis"
@@ -3382,9 +3382,9 @@
      "id": "moon.sea-of-moisture",
      "name": "Sea of Moisture",
      "type": "sea",
-     "latDeg": -24.4,
-     "lonDeg": -38.6,
-     "diameterKm": 389.0,
+     "latDeg": -24.48,
+     "lonDeg": -38.57,
+     "diameterKm": 420.0,
      "note": "A small dark plain in the south-west of the near side. Its Latin name is Mare Humorum.",
      "aliases": [
       "Mare Humorum"
@@ -3394,9 +3394,9 @@
      "id": "moon.sea-of-cold",
      "name": "Sea of Cold",
      "type": "sea",
-     "latDeg": 56.0,
-     "lonDeg": 1.4,
-     "diameterKm": 1596.0,
+     "latDeg": 57.59,
+     "lonDeg": -0.01,
+     "diameterKm": 1446.0,
      "note": "A long, thin dark strip near the north. Its Latin name is Mare Frigoris.",
      "aliases": [
       "Mare Frigoris"
@@ -3406,8 +3406,8 @@
      "id": "moon.tycho",
      "name": "Tycho",
      "type": "crater",
-     "latDeg": -43.31,
-     "lonDeg": -11.36,
+     "latDeg": -43.3,
+     "lonDeg": -11.22,
      "diameterKm": 85.0,
      "say": "TY-koh",
      "note": "A young, bright crater, about 108 million years old. Its white rays stretch across the near side."
@@ -3418,7 +3418,7 @@
      "type": "crater",
      "latDeg": 9.62,
      "lonDeg": -20.08,
-     "diameterKm": 93.0,
+     "diameterKm": 96.0,
      "note": "A bright crater with stepped walls, about 800 million years old."
     },
     {
@@ -3427,7 +3427,7 @@
      "type": "crater",
      "latDeg": 8.12,
      "lonDeg": -38.01,
-     "diameterKm": 32.0,
+     "diameterKm": 29.5,
      "note": "A small bright crater with rays in the Ocean of Storms."
     },
     {
@@ -3479,8 +3479,8 @@
      "id": "moon.apennine-mountains",
      "name": "Apennine Mountains",
      "type": "mountain range",
-     "latDeg": 18.9,
-     "lonDeg": -3.7,
+     "latDeg": 19.87,
+     "lonDeg": 0.03,
      "diameterKm": 600.0,
      "note": "Mountains up to 5 kilometres high on the edge of the Sea of Rains. Apollo 15 landed beside them.",
      "noteImperial": "Mountains up to 3.1 miles high on the edge of the Sea of Rains. Apollo 15 landed beside them."
@@ -3489,8 +3489,8 @@
      "id": "moon.apollo-12-landing-site",
      "name": "Apollo 12 landing site",
      "type": "landing site",
-     "latDeg": -3.01,
-     "lonDeg": -23.42,
+     "latDeg": -3.013,
+     "lonDeg": -23.422,
      "diameterKm": 10.0,
      "note": "Where the second crew landed, within walking distance of the older Surveyor 3 probe."
     },
@@ -3498,8 +3498,8 @@
      "id": "moon.apollo-14-landing-site",
      "name": "Apollo 14 landing site",
      "type": "landing site",
-     "latDeg": -3.65,
-     "lonDeg": -17.47,
+     "latDeg": -3.646,
+     "lonDeg": -17.472,
      "diameterKm": 10.0,
      "note": "Where Alan Shepard hit golf balls in 1971."
     },
@@ -3507,8 +3507,8 @@
      "id": "moon.apollo-15-landing-site",
      "name": "Apollo 15 landing site",
      "type": "landing site",
-     "latDeg": 26.13,
-     "lonDeg": 3.63,
+     "latDeg": 26.132,
+     "lonDeg": 3.633,
      "diameterKm": 10.0,
      "note": "The first landing to bring a lunar rover, beside the winding valley of Hadley Rille."
     },
@@ -3516,8 +3516,8 @@
      "id": "moon.apollo-16-landing-site",
      "name": "Apollo 16 landing site",
      "type": "landing site",
-     "latDeg": -8.97,
-     "lonDeg": 15.5,
+     "latDeg": -8.973,
+     "lonDeg": 15.501,
      "diameterKm": 10.0,
      "note": "The only Apollo landing in the bright, rugged highlands."
     },
@@ -3525,8 +3525,8 @@
      "id": "moon.apollo-17-landing-site",
      "name": "Apollo 17 landing site",
      "type": "landing site",
-     "latDeg": 20.19,
-     "lonDeg": 30.77,
+     "latDeg": 20.191,
+     "lonDeg": 30.772,
      "diameterKm": 10.0,
      "note": "The last place people walked on the Moon, in December 1972."
     },
@@ -3535,7 +3535,7 @@
      "name": "Shackleton",
      "type": "crater",
      "latDeg": -89.67,
-     "lonDeg": 129.8,
+     "lonDeg": 129.78,
      "diameterKm": 21.0,
      "note": "A crater at the south pole whose floor never sees the Sun and may hold ice. Future astronauts hope to explore nearby."
     },
@@ -3543,8 +3543,8 @@
      "id": "moon.south-pole-aitken-basin",
      "name": "South Pole-Aitken Basin",
      "type": "basin",
-     "latDeg": -53.0,
-     "lonDeg": -169.0,
+     "latDeg": -53,
+     "lonDeg": -169,
      "diameterKm": 2500.0,
      "note": "The largest known impact basin on the Moon, on the far side."
     },
@@ -3563,7 +3563,7 @@
      "type": "crater",
      "latDeg": -20.38,
      "lonDeg": 128.97,
-     "diameterKm": 185.0,
+     "diameterKm": 184.0,
      "note": "A dark-floored crater on the far side, named after a Russian rocket pioneer."
     },
     {
@@ -3571,7 +3571,7 @@
      "name": "Von Kármán",
      "type": "crater",
      "latDeg": -44.45,
-     "lonDeg": 176.3,
+     "lonDeg": 176.25,
      "diameterKm": 186.0,
      "note": "The far-side crater where China's Chang'e 4 landed in 2019, the first landing on the far side."
     },
@@ -3579,9 +3579,9 @@
      "id": "moon.sea-of-moscow",
      "name": "Sea of Moscow",
      "type": "sea",
-     "latDeg": 27.3,
-     "lonDeg": 148.1,
-     "diameterKm": 277.0,
+     "latDeg": 27.28,
+     "lonDeg": 148.12,
+     "diameterKm": 276.0,
      "note": "One of the few dark plains on the far side, first seen by Luna 3 in 1959. Its Latin name is Mare Moscoviense.",
      "aliases": [
       "Mare Moscoviense"
@@ -3678,8 +3678,8 @@
      "id": "phobos.stickney",
      "name": "Stickney",
      "type": "crater",
-     "latDeg": 1.0,
-     "lonDeg": -49.0,
+     "latDeg": 1,
+     "lonDeg": -49,
      "diameterKm": 9.0,
      "note": "A crater so large that the blow nearly shattered Phobos. It is named after Angeline Stickney, who encouraged her husband to keep looking for Mars's moons."
     }
@@ -3853,17 +3853,17 @@
      "id": "io.loki-patera",
      "name": "Loki Patera",
      "type": "volcano",
-     "latDeg": 13.0,
-     "lonDeg": 51.0,
-     "diameterKm": 202.0,
+     "latDeg": 13.01,
+     "lonDeg": 51.21,
+     "diameterKm": 227.0,
      "note": "The largest volcanic pit on Io, probably a lake of lava that brightens and fades."
     },
     {
      "id": "io.pele",
      "name": "Pele",
      "type": "volcano",
-     "latDeg": -18.7,
-     "lonDeg": 104.7,
+     "latDeg": -18.71,
+     "lonDeg": 104.72,
      "diameterKm": 30.0,
      "note": "A volcano whose plume leaves a giant red ring around it."
     },
@@ -3871,8 +3871,8 @@
      "id": "io.prometheus",
      "name": "Prometheus",
      "type": "volcano",
-     "latDeg": -1.5,
-     "lonDeg": -153.9,
+     "latDeg": -1.52,
+     "lonDeg": -153.94,
      "diameterKm": 28.0,
      "note": "A volcano nicknamed the Old Faithful of Io, because its plume is always there."
     }
@@ -4006,7 +4006,7 @@
      "type": "broken ice",
      "latDeg": 9.7,
      "lonDeg": 87.3,
-     "diameterKm": 127.0,
+     "diameterKm": 144.0,
      "note": "A jumble of ice blocks that broke, drifted and froze again."
     },
     {
@@ -4147,17 +4147,17 @@
      "id": "ganymede.galileo-regio",
      "name": "Galileo Regio",
      "type": "dark region",
-     "latDeg": 35.6,
-     "lonDeg": -137.6,
-     "diameterKm": 3200.0,
+     "latDeg": 45,
+     "lonDeg": -127,
+     "diameterKm": 4439.0,
      "note": "A huge, dark, ancient plain big enough to spot from Earth with a good telescope."
     },
     {
      "id": "ganymede.tros",
      "name": "Tros",
      "type": "crater",
-     "latDeg": 11.0,
-     "lonDeg": -27.4,
+     "latDeg": 11.14,
+     "lonDeg": -27.26,
      "diameterKm": 94.0,
      "note": "A bright young crater seen clearly by the Juno spacecraft."
     }
@@ -4252,8 +4252,8 @@
      "name": "Valhalla",
      "type": "basin",
      "latDeg": 14.7,
-     "lonDeg": -56.0,
-     "diameterKm": 3800.0,
+     "lonDeg": -56,
+     "diameterKm": 3000.0,
      "note": "The largest ringed impact basin known in the solar system."
     },
     {
@@ -4262,7 +4262,7 @@
      "type": "basin",
      "latDeg": 32.2,
      "lonDeg": -139.9,
-     "diameterKm": 1600.0,
+     "diameterKm": 1400.0,
      "note": "A bright impact scar surrounded by rings."
     }
    ],
@@ -4684,8 +4684,8 @@
      "id": "mimas.herschel",
      "name": "Herschel",
      "type": "crater",
-     "latDeg": -1.4,
-     "lonDeg": -111.8,
+     "latDeg": -1.38,
+     "lonDeg": -111.76,
      "diameterKm": 139.0,
      "note": "A crater so big that the impact nearly broke Mimas apart."
     }
@@ -4882,8 +4882,8 @@
      "id": "tethys.odysseus",
      "name": "Odysseus",
      "type": "crater",
-     "latDeg": 32.8,
-     "lonDeg": -128.9,
+     "latDeg": 32.82,
+     "lonDeg": -128.89,
      "diameterKm": 445.0,
      "note": "A giant crater, about two fifths as wide as the moon."
     },
@@ -4891,7 +4891,7 @@
      "id": "tethys.ithaca-chasma",
      "name": "Ithaca Chasma",
      "type": "canyon",
-     "latDeg": -14.0,
+     "latDeg": -14,
      "lonDeg": -6.1,
      "diameterKm": 1219.0,
      "note": "A canyon system that stretches about three quarters of the way around Tethys."
@@ -4979,8 +4979,8 @@
      "id": "dione.evander",
      "name": "Evander",
      "type": "crater",
-     "latDeg": -57.0,
-     "lonDeg": -145.0,
+     "latDeg": -57,
+     "lonDeg": -145,
      "diameterKm": 350.0,
      "note": "The largest basin on Dione, near the south pole."
     }
@@ -5080,7 +5080,7 @@
      "type": "crater",
      "latDeg": -14.1,
      "lonDeg": -112.1,
-     "diameterKm": 48.0,
+     "diameterKm": 47.0,
      "note": "A young crater with bright rays, nicknamed the Splat."
     }
    ],
@@ -5191,8 +5191,8 @@
      "id": "titan.kraken-mare",
      "name": "Kraken Mare",
      "type": "sea",
-     "latDeg": 68.0,
-     "lonDeg": 50.0,
+     "latDeg": 68,
+     "lonDeg": 50,
      "diameterKm": 1170.0,
      "note": "The largest sea on Titan, filled with liquid methane and ethane."
     },
@@ -5200,8 +5200,8 @@
      "id": "titan.ligeia-mare",
      "name": "Ligeia Mare",
      "type": "sea",
-     "latDeg": 79.0,
-     "lonDeg": 112.0,
+     "latDeg": 79.7,
+     "lonDeg": 112.1,
      "diameterKm": 500.0,
      "note": "A methane sea bigger than Lake Superior."
     },
@@ -5209,8 +5209,8 @@
      "id": "titan.shangri-la",
      "name": "Shangri-La",
      "type": "dunes",
-     "latDeg": -10.0,
-     "lonDeg": -165.0,
+     "latDeg": -10,
+     "lonDeg": -165,
      "diameterKm": 2500.0,
      "note": "A dark region of dunes made of tar-like grains. Dragonfly will explore part of it."
     },
@@ -5218,8 +5218,8 @@
      "id": "titan.xanadu",
      "name": "Xanadu",
      "type": "region",
-     "latDeg": -15.0,
-     "lonDeg": -100.0,
+     "latDeg": -15,
+     "lonDeg": -100,
      "diameterKm": 3400.0,
      "note": "A bright, rugged area about the size of Australia."
     },
@@ -5227,8 +5227,8 @@
      "id": "titan.huygens-landing-site",
      "name": "Huygens landing site",
      "type": "landing site",
-     "latDeg": -10.6,
-     "lonDeg": 167.7,
+     "latDeg": -10.573,
+     "lonDeg": 167.665,
      "diameterKm": 10.0,
      "note": "Where the Huygens probe parachuted down in January 2005 and found rounded pebbles of ice."
     },
@@ -5236,8 +5236,8 @@
      "id": "titan.selk",
      "name": "Selk",
      "type": "crater",
-     "latDeg": 7.0,
-     "lonDeg": 161.0,
+     "latDeg": 7,
+     "lonDeg": 161,
      "diameterKm": 80.0,
      "note": "A crater where melted ice may have mixed with carbon chemicals. It is Dragonfly's main target."
     }
@@ -5400,8 +5400,8 @@
      "id": "iapetus.cassini-regio",
      "name": "Cassini Regio",
      "type": "dark region",
-     "latDeg": -28.0,
-     "lonDeg": -93.0,
+     "latDeg": -28.1,
+     "lonDeg": -92.6,
      "diameterKm": 1900.0,
      "note": "The coal-dark side of Iapetus, named after the astronomer who discovered this moon."
     },
@@ -6123,7 +6123,7 @@
      "name": "Kachina Chasma",
      "type": "canyon",
      "latDeg": -33.7,
-     "lonDeg": -114.0,
+     "lonDeg": -114,
      "diameterKm": 622.0,
      "note": "A long, steep-sided valley where the crust pulled apart."
     }
@@ -6291,7 +6291,7 @@
      "name": "Messina Chasmata",
      "type": "canyon",
      "latDeg": -33.3,
-     "lonDeg": -25.0,
+     "lonDeg": -25,
      "diameterKm": 1492.0,
      "note": "A canyon system about as long as the distance from Paris to Warsaw."
     },
@@ -7071,7 +7071,7 @@
    "summary": {
     "explorer": "Charon is half as big as Pluto. They face each other all the time, like dance partners.",
     "student": "Charon has a dark red cap at its north pole and a canyon system longer than the Grand Canyon.",
-    "expert": "The red cap, Mordor Macula, is methane that escaped from Pluto, froze at the winter pole and was turned into tholins by ultraviolet light."
+    "expert": "The red cap, now officially called Neverland Regio, is methane that escaped from Pluto, froze at the winter pole and was turned into tholins by ultraviolet light."
    },
    "orbit": {
     "frame": "parentEquator",
@@ -7108,12 +7108,16 @@
    "features": [
     {
      "id": "charon.mordor-macula",
-     "name": "Mordor Macula",
+     "name": "Neverland Regio",
      "type": "dark region",
      "latDeg": 80.0,
      "lonDeg": 0.0,
-     "diameterKm": 475.0,
-     "note": "A dark red polar cap, stained by gas that escaped from Pluto. The name comes from The Lord of the Rings, and is informal."
+     "diameterKm": 375.0,
+     "note": "A dark red polar cap, stained by gas that escaped from Pluto. It is named after Peter Pan's Neverland, and used to be nicknamed Mordor.",
+     "aliases": [
+      "Mordor Macula",
+      "Mordor"
+     ]
     },
     {
      "id": "charon.serenity-chasma",
@@ -7785,9 +7789,9 @@
      "id": "vesta.rheasilvia",
      "name": "Rheasilvia",
      "type": "basin",
-     "latDeg": -75.0,
-     "lonDeg": -59.0,
-     "diameterKm": 505.0,
+     "latDeg": -71.95,
+     "lonDeg": 86.3,
+     "diameterKm": 450.0,
      "note": "A giant crater almost as wide as Vesta itself, with a central peak about 20 kilometres high.",
      "noteImperial": "A giant crater almost as wide as Vesta itself, with a central peak about 12 miles high."
     }
@@ -9848,7 +9852,7 @@
    "color": "#8C7B6B",
    "summary": {
     "explorer": "This is a ring of space rocks between Mars and Jupiter. There is so much room that spacecraft fly right through!",
-    "student": "The belt holds over a million asteroids wider than a kilometre, but all of it together weighs only about 3 percent of our Moon.",
+    "student": "The belt holds around a million asteroids wider than a kilometre, but all of it together weighs only about 3 percent of our Moon.",
     "expert": "Jupiter's gravity stirred the region and stopped a planet forming. The Kirkwood gaps mark orbits cleared by resonances with Jupiter."
    },
    "region": {
