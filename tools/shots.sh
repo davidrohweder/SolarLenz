@@ -21,4 +21,4 @@ for spec in "$@"; do
   sips -s format jpeg -s formatOptions 62 --resampleWidth "${SHOT_WIDTH:-440}" "shots/$name.png" --out "shots/$name.jpg" >/dev/null
   echo "SHOT-BEGIN $name"; base64 -b 20000 -i "shots/$name.jpg"; echo "SHOT-END $name"
 done
-limit 40 xcrun simctl spawn "$udid" log show --last 5m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | cut -c1-300 | tail -70
+limit 40 xcrun simctl spawn "$udid" log show --last 5m --style compact --predicate 'subsystem == "SolarLenz"' 2>/dev/null | cut -c24-300 | sed -E 's/\[[0-9]+:[0-9a-f]+\]//' | sort | uniq -c | head -70

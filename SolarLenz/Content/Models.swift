@@ -173,7 +173,7 @@ nonisolated struct Topic: Codable, Identifiable, Hashable, Sendable {
 nonisolated struct Mission: Codable, Identifiable, Hashable, Sendable {
     var id: String, name: String
     var agency: String?, launched: String?, ended: String?, status: String?, type: String?
-    var targets: [String]?, crew: [String]?
+    var targets: [String]?, crew: String?
     var summary: String?, highlight: String?, asOf: String?, spoken: String?
     var sources: [String]?
 }

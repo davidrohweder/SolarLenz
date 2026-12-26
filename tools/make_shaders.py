@@ -56,6 +56,10 @@ class Graph:
         self.inputs.append(f"        {USD[t]} inputs:{name} = {lit(t, default)}")
         return Val(self, t, f"/Root/{self.name}.inputs:{name}")
 
+    def color(self, name, default):
+        """A colour that the app sets as three numbers."""
+        return self.node("ND_convert_vector3_color3", "color3", **{"in": ("vector3", self.param(name, "vector3", default))})
+
     def texture(self, name, t="color3", wrap="periodic"):
         self.inputs.append(f"        asset inputs:{name}")
         uv = self.node("ND_texcoord_vector2", "vector2")
@@ -128,8 +132,9 @@ def world():
     sun = g.param("SunPosition", "vector3", (0, 0, 0))
     light = g.norm(sun - p)
     view = g.norm(cam - p)
-    # Relief from a tangent-space normal map.
-    tan = g.tangent()
+    axis = g.param("Axis", "vector3", (0, 1, 0))
+    # Relief from a tangent-space normal map. East is worked out from the pole, so meshes need no tangents.
+    tan = g.norm(g.cross(axis, n0))
     bit = g.cross(n0, tan)
     relief = g.param("Relief", "float", 0)
     nx, ny, _ = g.split(g.texture("NormalMap", "vector3"), "vector3", 0)
@@ -137,15 +142,19 @@ def world():
     ndl0, ndl = g.dot(n0, light), g.dot(n, light)
     soft = g.param("Softness", "float", 0.05)  # wider twilight for worlds with air
     day = g.clamp((ndl + soft) / (soft + 1)) * g.smooth(ndl0, -0.12, 0.06)
-    base = g.texture("ColorMap") * g.param("Tint", "color3", (1, 1, 1))
+    base = g.texture("ColorMap") * g.color("Tint", (1, 1, 1))
     # The shadow that rings throw on their planet.
-    centre, axis = g.param("Centre", "vector3", (0, 0, 0)), g.param("Axis", "vector3", (0, 1, 0))
+    centre = g.param("Centre", "vector3", (0, 0, 0))
     inner, outer = g.param("RingInner", "float", 0), g.param("RingOuter", "float", 0)
     along = g.dot(centre - p, axis) / g.dot(light, axis)
     hit = g.length((p + light * along) - centre)
     ring = g.greater(along, 0, 1, 0) * g.greater(hit, inner, 1, 0) * g.greater(outer, hit, 1, 0)
     day = day * (1 - ring * 0.6)
-    color = base * (day * g.param("Sunlight", "float", 1.35) + g.param("Ambient", "float", 0.02))
+    # Suns light themselves, and look dimmer and redder towards the edge.
+    glowing, facing = g.param("Glowing", "float", 0), g.clamp(g.dot(n0, view))
+    own = (0.35 + g.pow(facing, 0.6) * 0.65) * g.param("Brightness", "float", 1.6)
+    color = base * g.mix("float", day * g.param("Sunlight", "float", 1.35) + g.param("Ambient", "float", 0.02), own, glowing)
+    color = color + g.color("EdgeColor", (1, 0.35, 0.05)) * (g.pow(1 - facing, 3) * 0.9 * glowing)
     # Sunlight glinting off water; the map is roughness, so dark is shiny.
     rough, _, _ = g.split(g.texture("RoughnessMap"), "color3", 0)
     glint = g.pow(g.clamp(g.dot(n0, g.norm(light + view))), 90) * (1 - rough) * g.clamp(ndl0) * g.param("Glint", "float", 0)
@@ -154,7 +163,7 @@ def world():
     color = color + g.texture("NightMap") * ((1 - g.smooth(ndl0, -0.18, 0.08)) * g.param("Night", "float", 0))
     # Air seen edge-on.
     edge = g.pow(1 - g.clamp(g.dot(n0, view)), 3.2)
-    color = color + g.param("AirColor", "color3", (0.3, 0.6, 1)) * (edge * g.smooth(ndl0, -0.25, 0.5) * g.param("Air", "float", 0))
+    color = color + g.color("AirColor", (0.3, 0.6, 1)) * (edge * g.smooth(ndl0, -0.25, 0.5) * g.param("Air", "float", 0))
     inside = lens(g, p, cam)
     thermal = g.texture("ThermalMap") * (0.55 + g.clamp(g.dot(n0, view)) * 0.45)
     color = g.mix("color3", color, thermal, inside * g.param("Thermal", "float", 0))
@@ -168,8 +177,8 @@ def star():
     facing = g.clamp(g.dot(n, g.norm(cam - p)))
     # Real suns look dimmer and redder towards the edge.
     dim = 0.35 + g.pow(facing, 0.6) * 0.65
-    color = g.texture("ColorMap") * g.param("Tint", "color3", (1, 1, 1)) * (dim * g.param("Brightness", "float", 1.6))
-    color = color + g.param("EdgeColor", "color3", (1, 0.35, 0.05)) * (g.pow(1 - facing, 3) * 0.9)
+    color = g.texture("ColorMap") * g.color("Tint", (1, 1, 1)) * (dim * g.param("Brightness", "float", 1.6))
+    color = color + g.color("EdgeColor", (1, 0.35, 0.05)) * (g.pow(1 - facing, 3) * 0.9)
     inside = lens(g, p, cam)
     color = g.mix("color3", color, g.texture("ThermalMap"), inside * g.param("Thermal", "float", 0))
     g.finish(color, 1 - inside * g.param("Cut", "float", 0), 0.5)
@@ -184,7 +193,7 @@ def air():
     ndl = g.dot(n, light)
     glow = g.smooth(facing, 0, 0.42) * (1 - g.smooth(facing, 0.3, 0.75))
     sunset = g.smooth(ndl, -0.25, 0.05) * (1 - g.smooth(ndl, 0.05, 0.35))
-    color = g.mix("color3", g.param("AirColor", "color3", (0.3, 0.6, 1)), g.param("SunsetColor", "color3", (1, 0.45, 0.2)), sunset * 0.6)
+    color = g.mix("color3", g.color("AirColor", (0.3, 0.6, 1)), g.color("SunsetColor", (1, 0.45, 0.2)), sunset * 0.6)
     g.finish(color, glow * g.smooth(ndl, -0.25, 0.35) * g.param("Air", "float", 0.8) * (1 - lens(g, p, cam) * g.param("Cut", "float", 0)))
 
 
@@ -210,7 +219,7 @@ def rings():
     lit_ = 1 - g.greater(along, 0, 1, 0) * (1 - g.smooth(miss, radius * 0.97, radius * 1.04))
     tex = g.texture("ColorMap", "color4", "clamp")
     r, gg, b, a = g.split(tex, "color4", 0)
-    color = g.combine("color3", r, gg, b) * g.param("Tint", "color3", (1, 1, 1)) * (lit_ * 1.15 + 0.03)
+    color = g.combine("color3", r, gg, b) * g.color("Tint", (1, 1, 1)) * (lit_ * 1.15 + 0.03)
     g.finish(color, a * g.param("Opacity", "float", 1))
 
 

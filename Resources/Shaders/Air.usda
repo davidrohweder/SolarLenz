@@ -10,8 +10,8 @@ def Xform "Root"
     def Material "Air"
     {
         float3 inputs:SunPosition = (0.0, 0.0, 0.0)
-        color3f inputs:AirColor = (0.3, 0.6, 1.0)
-        color3f inputs:SunsetColor = (1.0, 0.45, 0.2)
+        float3 inputs:AirColor = (0.3, 0.6, 1.0)
+        float3 inputs:SunsetColor = (1.0, 0.45, 0.2)
         float inputs:Air = 0.8
         float3 inputs:LensDirection = (0.0, 0.0, -1.0)
         float inputs:LensCos = 2.0
@@ -170,22 +170,36 @@ def Xform "Root"
 
         def Shader "n20"
         {
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/Air.inputs:AirColor>
+            color3f outputs:out
+        }
+
+        def Shader "n21"
+        {
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/Air.inputs:SunsetColor>
+            color3f outputs:out
+        }
+
+        def Shader "n22"
+        {
             uniform token info:id = "ND_multiply_float"
             float inputs:in1.connect = </Root/Air/n19.outputs:out>
             float inputs:in2 = 0.6
             float outputs:out
         }
 
-        def Shader "n21"
+        def Shader "n23"
         {
             uniform token info:id = "ND_mix_color3"
-            color3f inputs:bg.connect = </Root/Air.inputs:AirColor>
-            color3f inputs:fg.connect = </Root/Air.inputs:SunsetColor>
-            float inputs:mix.connect = </Root/Air/n20.outputs:out>
+            color3f inputs:bg.connect = </Root/Air/n20.outputs:out>
+            color3f inputs:fg.connect = </Root/Air/n21.outputs:out>
+            float inputs:mix.connect = </Root/Air/n22.outputs:out>
             color3f outputs:out
         }
 
-        def Shader "n22"
+        def Shader "n24"
         {
             uniform token info:id = "ND_smoothstep_float"
             float inputs:in.connect = </Root/Air/n11.outputs:out>
@@ -194,23 +208,23 @@ def Xform "Root"
             float outputs:out
         }
 
-        def Shader "n23"
+        def Shader "n25"
         {
             uniform token info:id = "ND_multiply_float"
             float inputs:in1.connect = </Root/Air/n15.outputs:out>
-            float inputs:in2.connect = </Root/Air/n22.outputs:out>
+            float inputs:in2.connect = </Root/Air/n24.outputs:out>
             float outputs:out
         }
 
-        def Shader "n24"
+        def Shader "n26"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Air/n23.outputs:out>
+            float inputs:in1.connect = </Root/Air/n25.outputs:out>
             float inputs:in2.connect = </Root/Air.inputs:Air>
             float outputs:out
         }
 
-        def Shader "n25"
+        def Shader "n27"
         {
             uniform token info:id = "ND_subtract_vector3"
             float3 inputs:in1.connect = </Root/Air/n1.outputs:out>
@@ -218,52 +232,52 @@ def Xform "Root"
             float3 outputs:out
         }
 
-        def Shader "n26"
+        def Shader "n28"
         {
             uniform token info:id = "ND_normalize_vector3"
-            float3 inputs:in.connect = </Root/Air/n25.outputs:out>
+            float3 inputs:in.connect = </Root/Air/n27.outputs:out>
             float3 outputs:out
         }
 
-        def Shader "n27"
+        def Shader "n29"
         {
             uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/Air/n26.outputs:out>
+            float3 inputs:in1.connect = </Root/Air/n28.outputs:out>
             float3 inputs:in2.connect = </Root/Air.inputs:LensDirection>
             float outputs:out
         }
 
-        def Shader "n28"
+        def Shader "n30"
         {
             uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/Air/n27.outputs:out>
+            float inputs:value1.connect = </Root/Air/n29.outputs:out>
             float inputs:value2.connect = </Root/Air.inputs:LensCos>
             float inputs:in1 = 1.0
             float inputs:in2 = 0.0
             float outputs:out
         }
 
-        def Shader "n29"
+        def Shader "n31"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Air/n28.outputs:out>
+            float inputs:in1.connect = </Root/Air/n30.outputs:out>
             float inputs:in2.connect = </Root/Air.inputs:Cut>
             float outputs:out
         }
 
-        def Shader "n30"
+        def Shader "n32"
         {
             uniform token info:id = "ND_subtract_float"
             float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/Air/n29.outputs:out>
+            float inputs:in2.connect = </Root/Air/n31.outputs:out>
             float outputs:out
         }
 
-        def Shader "n31"
+        def Shader "n33"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Air/n24.outputs:out>
-            float inputs:in2.connect = </Root/Air/n30.outputs:out>
+            float inputs:in1.connect = </Root/Air/n26.outputs:out>
+            float inputs:in2.connect = </Root/Air/n32.outputs:out>
             float outputs:out
         }
 
@@ -271,8 +285,8 @@ def Xform "Root"
         {
             uniform token info:id = "ND_realitykit_unlit_surfaceshader"
             bool inputs:applyPostProcessToneMap = 0
-            color3f inputs:color.connect = </Root/Air/n21.outputs:out>
-            float inputs:opacity.connect = </Root/Air/n31.outputs:out>
+            color3f inputs:color.connect = </Root/Air/n23.outputs:out>
+            float inputs:opacity.connect = </Root/Air/n33.outputs:out>
             bool inputs:hasPremultipliedAlpha = 0
             float inputs:opacityThreshold = 0.0
             token outputs:out

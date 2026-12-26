@@ -18,3 +18,6 @@ table|-skipIntro -quiet -room -link solarlenz://room/tabletop
 oneworld|-skipIntro -quiet -room -link solarlenz://room/oneWorld
 walk|-skipIntro -quiet -room -link solarlenz://room/scaleWalk
 sky|-skipIntro -quiet -room -link solarlenz://room/sky
+sun1|-skipIntro -quiet -link solarlenz://world/sun
+sun2|-skipIntro -quiet -probe 2 -link solarlenz://world/sun
+sun3|-skipIntro -quiet -probe 3 -link solarlenz://world/sun

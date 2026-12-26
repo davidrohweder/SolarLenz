@@ -119,7 +119,7 @@ struct MissionPage: View {
             if let s = mission.summary { Text(s) }
             if let l = mission.launched { LabeledContent("Launched", value: day(l)) }
             if let e = mission.ended { LabeledContent("Ended", value: day(e)) }
-            if let c = mission.crew, !c.isEmpty { LabeledContent("Crew", value: Say.list(c)) }
+            if let c = mission.crew { LabeledContent("Crew", value: c) }
         }
     }
     private var status: String? {

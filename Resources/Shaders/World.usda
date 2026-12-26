@@ -10,22 +10,25 @@ def Xform "Root"
     def Material "World"
     {
         float3 inputs:SunPosition = (0.0, 0.0, 0.0)
+        float3 inputs:Axis = (0.0, 1.0, 0.0)
         float inputs:Relief = 0.0
         asset inputs:NormalMap
         float inputs:Softness = 0.05
         asset inputs:ColorMap
-        color3f inputs:Tint = (1.0, 1.0, 1.0)
+        float3 inputs:Tint = (1.0, 1.0, 1.0)
         float3 inputs:Centre = (0.0, 0.0, 0.0)
-        float3 inputs:Axis = (0.0, 1.0, 0.0)
         float inputs:RingInner = 0.0
         float inputs:RingOuter = 0.0
+        float inputs:Glowing = 0.0
+        float inputs:Brightness = 1.6
         float inputs:Sunlight = 1.35
         float inputs:Ambient = 0.02
+        float3 inputs:EdgeColor = (1.0, 0.35, 0.05)
         asset inputs:RoughnessMap
         float inputs:Glint = 0.0
         asset inputs:NightMap
         float inputs:Night = 0.0
-        color3f inputs:AirColor = (0.3, 0.6, 1.0)
+        float3 inputs:AirColor = (0.3, 0.6, 1.0)
         float inputs:Air = 0.0
         float3 inputs:LensDirection = (0.0, 0.0, -1.0)
         float inputs:LensCos = 2.0
@@ -93,8 +96,9 @@ def Xform "Root"
 
         def Shader "n9"
         {
-            uniform token info:id = "ND_tangent_vector3"
-            string inputs:space = "world"
+            uniform token info:id = "ND_crossproduct_vector3"
+            float3 inputs:in1.connect = </Root/World.inputs:Axis>
+            float3 inputs:in2.connect = </Root/World/n4.outputs:out>
             float3 outputs:out
         }
 
@@ -309,13 +313,20 @@ def Xform "Root"
 
         def Shader "n36"
         {
-            uniform token info:id = "ND_multiply_color3"
-            color3f inputs:in1.connect = </Root/World/n35.outputs:out>
-            color3f inputs:in2.connect = </Root/World.inputs:Tint>
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/World.inputs:Tint>
             color3f outputs:out
         }
 
         def Shader "n37"
+        {
+            uniform token info:id = "ND_multiply_color3"
+            color3f inputs:in1.connect = </Root/World/n35.outputs:out>
+            color3f inputs:in2.connect = </Root/World/n36.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n38"
         {
             uniform token info:id = "ND_subtract_vector3"
             float3 inputs:in1.connect = </Root/World.inputs:Centre>
@@ -323,76 +334,66 @@ def Xform "Root"
             float3 outputs:out
         }
 
-        def Shader "n38"
-        {
-            uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/World/n37.outputs:out>
-            float3 inputs:in2.connect = </Root/World.inputs:Axis>
-            float outputs:out
-        }
-
         def Shader "n39"
         {
             uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
+            float3 inputs:in1.connect = </Root/World/n38.outputs:out>
             float3 inputs:in2.connect = </Root/World.inputs:Axis>
             float outputs:out
         }
 
         def Shader "n40"
         {
-            uniform token info:id = "ND_divide_float"
-            float inputs:in1.connect = </Root/World/n38.outputs:out>
-            float inputs:in2.connect = </Root/World/n39.outputs:out>
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
+            float3 inputs:in2.connect = </Root/World.inputs:Axis>
             float outputs:out
         }
 
         def Shader "n41"
         {
-            uniform token info:id = "ND_multiply_vector3FA"
-            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
+            uniform token info:id = "ND_divide_float"
+            float inputs:in1.connect = </Root/World/n39.outputs:out>
             float inputs:in2.connect = </Root/World/n40.outputs:out>
-            float3 outputs:out
+            float outputs:out
         }
 
         def Shader "n42"
         {
-            uniform token info:id = "ND_add_vector3"
-            float3 inputs:in1.connect = </Root/World/n1.outputs:out>
-            float3 inputs:in2.connect = </Root/World/n41.outputs:out>
+            uniform token info:id = "ND_multiply_vector3FA"
+            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
+            float inputs:in2.connect = </Root/World/n41.outputs:out>
             float3 outputs:out
         }
 
         def Shader "n43"
         {
-            uniform token info:id = "ND_subtract_vector3"
-            float3 inputs:in1.connect = </Root/World/n42.outputs:out>
-            float3 inputs:in2.connect = </Root/World.inputs:Centre>
+            uniform token info:id = "ND_add_vector3"
+            float3 inputs:in1.connect = </Root/World/n1.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n42.outputs:out>
             float3 outputs:out
         }
 
         def Shader "n44"
         {
-            uniform token info:id = "ND_magnitude_vector3"
-            float3 inputs:in.connect = </Root/World/n43.outputs:out>
-            float outputs:out
+            uniform token info:id = "ND_subtract_vector3"
+            float3 inputs:in1.connect = </Root/World/n43.outputs:out>
+            float3 inputs:in2.connect = </Root/World.inputs:Centre>
+            float3 outputs:out
         }
 
         def Shader "n45"
         {
-            uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/World/n40.outputs:out>
-            float inputs:value2 = 0.0
-            float inputs:in1 = 1.0
-            float inputs:in2 = 0.0
+            uniform token info:id = "ND_magnitude_vector3"
+            float3 inputs:in.connect = </Root/World/n44.outputs:out>
             float outputs:out
         }
 
         def Shader "n46"
         {
             uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/World/n44.outputs:out>
-            float inputs:value2.connect = </Root/World.inputs:RingInner>
+            float inputs:value1.connect = </Root/World/n41.outputs:out>
+            float inputs:value2 = 0.0
             float inputs:in1 = 1.0
             float inputs:in2 = 0.0
             float outputs:out
@@ -400,50 +401,52 @@ def Xform "Root"
 
         def Shader "n47"
         {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n45.outputs:out>
-            float inputs:in2.connect = </Root/World/n46.outputs:out>
-            float outputs:out
-        }
-
-        def Shader "n48"
-        {
             uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/World.inputs:RingOuter>
-            float inputs:value2.connect = </Root/World/n44.outputs:out>
+            float inputs:value1.connect = </Root/World/n45.outputs:out>
+            float inputs:value2.connect = </Root/World.inputs:RingInner>
             float inputs:in1 = 1.0
             float inputs:in2 = 0.0
             float outputs:out
         }
 
-        def Shader "n49"
+        def Shader "n48"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n47.outputs:out>
-            float inputs:in2.connect = </Root/World/n48.outputs:out>
+            float inputs:in1.connect = </Root/World/n46.outputs:out>
+            float inputs:in2.connect = </Root/World/n47.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n49"
+        {
+            uniform token info:id = "ND_ifgreater_float"
+            float inputs:value1.connect = </Root/World.inputs:RingOuter>
+            float inputs:value2.connect = </Root/World/n45.outputs:out>
+            float inputs:in1 = 1.0
+            float inputs:in2 = 0.0
             float outputs:out
         }
 
         def Shader "n50"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n49.outputs:out>
-            float inputs:in2 = 0.6
+            float inputs:in1.connect = </Root/World/n48.outputs:out>
+            float inputs:in2.connect = </Root/World/n49.outputs:out>
             float outputs:out
         }
 
         def Shader "n51"
         {
-            uniform token info:id = "ND_subtract_float"
-            float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/World/n50.outputs:out>
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n50.outputs:out>
+            float inputs:in2 = 0.6
             float outputs:out
         }
 
         def Shader "n52"
         {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n33.outputs:out>
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
             float inputs:in2.connect = </Root/World/n51.outputs:out>
             float outputs:out
         }
@@ -451,122 +454,121 @@ def Xform "Root"
         def Shader "n53"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n52.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Sunlight>
+            float inputs:in1.connect = </Root/World/n33.outputs:out>
+            float inputs:in2.connect = </Root/World/n52.outputs:out>
             float outputs:out
         }
 
         def Shader "n54"
         {
-            uniform token info:id = "ND_add_float"
-            float inputs:in1.connect = </Root/World/n53.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Ambient>
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/World/n4.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n8.outputs:out>
             float outputs:out
         }
 
         def Shader "n55"
         {
-            uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/World/n36.outputs:out>
-            float inputs:in2.connect = </Root/World/n54.outputs:out>
-            color3f outputs:out
+            uniform token info:id = "ND_clamp_float"
+            float inputs:in.connect = </Root/World/n54.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 1.0
+            float outputs:out
         }
 
         def Shader "n56"
         {
-            uniform token info:id = "ND_texcoord_vector2"
-            float2 outputs:out
+            uniform token info:id = "ND_power_float"
+            float inputs:in1.connect = </Root/World/n55.outputs:out>
+            float inputs:in2 = 0.6
+            float outputs:out
         }
 
         def Shader "n57"
         {
-            uniform token info:id = "ND_image_color3"
-            asset inputs:file.connect = </Root/World.inputs:RoughnessMap>
-            float2 inputs:texcoord.connect = </Root/World/n56.outputs:out>
-            string inputs:uaddressmode = "periodic"
-            string inputs:vaddressmode = "clamp"
-            color3f outputs:out
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n56.outputs:out>
+            float inputs:in2 = 0.65
+            float outputs:out
         }
 
         def Shader "n58"
         {
-            uniform token info:id = "ND_separate3_color3"
-            color3f inputs:in.connect = </Root/World/n57.outputs:out>
-            float outputs:outr
-            float outputs:outg
-            float outputs:outb
+            uniform token info:id = "ND_add_float"
+            float inputs:in1.connect = </Root/World/n57.outputs:out>
+            float inputs:in2 = 0.35
+            float outputs:out
         }
 
         def Shader "n59"
         {
-            uniform token info:id = "ND_add_vector3"
-            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
-            float3 inputs:in2.connect = </Root/World/n8.outputs:out>
-            float3 outputs:out
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n58.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Brightness>
+            float outputs:out
         }
 
         def Shader "n60"
         {
-            uniform token info:id = "ND_normalize_vector3"
-            float3 inputs:in.connect = </Root/World/n59.outputs:out>
-            float3 outputs:out
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n53.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Sunlight>
+            float outputs:out
         }
 
         def Shader "n61"
         {
-            uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/World/n4.outputs:out>
-            float3 inputs:in2.connect = </Root/World/n60.outputs:out>
+            uniform token info:id = "ND_add_float"
+            float inputs:in1.connect = </Root/World/n60.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Ambient>
             float outputs:out
         }
 
         def Shader "n62"
         {
-            uniform token info:id = "ND_clamp_float"
-            float inputs:in.connect = </Root/World/n61.outputs:out>
-            float inputs:low = 0.0
-            float inputs:high = 1.0
+            uniform token info:id = "ND_mix_float"
+            float inputs:bg.connect = </Root/World/n61.outputs:out>
+            float inputs:fg.connect = </Root/World/n59.outputs:out>
+            float inputs:mix.connect = </Root/World.inputs:Glowing>
             float outputs:out
         }
 
         def Shader "n63"
         {
-            uniform token info:id = "ND_power_float"
-            float inputs:in1.connect = </Root/World/n62.outputs:out>
-            float inputs:in2 = 90.0
-            float outputs:out
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/World/n37.outputs:out>
+            float inputs:in2.connect = </Root/World/n62.outputs:out>
+            color3f outputs:out
         }
 
         def Shader "n64"
         {
-            uniform token info:id = "ND_subtract_float"
-            float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/World/n58.outputs:outr>
-            float outputs:out
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/World.inputs:EdgeColor>
+            color3f outputs:out
         }
 
         def Shader "n65"
         {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n63.outputs:out>
-            float inputs:in2.connect = </Root/World/n64.outputs:out>
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/World/n55.outputs:out>
             float outputs:out
         }
 
         def Shader "n66"
         {
-            uniform token info:id = "ND_clamp_float"
-            float inputs:in.connect = </Root/World/n26.outputs:out>
-            float inputs:low = 0.0
-            float inputs:high = 1.0
+            uniform token info:id = "ND_power_float"
+            float inputs:in1.connect = </Root/World/n65.outputs:out>
+            float inputs:in2 = 3.0
             float outputs:out
         }
 
         def Shader "n67"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n65.outputs:out>
-            float inputs:in2.connect = </Root/World/n66.outputs:out>
+            float inputs:in1.connect = </Root/World/n66.outputs:out>
+            float inputs:in2 = 0.9
             float outputs:out
         }
 
@@ -574,23 +576,22 @@ def Xform "Root"
         {
             uniform token info:id = "ND_multiply_float"
             float inputs:in1.connect = </Root/World/n67.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Glint>
+            float inputs:in2.connect = </Root/World.inputs:Glowing>
             float outputs:out
         }
 
         def Shader "n69"
         {
-            uniform token info:id = "ND_combine3_color3"
-            float inputs:in1.connect = </Root/World/n68.outputs:out>
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/World/n64.outputs:out>
             float inputs:in2.connect = </Root/World/n68.outputs:out>
-            float inputs:in3.connect = </Root/World/n68.outputs:out>
             color3f outputs:out
         }
 
         def Shader "n70"
         {
             uniform token info:id = "ND_add_color3"
-            color3f inputs:in1.connect = </Root/World/n55.outputs:out>
+            color3f inputs:in1.connect = </Root/World/n63.outputs:out>
             color3f inputs:in2.connect = </Root/World/n69.outputs:out>
             color3f outputs:out
         }
@@ -604,7 +605,7 @@ def Xform "Root"
         def Shader "n72"
         {
             uniform token info:id = "ND_image_color3"
-            asset inputs:file.connect = </Root/World.inputs:NightMap>
+            asset inputs:file.connect = </Root/World.inputs:RoughnessMap>
             float2 inputs:texcoord.connect = </Root/World/n71.outputs:out>
             string inputs:uaddressmode = "periodic"
             string inputs:vaddressmode = "clamp"
@@ -613,6 +614,129 @@ def Xform "Root"
 
         def Shader "n73"
         {
+            uniform token info:id = "ND_separate3_color3"
+            color3f inputs:in.connect = </Root/World/n72.outputs:out>
+            float outputs:outr
+            float outputs:outg
+            float outputs:outb
+        }
+
+        def Shader "n74"
+        {
+            uniform token info:id = "ND_add_vector3"
+            float3 inputs:in1.connect = </Root/World/n6.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n8.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n75"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/World/n74.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n76"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/World/n4.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n75.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n77"
+        {
+            uniform token info:id = "ND_clamp_float"
+            float inputs:in.connect = </Root/World/n76.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 1.0
+            float outputs:out
+        }
+
+        def Shader "n78"
+        {
+            uniform token info:id = "ND_power_float"
+            float inputs:in1.connect = </Root/World/n77.outputs:out>
+            float inputs:in2 = 90.0
+            float outputs:out
+        }
+
+        def Shader "n79"
+        {
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/World/n73.outputs:outr>
+            float outputs:out
+        }
+
+        def Shader "n80"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n78.outputs:out>
+            float inputs:in2.connect = </Root/World/n79.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n81"
+        {
+            uniform token info:id = "ND_clamp_float"
+            float inputs:in.connect = </Root/World/n26.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 1.0
+            float outputs:out
+        }
+
+        def Shader "n82"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n80.outputs:out>
+            float inputs:in2.connect = </Root/World/n81.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n83"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n82.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Glint>
+            float outputs:out
+        }
+
+        def Shader "n84"
+        {
+            uniform token info:id = "ND_combine3_color3"
+            float inputs:in1.connect = </Root/World/n83.outputs:out>
+            float inputs:in2.connect = </Root/World/n83.outputs:out>
+            float inputs:in3.connect = </Root/World/n83.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n85"
+        {
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/World/n70.outputs:out>
+            color3f inputs:in2.connect = </Root/World/n84.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n86"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n87"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/World.inputs:NightMap>
+            float2 inputs:texcoord.connect = </Root/World/n86.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n88"
+        {
             uniform token info:id = "ND_smoothstep_float"
             float inputs:in.connect = </Root/World/n26.outputs:out>
             float inputs:low = -0.18
@@ -620,158 +744,35 @@ def Xform "Root"
             float outputs:out
         }
 
-        def Shader "n74"
-        {
-            uniform token info:id = "ND_subtract_float"
-            float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/World/n73.outputs:out>
-            float outputs:out
-        }
-
-        def Shader "n75"
-        {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n74.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Night>
-            float outputs:out
-        }
-
-        def Shader "n76"
-        {
-            uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/World/n72.outputs:out>
-            float inputs:in2.connect = </Root/World/n75.outputs:out>
-            color3f outputs:out
-        }
-
-        def Shader "n77"
-        {
-            uniform token info:id = "ND_add_color3"
-            color3f inputs:in1.connect = </Root/World/n70.outputs:out>
-            color3f inputs:in2.connect = </Root/World/n76.outputs:out>
-            color3f outputs:out
-        }
-
-        def Shader "n78"
-        {
-            uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/World/n4.outputs:out>
-            float3 inputs:in2.connect = </Root/World/n8.outputs:out>
-            float outputs:out
-        }
-
-        def Shader "n79"
-        {
-            uniform token info:id = "ND_clamp_float"
-            float inputs:in.connect = </Root/World/n78.outputs:out>
-            float inputs:low = 0.0
-            float inputs:high = 1.0
-            float outputs:out
-        }
-
-        def Shader "n80"
-        {
-            uniform token info:id = "ND_subtract_float"
-            float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/World/n79.outputs:out>
-            float outputs:out
-        }
-
-        def Shader "n81"
-        {
-            uniform token info:id = "ND_power_float"
-            float inputs:in1.connect = </Root/World/n80.outputs:out>
-            float inputs:in2 = 3.2
-            float outputs:out
-        }
-
-        def Shader "n82"
-        {
-            uniform token info:id = "ND_smoothstep_float"
-            float inputs:in.connect = </Root/World/n26.outputs:out>
-            float inputs:low = -0.25
-            float inputs:high = 0.5
-            float outputs:out
-        }
-
-        def Shader "n83"
-        {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n81.outputs:out>
-            float inputs:in2.connect = </Root/World/n82.outputs:out>
-            float outputs:out
-        }
-
-        def Shader "n84"
-        {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n83.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Air>
-            float outputs:out
-        }
-
-        def Shader "n85"
-        {
-            uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/World.inputs:AirColor>
-            float inputs:in2.connect = </Root/World/n84.outputs:out>
-            color3f outputs:out
-        }
-
-        def Shader "n86"
-        {
-            uniform token info:id = "ND_add_color3"
-            color3f inputs:in1.connect = </Root/World/n77.outputs:out>
-            color3f inputs:in2.connect = </Root/World/n85.outputs:out>
-            color3f outputs:out
-        }
-
-        def Shader "n87"
-        {
-            uniform token info:id = "ND_subtract_vector3"
-            float3 inputs:in1.connect = </Root/World/n1.outputs:out>
-            float3 inputs:in2.connect = </Root/World/n2.outputs:out>
-            float3 outputs:out
-        }
-
-        def Shader "n88"
-        {
-            uniform token info:id = "ND_normalize_vector3"
-            float3 inputs:in.connect = </Root/World/n87.outputs:out>
-            float3 outputs:out
-        }
-
         def Shader "n89"
         {
-            uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/World/n88.outputs:out>
-            float3 inputs:in2.connect = </Root/World.inputs:LensDirection>
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/World/n88.outputs:out>
             float outputs:out
         }
 
         def Shader "n90"
         {
-            uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/World/n89.outputs:out>
-            float inputs:value2.connect = </Root/World.inputs:LensCos>
-            float inputs:in1 = 1.0
-            float inputs:in2 = 0.0
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n89.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Night>
             float outputs:out
         }
 
         def Shader "n91"
         {
-            uniform token info:id = "ND_texcoord_vector2"
-            float2 outputs:out
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/World/n87.outputs:out>
+            float inputs:in2.connect = </Root/World/n90.outputs:out>
+            color3f outputs:out
         }
 
         def Shader "n92"
         {
-            uniform token info:id = "ND_image_color3"
-            asset inputs:file.connect = </Root/World.inputs:ThermalMap>
-            float2 inputs:texcoord.connect = </Root/World/n91.outputs:out>
-            string inputs:uaddressmode = "periodic"
-            string inputs:vaddressmode = "clamp"
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/World/n85.outputs:out>
+            color3f inputs:in2.connect = </Root/World/n91.outputs:out>
             color3f outputs:out
         }
 
@@ -794,58 +795,188 @@ def Xform "Root"
 
         def Shader "n95"
         {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n94.outputs:out>
-            float inputs:in2 = 0.45
+            uniform token info:id = "ND_subtract_float"
+            float inputs:in1 = 1.0
+            float inputs:in2.connect = </Root/World/n94.outputs:out>
             float outputs:out
         }
 
         def Shader "n96"
         {
-            uniform token info:id = "ND_add_float"
+            uniform token info:id = "ND_power_float"
             float inputs:in1.connect = </Root/World/n95.outputs:out>
-            float inputs:in2 = 0.55
+            float inputs:in2 = 3.2
             float outputs:out
         }
 
         def Shader "n97"
         {
-            uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/World/n92.outputs:out>
-            float inputs:in2.connect = </Root/World/n96.outputs:out>
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/World.inputs:AirColor>
             color3f outputs:out
         }
 
         def Shader "n98"
         {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n90.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Thermal>
+            uniform token info:id = "ND_smoothstep_float"
+            float inputs:in.connect = </Root/World/n26.outputs:out>
+            float inputs:low = -0.25
+            float inputs:high = 0.5
             float outputs:out
         }
 
         def Shader "n99"
         {
-            uniform token info:id = "ND_mix_color3"
-            color3f inputs:bg.connect = </Root/World/n86.outputs:out>
-            color3f inputs:fg.connect = </Root/World/n97.outputs:out>
-            float inputs:mix.connect = </Root/World/n98.outputs:out>
-            color3f outputs:out
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n96.outputs:out>
+            float inputs:in2.connect = </Root/World/n98.outputs:out>
+            float outputs:out
         }
 
         def Shader "n100"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/World/n90.outputs:out>
-            float inputs:in2.connect = </Root/World.inputs:Cut>
+            float inputs:in1.connect = </Root/World/n99.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Air>
             float outputs:out
         }
 
         def Shader "n101"
         {
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/World/n97.outputs:out>
+            float inputs:in2.connect = </Root/World/n100.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n102"
+        {
+            uniform token info:id = "ND_add_color3"
+            color3f inputs:in1.connect = </Root/World/n92.outputs:out>
+            color3f inputs:in2.connect = </Root/World/n101.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n103"
+        {
+            uniform token info:id = "ND_subtract_vector3"
+            float3 inputs:in1.connect = </Root/World/n1.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n2.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n104"
+        {
+            uniform token info:id = "ND_normalize_vector3"
+            float3 inputs:in.connect = </Root/World/n103.outputs:out>
+            float3 outputs:out
+        }
+
+        def Shader "n105"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/World/n104.outputs:out>
+            float3 inputs:in2.connect = </Root/World.inputs:LensDirection>
+            float outputs:out
+        }
+
+        def Shader "n106"
+        {
+            uniform token info:id = "ND_ifgreater_float"
+            float inputs:value1.connect = </Root/World/n105.outputs:out>
+            float inputs:value2.connect = </Root/World.inputs:LensCos>
+            float inputs:in1 = 1.0
+            float inputs:in2 = 0.0
+            float outputs:out
+        }
+
+        def Shader "n107"
+        {
+            uniform token info:id = "ND_texcoord_vector2"
+            float2 outputs:out
+        }
+
+        def Shader "n108"
+        {
+            uniform token info:id = "ND_image_color3"
+            asset inputs:file.connect = </Root/World.inputs:ThermalMap>
+            float2 inputs:texcoord.connect = </Root/World/n107.outputs:out>
+            string inputs:uaddressmode = "periodic"
+            string inputs:vaddressmode = "clamp"
+            color3f outputs:out
+        }
+
+        def Shader "n109"
+        {
+            uniform token info:id = "ND_dotproduct_vector3"
+            float3 inputs:in1.connect = </Root/World/n4.outputs:out>
+            float3 inputs:in2.connect = </Root/World/n8.outputs:out>
+            float outputs:out
+        }
+
+        def Shader "n110"
+        {
+            uniform token info:id = "ND_clamp_float"
+            float inputs:in.connect = </Root/World/n109.outputs:out>
+            float inputs:low = 0.0
+            float inputs:high = 1.0
+            float outputs:out
+        }
+
+        def Shader "n111"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n110.outputs:out>
+            float inputs:in2 = 0.45
+            float outputs:out
+        }
+
+        def Shader "n112"
+        {
+            uniform token info:id = "ND_add_float"
+            float inputs:in1.connect = </Root/World/n111.outputs:out>
+            float inputs:in2 = 0.55
+            float outputs:out
+        }
+
+        def Shader "n113"
+        {
+            uniform token info:id = "ND_multiply_color3FA"
+            color3f inputs:in1.connect = </Root/World/n108.outputs:out>
+            float inputs:in2.connect = </Root/World/n112.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n114"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n106.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Thermal>
+            float outputs:out
+        }
+
+        def Shader "n115"
+        {
+            uniform token info:id = "ND_mix_color3"
+            color3f inputs:bg.connect = </Root/World/n102.outputs:out>
+            color3f inputs:fg.connect = </Root/World/n113.outputs:out>
+            float inputs:mix.connect = </Root/World/n114.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n116"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/World/n106.outputs:out>
+            float inputs:in2.connect = </Root/World.inputs:Cut>
+            float outputs:out
+        }
+
+        def Shader "n117"
+        {
             uniform token info:id = "ND_subtract_float"
             float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/World/n100.outputs:out>
+            float inputs:in2.connect = </Root/World/n116.outputs:out>
             float outputs:out
         }
 
@@ -853,8 +984,8 @@ def Xform "Root"
         {
             uniform token info:id = "ND_realitykit_unlit_surfaceshader"
             bool inputs:applyPostProcessToneMap = 0
-            color3f inputs:color.connect = </Root/World/n99.outputs:out>
-            float inputs:opacity.connect = </Root/World/n101.outputs:out>
+            color3f inputs:color.connect = </Root/World/n115.outputs:out>
+            float inputs:opacity.connect = </Root/World/n117.outputs:out>
             bool inputs:hasPremultipliedAlpha = 0
             float inputs:opacityThreshold = 0.5
             token outputs:out

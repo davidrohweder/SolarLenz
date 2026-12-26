@@ -14,13 +14,17 @@ struct SolarLenzApp: App {
         #endif
     }
 
+    /// Unit tests only need the code, not the screens.
+    private let isTesting = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+
     var body: some Scene {
         WindowGroup {
-            RootView()
+            Group { if isTesting { Color.black } else { RootView() } }
                 .environment(explorer)
                 .environment(talk)
                 .environment(explorer.prefs)
                 .task {
+                    guard !isTesting else { return }
                     SoundStage.shared.useAmbientSession()
                     await Listener.prepare()
                 }

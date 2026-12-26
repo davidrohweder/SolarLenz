@@ -89,7 +89,7 @@ nonisolated enum Record: Hashable, Identifiable, Sendable {
         case .object(let x):
             ([x.tagline, x.spoken, x.summary.student, x.summary.expert] + (x.facts ?? []) + (x.sections ?? []).flatMap { [$0.title, $0.text.student] }).joined(separator: " ")
         case .topic(let x): [x.spoken ?? "", x.text.student, x.text.expert].joined(separator: " ")
-        case .mission(let x): [x.summary ?? "", x.highlight ?? "", x.agency ?? "", (x.crew ?? []).joined(separator: " ")].joined(separator: " ")
+        case .mission(let x): [x.summary ?? "", x.highlight ?? "", x.agency ?? "", x.crew ?? ""].joined(separator: " ")
         default: line
         }
     }

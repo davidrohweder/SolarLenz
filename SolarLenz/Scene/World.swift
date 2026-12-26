@@ -12,28 +12,35 @@ nonisolated enum LensLayer: String, CaseIterable, Identifiable, Sendable {
 @MainActor
 final class MaterialLibrary {
     static let shared = MaterialLibrary()
-    private var shaders: [String: ShaderGraphMaterial] = [:]
+    // Worlds load side by side and ask for the same things, so the work itself is shared.
+    private var shaders: [String: Task<ShaderGraphMaterial?, Never>] = [:]
+    private var files: [String: Task<TextureResource?, Never>] = [:]
     private var textures: [String: TextureResource] = [:]
 
     func shader(_ name: String) async -> ShaderGraphMaterial? {
-        if let s = shaders[name] { return s }
-        guard let url = Bundle.main.url(forResource: name, withExtension: "usda", subdirectory: "Shaders"),
-              let data = try? Data(contentsOf: url) else { assertionFailure("Missing shader \(name)"); return nil }
-        do {
-            let s = try await ShaderGraphMaterial(named: "/Root/\(name)", from: data)
-            shaders[name] = s
-            return s
-        } catch {
-            Log.scene.error("Shader \(name) failed: \(String(describing: error))")
-            return nil
+        if let s = shaders[name] { return await s.value }
+        let work = Task { () -> ShaderGraphMaterial? in
+            guard let url = Bundle.main.url(forResource: name, withExtension: "usda", subdirectory: "Shaders"),
+                  let data = try? Data(contentsOf: url) else { Log.scene.error("Missing shader \(name)"); return nil }
+            do { return try await ShaderGraphMaterial(named: "/Root/\(name)", from: data) } catch {
+                Log.scene.error("Shader \(name) failed: \(String(describing: error))")
+                return nil
+            }
         }
+        shaders[name] = work
+        return await work.value
     }
 
     func texture(_ url: URL, raw: Bool = false) async -> TextureResource? {
-        if let t = textures[url.path] { return t }
-        let t = try? await TextureResource(contentsOf: url, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll))
-        textures[url.path] = t
-        return t
+        if let t = files[url.path] { return await t.value }
+        let work = Task { () -> TextureResource? in
+            do { return try await TextureResource(contentsOf: url, options: .init(semantic: raw ? .raw : .color, mipmapsMode: .allocateAndGenerateAll)) } catch {
+                Log.scene.error("Texture \(url.lastPathComponent) failed: \(String(describing: error))")
+                return nil
+            }
+        }
+        files[url.path] = work
+        return await work.value
     }
 
     func texture(_ key: String, raw: Bool = false, draw: () -> CGImage) async -> TextureResource? {
@@ -44,7 +51,7 @@ final class MaterialLibrary {
     }
 
     /// Frees full-size maps when memory is short. Small drawn textures stay.
-    func trim() { textures = textures.filter { !$0.key.hasPrefix("/") } }
+    func trim() { files = [:] }
 }
 
 /// One globe in the scene, with its clouds, air, rings, glow and inside.
@@ -62,6 +69,7 @@ final class World {
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
     private var sun = SIMD3<Float>.zero, isLit = false
 
+    static let probe = UserDefaults.standard.string(forKey: "probe")
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
 
     /// Worlds much smaller than Mimas are too light to be round.
@@ -115,8 +123,8 @@ final class World {
             await addInside()
             return
         }
-        guard var m = await library.shader(isStar ? "Star" : "World") else { return }
-        func set(_ name: String, _ t: TextureResource?) { if let t { try? m.setParameter(name: name, value: .textureResource(t)) } }
+        guard var m = await library.shader(isStar && Self.probe == "3" ? "Star" : "World") else { return }
+        func set(_ name: String, _ t: TextureResource?) { if let t { m.put(name, t) } else { Log.scene.error("\(id) has no picture for \(name)") } }
 
         var color: TextureResource?
         if let url = media.texture(id, "color") { color = await library.texture(url) }
@@ -128,33 +136,33 @@ final class World {
         let heat = object.physical
         set("ThermalMap", await library.texture("heat-\(id)") { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) })
 
-        if isStar {
-            try? m.setParameter(name: "EdgeColor", value: .simd3Float(UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25)))
-        } else {
+        if isStar, Self.probe != "3" { m.put("Glowing", 1) }
+        if isStar { m.put("EdgeColor", UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25)) }
+        if Self.probe != "3" {
             let flat = await library.texture("flat", raw: true) { Painter.solid(UIColor(red: 0.5, green: 0.5, blue: 1, alpha: 1)) }
             let white = await library.texture("white") { Painter.solid(.white) }
             let black = await library.texture("black") { Painter.solid(.black) }
             if let url = media.texture(id, "normal"), let t = await library.texture(url, raw: true) {
                 set("NormalMap", t)
-                try? m.setParameter(name: "Relief", value: .float(1))
+                m.put("Relief", 1)
             } else { set("NormalMap", flat) }
             if let url = media.texture(id, "night"), let t = await library.texture(url) {
                 set("NightMap", t)
-                try? m.setParameter(name: "Night", value: .float(1.3))
+                m.put("Night", 1.3)
             } else { set("NightMap", black) }
             if let url = media.texture(id, "roughness"), let t = await library.texture(url, raw: true) {
                 set("RoughnessMap", t)
-                try? m.setParameter(name: "Glint", value: .float(0.55))
+                m.put("Glint", 0.55)
             } else { set("RoughnessMap", white) }
             if let a = airStyle {
-                try? m.setParameter(name: "Air", value: .float(a.strength))
-                try? m.setParameter(name: "AirColor", value: .simd3Float(a.color))
-                try? m.setParameter(name: "Softness", value: .float(a.soft))
+                m.put("Air", a.strength)
+                m.put("AirColor", a.color)
+                m.put("Softness", a.soft)
             }
         }
         globe.model?.materials = [m]
 
-        if isStar { await addGlow() } else {
+        if isStar { if Self.probe == nil { await addGlow() } } else {
             await addClouds()
             await addAir()
             await addRings()
@@ -167,7 +175,7 @@ final class World {
     private func addClouds() async {
         guard let url = MediaStore.shared.texture(object.id, "clouds"), let t = await MaterialLibrary.shared.texture(url),
               var m = await MaterialLibrary.shared.shader("Clouds") else { return }
-        try? m.setParameter(name: "ColorMap", value: .textureResource(t))
+        m.put("ColorMap", t)
         let e = ModelEntity(mesh: MeshFactory.globe(), materials: [m])
         e.scale = .one * 1.008
         spin.addChild(e)
@@ -176,8 +184,8 @@ final class World {
 
     private func addAir() async {
         guard let a = airStyle, var m = await MaterialLibrary.shared.shader("Air") else { return }
-        try? m.setParameter(name: "AirColor", value: .simd3Float(a.color))
-        try? m.setParameter(name: "Air", value: .float(a.strength))
+        m.put("AirColor", a.color)
+        m.put("Air", a.strength)
         let e = ModelEntity(mesh: MeshFactory.globe(), materials: [m])
         e.scale = .one * 1.035
         spin.addChild(e)
@@ -201,7 +209,7 @@ final class World {
             t = await MaterialLibrary.shared.texture("ring-\(object.id)") { Painter.ringStrip(span, inner: inner, outer: outer, color: hex) }
         }
         guard let t else { return }
-        try? m.setParameter(name: "ColorMap", value: .textureResource(t))
+        m.put("ColorMap", t)
         m.faceCulling = .none
         ringSpan = (Float(inner / radius), Float(outer / radius))
         let e = ModelEntity(mesh: MeshFactory.ring(inner: ringSpan.0, outer: ringSpan.1), materials: [m])
@@ -249,15 +257,15 @@ final class World {
         let media = MediaStore.shared
         guard let url = media.texture(object.id, on ? "surface" : "color"), let t = await MaterialLibrary.shared.texture(url) else { return }
         edit(globe) {
-            try? $0.setParameter(name: "ColorMap", value: .textureResource(t))
-            try? $0.setParameter(name: "Air", value: .float(on ? 0.15 : airStyle?.strength ?? 0))
+            $0.put("ColorMap", t)
+            $0.put("Air", on ? 0.15 : airStyle?.strength ?? 0)
         }
         air?.isEnabled = !on
         guard on, let relief = media.texture(object.id, "surface_normal"), let n = await MaterialLibrary.shared.texture(relief, raw: true) else {
-            edit(globe) { try? $0.setParameter(name: "Relief", value: .float(0)) }
+            edit(globe) { $0.put("Relief", 0) }
             return
         }
-        edit(globe) { try? $0.setParameter(name: "NormalMap", value: .textureResource(n)); try? $0.setParameter(name: "Relief", value: .float(1)) }
+        edit(globe) { $0.put("NormalMap", n); $0.put("Relief", 1) }
     }
 
     var hasInterior: Bool { !(object.layers ?? []).isEmpty }
@@ -280,22 +288,22 @@ final class World {
     }
 
     private func applySun() {
-        guard isLoaded, !isStar else { return }
+        guard isLoaded else { return }
         let sun = sun, centre = root.position(relativeTo: nil)
         let axis = simd_normalize(spin.convert(direction: [0, 1, 0], to: nil)), radius = root.scale(relativeTo: nil).x, span = ringSpan
-        for e in [clouds, air] { edit(e) { try? $0.setParameter(name: "SunPosition", value: .simd3Float(sun)) } }
+        for e in [clouds, air] { edit(e) { $0.put("SunPosition", sun) } }
         edit(globe) {
-            try? $0.setParameter(name: "SunPosition", value: .simd3Float(sun))
+            $0.put("SunPosition", sun)
+            $0.put("Axis", axis)
             guard span.1 > 0 else { return }
-            try? $0.setParameter(name: "Centre", value: .simd3Float(centre))
-            try? $0.setParameter(name: "Axis", value: .simd3Float(axis))
-            try? $0.setParameter(name: "RingInner", value: .float(span.0 * radius))
-            try? $0.setParameter(name: "RingOuter", value: .float(span.1 * radius))
+            $0.put("Centre", centre)
+            $0.put("RingInner", span.0 * radius)
+            $0.put("RingOuter", span.1 * radius)
         }
         edit(rings) {
-            try? $0.setParameter(name: "SunPosition", value: .simd3Float(sun))
-            try? $0.setParameter(name: "Centre", value: .simd3Float(centre))
-            try? $0.setParameter(name: "Radius", value: .float(radius))
+            $0.put("SunPosition", sun)
+            $0.put("Centre", centre)
+            $0.put("Radius", radius)
         }
     }
 
@@ -312,15 +320,25 @@ final class World {
         let lens = lens
         let cut: Float = lens?.layer == .interior ? 1 : 0, heat: Float = lens?.layer == .temperature ? 1 : 0
         func aim(_ m: inout ShaderGraphMaterial) {
-            try? m.setParameter(name: "LensDirection", value: .simd3Float(lens?.direction ?? [0, 0, -1]))
-            try? m.setParameter(name: "LensCos", value: .float(lens?.cosine ?? 2))
+            m.put("LensDirection", lens?.direction ?? [0, 0, -1])
+            m.put("LensCos", lens?.cosine ?? 2)
         }
         edit(globe) {
             aim(&$0)
-            try? $0.setParameter(name: "Cut", value: .float(cut))
-            try? $0.setParameter(name: "Thermal", value: .float(heat))
+            $0.put("Cut", cut)
+            $0.put("Thermal", heat)
         }
-        for e in [clouds, air] { edit(e) { aim(&$0); try? $0.setParameter(name: "Cut", value: .float(lens == nil ? 0 : 1)) } }
+        for e in [clouds, air] { edit(e) { aim(&$0); $0.put("Cut", lens == nil ? 0 : 1) } }
         inside?.isEnabled = cut == 1
     }
+}
+
+extension ShaderGraphMaterial {
+    // A misspelt name or a wrong type would otherwise go unnoticed.
+    private mutating func set(_ name: String, _ value: MaterialParameters.Value) {
+        do { try setParameter(name: name, value: value) } catch { Log.scene.error("Shader value \(name): \(String(describing: error))") }
+    }
+    mutating func put(_ name: String, _ v: Float) { set(name, .float(v)) }
+    mutating func put(_ name: String, _ v: SIMD3<Float>) { set(name, .simd3Float(v)) }
+    mutating func put(_ name: String, _ v: TextureResource) { set(name, .textureResource(v)) }
 }

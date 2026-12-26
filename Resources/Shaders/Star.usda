@@ -10,9 +10,9 @@ def Xform "Root"
     def Material "Star"
     {
         asset inputs:ColorMap
-        color3f inputs:Tint = (1.0, 1.0, 1.0)
+        float3 inputs:Tint = (1.0, 1.0, 1.0)
         float inputs:Brightness = 1.6
-        color3f inputs:EdgeColor = (1.0, 0.35, 0.05)
+        float3 inputs:EdgeColor = (1.0, 0.35, 0.05)
         float3 inputs:LensDirection = (0.0, 0.0, -1.0)
         float inputs:LensCos = 2.0
         asset inputs:ThermalMap
@@ -121,13 +121,20 @@ def Xform "Root"
 
         def Shader "n14"
         {
-            uniform token info:id = "ND_multiply_color3"
-            color3f inputs:in1.connect = </Root/Star/n13.outputs:out>
-            color3f inputs:in2.connect = </Root/Star.inputs:Tint>
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/Star.inputs:Tint>
             color3f outputs:out
         }
 
         def Shader "n15"
+        {
+            uniform token info:id = "ND_multiply_color3"
+            color3f inputs:in1.connect = </Root/Star/n13.outputs:out>
+            color3f inputs:in2.connect = </Root/Star/n14.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n16"
         {
             uniform token info:id = "ND_multiply_float"
             float inputs:in1.connect = </Root/Star/n11.outputs:out>
@@ -135,15 +142,22 @@ def Xform "Root"
             float outputs:out
         }
 
-        def Shader "n16"
+        def Shader "n17"
         {
             uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/Star/n14.outputs:out>
-            float inputs:in2.connect = </Root/Star/n15.outputs:out>
+            color3f inputs:in1.connect = </Root/Star/n15.outputs:out>
+            float inputs:in2.connect = </Root/Star/n16.outputs:out>
             color3f outputs:out
         }
 
-        def Shader "n17"
+        def Shader "n18"
+        {
+            uniform token info:id = "ND_convert_vector3_color3"
+            float3 inputs:in.connect = </Root/Star.inputs:EdgeColor>
+            color3f outputs:out
+        }
+
+        def Shader "n19"
         {
             uniform token info:id = "ND_subtract_float"
             float inputs:in1 = 1.0
@@ -151,39 +165,39 @@ def Xform "Root"
             float outputs:out
         }
 
-        def Shader "n18"
+        def Shader "n20"
         {
             uniform token info:id = "ND_power_float"
-            float inputs:in1.connect = </Root/Star/n17.outputs:out>
+            float inputs:in1.connect = </Root/Star/n19.outputs:out>
             float inputs:in2 = 3.0
             float outputs:out
         }
 
-        def Shader "n19"
+        def Shader "n21"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Star/n18.outputs:out>
+            float inputs:in1.connect = </Root/Star/n20.outputs:out>
             float inputs:in2 = 0.9
             float outputs:out
         }
 
-        def Shader "n20"
+        def Shader "n22"
         {
             uniform token info:id = "ND_multiply_color3FA"
-            color3f inputs:in1.connect = </Root/Star.inputs:EdgeColor>
-            float inputs:in2.connect = </Root/Star/n19.outputs:out>
+            color3f inputs:in1.connect = </Root/Star/n18.outputs:out>
+            float inputs:in2.connect = </Root/Star/n21.outputs:out>
             color3f outputs:out
         }
 
-        def Shader "n21"
+        def Shader "n23"
         {
             uniform token info:id = "ND_add_color3"
-            color3f inputs:in1.connect = </Root/Star/n16.outputs:out>
-            color3f inputs:in2.connect = </Root/Star/n20.outputs:out>
+            color3f inputs:in1.connect = </Root/Star/n17.outputs:out>
+            color3f inputs:in2.connect = </Root/Star/n22.outputs:out>
             color3f outputs:out
         }
 
-        def Shader "n22"
+        def Shader "n24"
         {
             uniform token info:id = "ND_subtract_vector3"
             float3 inputs:in1.connect = </Root/Star/n1.outputs:out>
@@ -191,77 +205,77 @@ def Xform "Root"
             float3 outputs:out
         }
 
-        def Shader "n23"
+        def Shader "n25"
         {
             uniform token info:id = "ND_normalize_vector3"
-            float3 inputs:in.connect = </Root/Star/n22.outputs:out>
+            float3 inputs:in.connect = </Root/Star/n24.outputs:out>
             float3 outputs:out
         }
 
-        def Shader "n24"
+        def Shader "n26"
         {
             uniform token info:id = "ND_dotproduct_vector3"
-            float3 inputs:in1.connect = </Root/Star/n23.outputs:out>
+            float3 inputs:in1.connect = </Root/Star/n25.outputs:out>
             float3 inputs:in2.connect = </Root/Star.inputs:LensDirection>
             float outputs:out
         }
 
-        def Shader "n25"
+        def Shader "n27"
         {
             uniform token info:id = "ND_ifgreater_float"
-            float inputs:value1.connect = </Root/Star/n24.outputs:out>
+            float inputs:value1.connect = </Root/Star/n26.outputs:out>
             float inputs:value2.connect = </Root/Star.inputs:LensCos>
             float inputs:in1 = 1.0
             float inputs:in2 = 0.0
             float outputs:out
         }
 
-        def Shader "n26"
+        def Shader "n28"
         {
             uniform token info:id = "ND_texcoord_vector2"
             float2 outputs:out
         }
 
-        def Shader "n27"
+        def Shader "n29"
         {
             uniform token info:id = "ND_image_color3"
             asset inputs:file.connect = </Root/Star.inputs:ThermalMap>
-            float2 inputs:texcoord.connect = </Root/Star/n26.outputs:out>
+            float2 inputs:texcoord.connect = </Root/Star/n28.outputs:out>
             string inputs:uaddressmode = "periodic"
             string inputs:vaddressmode = "clamp"
-            color3f outputs:out
-        }
-
-        def Shader "n28"
-        {
-            uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Star/n25.outputs:out>
-            float inputs:in2.connect = </Root/Star.inputs:Thermal>
-            float outputs:out
-        }
-
-        def Shader "n29"
-        {
-            uniform token info:id = "ND_mix_color3"
-            color3f inputs:bg.connect = </Root/Star/n21.outputs:out>
-            color3f inputs:fg.connect = </Root/Star/n27.outputs:out>
-            float inputs:mix.connect = </Root/Star/n28.outputs:out>
             color3f outputs:out
         }
 
         def Shader "n30"
         {
             uniform token info:id = "ND_multiply_float"
-            float inputs:in1.connect = </Root/Star/n25.outputs:out>
-            float inputs:in2.connect = </Root/Star.inputs:Cut>
+            float inputs:in1.connect = </Root/Star/n27.outputs:out>
+            float inputs:in2.connect = </Root/Star.inputs:Thermal>
             float outputs:out
         }
 
         def Shader "n31"
         {
+            uniform token info:id = "ND_mix_color3"
+            color3f inputs:bg.connect = </Root/Star/n23.outputs:out>
+            color3f inputs:fg.connect = </Root/Star/n29.outputs:out>
+            float inputs:mix.connect = </Root/Star/n30.outputs:out>
+            color3f outputs:out
+        }
+
+        def Shader "n32"
+        {
+            uniform token info:id = "ND_multiply_float"
+            float inputs:in1.connect = </Root/Star/n27.outputs:out>
+            float inputs:in2.connect = </Root/Star.inputs:Cut>
+            float outputs:out
+        }
+
+        def Shader "n33"
+        {
             uniform token info:id = "ND_subtract_float"
             float inputs:in1 = 1.0
-            float inputs:in2.connect = </Root/Star/n30.outputs:out>
+            float inputs:in2.connect = </Root/Star/n32.outputs:out>
             float outputs:out
         }
 
@@ -269,8 +283,8 @@ def Xform "Root"
         {
             uniform token info:id = "ND_realitykit_unlit_surfaceshader"
             bool inputs:applyPostProcessToneMap = 0
-            color3f inputs:color.connect = </Root/Star/n29.outputs:out>
-            float inputs:opacity.connect = </Root/Star/n31.outputs:out>
+            color3f inputs:color.connect = </Root/Star/n31.outputs:out>
+            float inputs:opacity.connect = </Root/Star/n33.outputs:out>
             bool inputs:hasPremultipliedAlpha = 0
             float inputs:opacityThreshold = 0.5
             token outputs:out
