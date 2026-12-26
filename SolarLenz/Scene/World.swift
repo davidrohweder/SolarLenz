@@ -64,12 +64,14 @@ final class World {
 
     var isStar: Bool { [.star, .brownDwarf, .whiteDwarf, .neutronStar].contains(object.kind) }
 
+    /// Worlds much smaller than Mimas are too light to be round.
+    private var isRound: Bool { (object.radiusKm ?? 1000) > 190 || [.whiteDwarf, .neutronStar].contains(object.kind) }
+
     init(_ object: SpaceObject) {
         self.object = object
         root.name = object.id
         root.addChild(spin)
         spin.addChild(globe)
-        let isRound = (object.radiusKm ?? 1000) > 190
         globe.model = ModelComponent(mesh: isRound ? MeshFactory.globe() : MeshFactory.rock(seed: UInt64(object.id.utf8.reduce(0) { $0 &+ Int($1) })),
                                      materials: [UnlitMaterial(color: UIColor(hex: object.color).shifted(brightness: -0.5))])
         if !isRound, let d = object.physical?.dimensionsKm, d.count == 3, let longest = d.max(), longest > 0 {
@@ -77,6 +79,21 @@ final class World {
         }
         // A touch target that is never smaller than the world and carries its id.
         root.components.set(CollisionComponent(shapes: [.generateSphere(radius: 1)]))
+    }
+
+    /// Which of the drawn star surfaces suits a star without its own.
+    private var starTexture: String {
+        if object.kind == .whiteDwarf || object.kind == .neutronStar { return "star-white-dwarf" }
+        if object.kind == .brownDwarf { return "luhman-16" }
+        if (object.physical?.radiusSolar ?? 1) > 100, (object.physical?.temperatureK ?? 6000) < 4500 { return "star-red-supergiant" }
+        return switch object.physical?.temperatureK ?? 5800 {
+        case 10_000...: "star-b"
+        case 7_400...: "star-a"
+        case 6_000...: "star-f"
+        case 5_200...: "star-g"
+        case 3_800...: "star-k"
+        default: "star-m"
+        }
     }
 
     private struct Air { var color: SIMD3<Float>; var strength: Float; var soft: Float }
@@ -100,12 +117,25 @@ final class World {
         isLoaded = true
         let library = MaterialLibrary.shared, media = MediaStore.shared
         let id = object.id
+        if let url = media.model(id), !isRound, let model = try? await Entity(contentsOf: url) {
+            // Measured shapes, such as comets that spacecraft have visited. Fit the longest side to the globe's width.
+            let box = model.visualBounds(relativeTo: nil)
+            let size = max(box.extents.x, box.extents.y, box.extents.z)
+            let holder = Entity()
+            holder.addChild(model)
+            model.position -= box.center
+            holder.scale = .one * (2 / max(size, 0.0001))
+            spin.addChild(holder)
+            globe.isEnabled = false
+            await addInside()
+            return
+        }
         guard var m = await library.shader(isStar ? "Star" : "World") else { return }
         func set(_ name: String, _ t: TextureResource?) { if let t { try? m.setParameter(name: name, value: .textureResource(t)) } }
 
         var color: TextureResource?
         if let url = media.texture(id, "color") { color = await library.texture(url) }
-        if color == nil, isStar, let url = media.texture("sun", "color") { color = await library.texture(url) }
+        if color == nil, isStar, let url = media.texture(starTexture, "color") { color = await library.texture(url) }
         if color == nil {
             let hex = object.color, banded = (object.radiusKm ?? 0) > 20_000
             color = await library.texture("surface-\(id)") { Painter.surface(color: hex, seed: id, banded: banded) }

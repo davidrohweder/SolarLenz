@@ -16,9 +16,6 @@ final class MediaStore {
         for asset in assets { byPath[asset.path] = asset }
     }
 
-    /// Content ids use hyphens, file names use underscores.
-    static func fileName(_ id: String) -> String { id.replacingOccurrences(of: "-", with: "_") }
-
     func url(_ path: String) -> URL? {
         let url = root.appending(path: path)
         return FileManager.default.fileExists(atPath: url.path) ? url : nil
@@ -29,10 +26,10 @@ final class MediaStore {
         return nil
     }
 
-    func texture(_ id: String, _ role: String) -> URL? { first("textures/\(Self.fileName(id))_\(role)", ["jpg", "png", "heic"]) }
-    func portrait(_ id: String) -> URL? { first("portraits/\(Self.fileName(id))", ["png", "heic", "jpg"]) }
-    func art(_ id: String) -> URL? { first("art/\(Self.fileName(id))", ["jpg", "png", "heic"]) }
-    func model(_ id: String) -> URL? { first("models/\(Self.fileName(id))", ["usdz"]) }
+    func texture(_ id: String, _ role: String) -> URL? { first("textures/\(id)_\(role)", ["jpg", "png", "heic"]) }
+    func portrait(_ id: String) -> URL? { first("portraits/\(id)", ["png", "heic", "jpg"]) }
+    func art(_ id: String) -> URL? { first("art/\(id)", ["jpg", "png", "heic"]) }
+    func model(_ id: String) -> URL? { first("models/\(id)", ["usdz"]) }
     func sound(_ stem: String) -> URL? { first("sounds/\(stem)", ["m4a", "caf", "wav"]) }
 
     func asset(for url: URL) -> MediaAsset? {
