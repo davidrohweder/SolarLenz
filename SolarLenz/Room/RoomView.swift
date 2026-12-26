@@ -1,5 +1,6 @@
 import ARKit
 import AVFoundation
+import RealityKit
 import SwiftUI
 
 struct RoomView: View {

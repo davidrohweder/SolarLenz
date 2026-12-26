@@ -24,7 +24,9 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     @ObservationIgnored let view: ARView
     @ObservationIgnored let overlay = MapOverlay()
     @ObservationIgnored private let explorer: Explorer
-    @ObservationIgnored private let anchor = AnchorEntity(world: .zero), ring = ModelEntity(), stage = Entity()
+    @ObservationIgnored private let anchor = AnchorEntity(world: .zero)
+    @ObservationIgnored private let ring = ModelEntity()
+    @ObservationIgnored private let stage = Entity()
     @ObservationIgnored private var updates: (any Cancellable)?
     @ObservationIgnored private var layout = RoomLayout.tabletop
     /// Everything that can be pointed at, with its place in the room and its size.
@@ -35,7 +37,9 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     @ObservationIgnored private var sky: RealSky?
     @ObservationIgnored private let locator = CLLocationManager()
     @ObservationIgnored private var here: CLLocationCoordinate2D?
-    @ObservationIgnored private var spun: Float = 0, turn: Float = 0, size: Float = 1, nudge: Float = 0, clock: Float = 0
+    @ObservationIgnored private var spun: Float = 0
+    @ObservationIgnored private var size: Float = 1
+    @ObservationIgnored private var nudge: Float = 0
     @ObservationIgnored private var surface: SIMD3<Float>?
     @ObservationIgnored private var began = Date.now
     @ObservationIgnored private var recovery: Task<Void, Never>?
@@ -117,7 +121,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
         worlds = []
         dome = nil
         sky = nil
-        (spun, turn, size, nudge) = (0, 0, 1, 0)
+        (spun, size, nudge) = (0, 1, 0)
         stage.transform = .identity
         overlay.resetLabels()
         (aimed, aimedName, aimedNote, edge, isNearSun) = (nil, nil, nil, nil, false)
@@ -333,7 +337,6 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     // MARK: Every frame
 
     private func tick(_ dt: Float) {
-        clock += dt
         guard view.bounds.height > 40 else { return }
         if phase == .finding || phase == .ready, layout != .sky { find() }
         guard phase == .placed || layout == .sky else { overlay.drawLabels([], selected: ""); overlay.drawPointer(at: nil, radius: 0, color: .white, isHeld: false); return }
