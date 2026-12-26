@@ -34,7 +34,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     @ObservationIgnored private var dome: Entity?
     @ObservationIgnored private var sky: RealSky?
     @ObservationIgnored private let locator = CLLocationManager()
-    @ObservationIgnored private var place: CLLocationCoordinate2D?
+    @ObservationIgnored private var here: CLLocationCoordinate2D?
     @ObservationIgnored private var spun: Float = 0, turn: Float = 0, size: Float = 1, nudge: Float = 0, clock: Float = 0
     @ObservationIgnored private var surface: SIMD3<Float>?
     @ObservationIgnored private var began = Date.now
@@ -253,7 +253,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     // MARK: The real sky
 
     private func askWhere() {
-        if isPreview { place = .init(latitude: 40.8, longitude: -77.9); buildSky(); return }
+        if isPreview { here = .init(latitude: 40.8, longitude: -77.9); buildSky(); return }
         switch locator.authorizationStatus {
         case .notDetermined: locator.requestWhenInUseAuthorization()
         case .denied, .restricted: needsLocation = true
@@ -262,24 +262,24 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
             hint = "Finding which way you're facing"
             locator.desiredAccuracy = kCLLocationAccuracyThreeKilometers
             locator.requestLocation()
-            if let known = locator.location?.coordinate { place = known; buildSky() }
+            if let known = locator.location?.coordinate { here = known; buildSky() }
         }
     }
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) { if layout == .sky, sky == nil { askWhere() } }
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        if let c = locations.last?.coordinate { place = c; if layout == .sky { buildSky() } }
+        if let c = locations.last?.coordinate { here = c; if layout == .sky { buildSky() } }
     }
     func locationManager(_ manager: CLLocationManager, didFailWithError error: any Error) {
         Log.scene.error("Location: \(String(describing: error))")
-        if place == nil, layout == .sky { hint = "I can't tell where you are yet. Move outside or near a window." }
+        if here == nil, layout == .sky { hint = "I can't tell where you are yet. Move outside or near a window." }
     }
 
     private func buildSky() {
-        guard let place, layout == .sky else { return }
+        guard let here, layout == .sky else { return }
         let old = nudge
         clear()
         nudge = old
-        let sky = RealSky(latitude: place.latitude, longitude: place.longitude, date: .now), far: Float = 60
+        let sky = RealSky(latitude: here.latitude, longitude: here.longitude, date: .now), far: Float = 60
         self.sky = sky
         hint = "Point your phone at the sky"
         Task { try? await Task.sleep(for: .seconds(5)); if self.layout == .sky { self.hint = nil } }

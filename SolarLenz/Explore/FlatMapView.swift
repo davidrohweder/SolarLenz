@@ -195,8 +195,7 @@ private struct FlatDistances: View {
                                 .multilineTextAlignment(.center).foregroundStyle(ink).frame(width: 130).contentShape(Rectangle())
                             }
                             .buttonStyle(.plain)
-                            .offset(x: 40 + au * pointsPerAu - 65, y: o.order.map { $0 % 2 == 0 ? 0 : 0 } ?? 0)
-                            .offset(y: au < 2 ? (list.firstIndex { $0.0.id == o.id }! % 2 == 0 ? -84 : 84) : 14)
+                            .offset(x: 40 + au * pointsPerAu - 65, y: au < 2 ? (o.id == "venus" || o.id == "mars" ? 84 : -84) : 14)
                             .id(o.id)
                         }
                     }

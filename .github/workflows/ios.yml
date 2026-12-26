@@ -9,7 +9,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-26
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -33,3 +33,12 @@ jobs:
           [ -f built.txt ] || exit 0
           UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
           tools/shots.sh build/Build/Products/Debug-iphonesimulator/SolarLenz.app "$UDID" $(grep -v '^#' tools/screens.txt | sed 's/ /~/g')
+      - name: Walk through the app
+        if: ${{ !cancelled() }}
+        run: |
+          [ -f built.txt ] || exit 0
+          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
+          xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
+            -only-testing:SolarLenzUITests -parallel-testing-enabled NO > ui.log 2>&1 || FAILED=1
+          grep -E "^AUDIT|error:|Executed|Test Case.*(failed|passed)" ui.log | sort -u | cut -c1-500 | head -90
+          exit ${FAILED:-0}

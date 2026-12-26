@@ -289,8 +289,8 @@ final class SpaceMapUIView: UIView, UIGestureRecognizerDelegate {
         rig.zoom(by: Float(g.scale))
         g.scale = 1
         // Going past the end of a step moves to the next one.
-        let home = home(shownScale).distance
-        if rig.pose.distance > home * 1.55 { pinchedStep = true; step(1) } else if rig.pose.distance < home * 0.06, let o = explorer.selected {
+        let usual = home(shownScale).distance
+        if rig.pose.distance > usual * 1.55 { pinchedStep = true; step(1) } else if rig.pose.distance < usual * 0.06, let o = explorer.selected {
             if Explorer.scale(for: o, store: explorer.store, current: shownScale) != shownScale || shownScale.rawValue > 1 && ["sun", "milky-way"].contains(o.id) { pinchedStep = true; step(-1) }
         }
         let floor = scene.node(explorer.selection).map { $0.size * 1.5 } ?? 0.2
@@ -349,7 +349,7 @@ private final class NodeElement: UIAccessibilityElement {
         accessibilityIdentifier = "map-\(o.id)"
         accessibilityValue = [o.kind.label, distance].compactMap { $0 }.joined(separator: ". ")
         accessibilityHint = "Selects it on the map"
-        accessibilityCustomActions = [("Open", Action.open), ("View in AR", .room), ("Lens", .lens)].map { name, a in UIAccessibilityCustomAction(name: name) { _ in act(a); return true } }
+        accessibilityCustomActions = ([("Open", Action.open), ("Lens", .lens)] + (RoomView.isSupported ? [("View in AR", .room)] : [])).map { name, a in UIAccessibilityCustomAction(name: name) { _ in act(a); return true } }
     }
     override func accessibilityActivate() -> Bool { act(.select); return true }
 }
