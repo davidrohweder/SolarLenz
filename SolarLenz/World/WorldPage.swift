@@ -107,7 +107,7 @@ struct WorldPage: View {
 
     // MARK: Figures
 
-    private struct Figure: Identifiable { var title: String, value: String, note: String?; var id: String { title } }
+    private struct Figure: Identifiable { var title: String; var value: String; var note: String? = nil; var id: String { title } }
     private var figures: [Figure] {
         let p = object.physical, earth = store.object("earth"), isEarth = object.id == "earth"
         var list: [Figure] = []

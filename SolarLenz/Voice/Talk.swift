@@ -38,7 +38,7 @@ final class Talk {
     }
 
     var isOpen: Bool { state != .ready }
-    var target: Record? { (context.focus ?? explorer.selection).flatMap { explorer.index.record($0) } }
+    var target: Record? { explorer.index.record(context.focus ?? explorer.selection) }
 
     /// Questions that work for what is on screen.
     var suggestions: [String] {
