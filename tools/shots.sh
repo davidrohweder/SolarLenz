@@ -15,7 +15,8 @@ for spec in "$@"; do
   began=$(date +%s)
   limit 40 xcrun simctl launch --stdout=/tmp/$name.log --stderr=/tmp/$name.err "$udid" "edu.psu.djr6005.-D-SolarSystem" $args >/dev/null || echo "LAUNCH FAILED $name"
   echo "launch took $(( $(date +%s) - began )) s"
-  sleep "${SHOT_WAIT:-22}"
+  # Cloud Macs draw without a graphics chip, so full maps can take half a minute to appear.
+  sleep "${SHOT_WAIT:-45}"
   limit 60 xcrun simctl io "$udid" screenshot "shots/$name.png" >/dev/null 2>&1
   xcrun simctl spawn "$udid" launchctl list 2>/dev/null | grep -q "djr6005" || { echo "NOT RUNNING $name"; tail -5 /tmp/$name.err; sleep 3; python3 tools/crash.py; }
   sips -s format jpeg -s formatOptions 62 --resampleWidth "${SHOT_WIDTH:-440}" "shots/$name.png" --out "shots/$name.jpg" >/dev/null
