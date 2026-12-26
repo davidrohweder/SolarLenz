@@ -160,7 +160,14 @@ nonisolated struct SpaceObject: Codable, Identifiable, Hashable, Sendable {
     }
     var orbitsSun: Bool { parent == "sun" && orbit != nil }
     /// "the Moon" reads better than "The Moon" inside a sentence.
-    var nameInSentence: String { name.hasPrefix("The ") ? "the " + name.dropFirst(4) : name }
+    /// "How big is the Sun?", but "How big is Saturn?"
+    var nameInSentence: String {
+        if name.hasPrefix("The ") { return "the " + name.dropFirst(4) }
+        if ["sun", "moon", "milky-way"].contains(id) { return "the " + name }
+        let kinds = ["nebula", "galaxy", "cluster", "supercluster", "belt", "cloud", "void", "group", "web", "background", "universe", "heliosphere", "trojans"]
+        guard !name.contains("'s "), let last = name.lowercased().split(separator: " ").last, kinds.contains(String(last)) else { return name }
+        return "the " + (name.contains(" ") && id != "observable-universe" ? name : name.lowercased())
+    }
 }
 
 nonisolated struct Topic: Codable, Identifiable, Hashable, Sendable {

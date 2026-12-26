@@ -19,3 +19,6 @@ oneworld|-skipIntro -quiet -room -link solarlenz://room/oneWorld
 walk|-skipIntro -quiet -room -link solarlenz://room/scaleWalk
 sky|-skipIntro -quiet -room -link solarlenz://room/sky
 sun|-skipIntro -quiet -link solarlenz://world/sun
+pushed|-skipIntro -quiet -then solarlenz://world/saturn
+page|-skipIntro -quiet -link solarlenz://tab/atlas -then solarlenz://world/earth
+mars|-skipIntro -quiet -link solarlenz://lens/mars

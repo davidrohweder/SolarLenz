@@ -24,7 +24,7 @@ struct LensView: View {
             let middle = CGPoint(x: g.size.width / 2, y: g.size.height * 0.43), c = centre ?? middle
             let whole = isWhole || UIAccessibility.isVoiceOverRunning
             ZStack {
-                WorldStage(object: object, control: control, layer: isGround || layers.isEmpty ? nil : explorer.lensLayer, lensCentre: whole ? nil : c, lensRadius: radius, isGround: isGround, fill: 0.62, spins: false,
+                WorldStage(object: object, control: control, layer: isGround || layers.isEmpty ? nil : explorer.lensLayer, lensCentre: whole ? nil : CGPoint(x: c.x, y: c.y + g.safeAreaInsets.top), lensRadius: radius, isGround: isGround, fill: 0.62, spins: false,
                            onHold: { talk.beginHold(target: $0) }, onRelease: { talk.endHold() })
                     .ignoresSafeArea()
                 if !whole, !isGround, !layers.isEmpty {

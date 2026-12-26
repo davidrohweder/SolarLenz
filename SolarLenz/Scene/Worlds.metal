@@ -9,7 +9,7 @@ struct Look {
     float4 air;      // colour and strength
     float4 edge;     // colour of a star's edge, and 1 if the world makes its own light
     float4 surface;  // relief, softness of twilight, city lights, glint
-    float4 show;     // cut the globe, temperature, cut the clouds and air, 1 for a lumpy body
+    float4 show;     // cut the globe open, temperature, cut the clouds and air, 1 for a lumpy body
     float4 rings;    // inner and outer edge, in radii of the world
 };
 
@@ -78,8 +78,18 @@ static float inLens(Spot s, constant Look &look) { return dot(-s.view, look.lens
     float inside = inLens(s, look);
     float3 heat = float3(maps.custom().sample(mapSampler, s.uv).rgb) * (0.55 + s.facing * 0.45);
     color = mix(color, heat, inside * look.show.y);
+
+    // The cut: a slice through the centre that faces the camera, seen through the Lens.
+    if (inside * look.show.x > 0) {
+        float4x4 v = p.uniforms().world_to_view();
+        float3 right = float3(v[0].x, v[1].x, v[2].x), up = float3(v[0].y, v[1].y, v[2].y), back = float3(v[0].z, v[1].z, v[2].z);
+        float3 eye = -(right * v[3].x + up * v[3].y + back * v[3].z), out = normalize(eye - s.centre);
+        float3 hit = eye - s.view * (dot(eye - s.centre, out) / dot(s.view, out)) - s.centre;
+        float2 at = float2(dot(hit, right), -dot(hit, up)) / s.radius;
+        at *= min(1.0, 0.985 / max(length(at), 1e-4));
+        color = float3(maps.ambient_occlusion().sample(ringSampler, 0.5 + at * 0.5, level(0)).rgb);
+    }
     p.surface().set_emissive_color(half3(color));
-    p.surface().set_opacity(half(1 - inside * look.show.x));
 }
 
 [[stitchable]] void cloudSurface(realitykit::surface_parameters p, constant Look &look) {

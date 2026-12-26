@@ -11,6 +11,7 @@ jobs:
   check:
     strategy:
       fail-fast: false
+      max-parallel: 2 # more wait too long for a Mac and get cancelled
       matrix:
         part: [units, screens-1, screens-2, flows]
     name: ${{ matrix.part }}

@@ -235,6 +235,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
         overlay.resetLabels()
         let w = add(o, radius: 0.15, at: [0, 0.24, 0], rank: 0, to: stage)
         world = w
+        spun = w.front
         lensOn = nil
         stage.addChild(shadow(0.17))
         Task { await w.load(); w.light(from: self.sunPlace) }
@@ -257,7 +258,7 @@ final class RoomStage: NSObject, ARSessionDelegate, CLLocationManagerDelegate {
     // MARK: The real sky
 
     private func askWhere() {
-        if isPreview { here = .init(latitude: 40.8, longitude: -77.9); buildSky(); return }
+        if isPreview { here = .init(latitude: 40, longitude: -100); buildSky(); return }
         switch locator.authorizationStatus {
         case .notDetermined: locator.requestWhenInUseAuthorization()
         case .denied, .restricted: needsLocation = true

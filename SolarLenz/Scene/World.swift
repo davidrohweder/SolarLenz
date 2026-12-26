@@ -36,7 +36,7 @@ final class MaterialLibrary {
         guard let code else { Log.scene.error("No shaders in the app"); return nil }
         do {
             var m = try CustomMaterial(surfaceShader: .init(named: name.rawValue, in: code), lightingModel: .unlit)
-            if name == .world { m.opacityThreshold = 0.5 } else {
+            if name != .world {
                 m.blending = .transparent(opacity: .init(scale: 1))
                 m.writesDepth = false
             }
@@ -80,7 +80,7 @@ final class World {
     /// Turned to the world's tilt and spin.
     let spin = Entity()
     private let globe = ModelEntity()
-    private var clouds: ModelEntity?, air: ModelEntity?, rings: ModelEntity?, glow: ModelEntity?, inside: ModelEntity?
+    private var clouds: ModelEntity?, air: ModelEntity?, rings: ModelEntity?, glow: ModelEntity?, slice: ModelEntity?, measured: Entity?
     private var look = Look()
     private(set) var isLoaded = false
     private var lens: (direction: SIMD3<Float>, cosine: Float, layer: LensLayer)?
@@ -102,6 +102,17 @@ final class World {
         }
         // A touch target that is never smaller than the world and carries its id.
         root.components.set(CollisionComponent(shapes: [.generateSphere(radius: 1)]))
+    }
+
+    /// How far to turn a world so that its best-known side faces the viewer first.
+    var front: Float {
+        let longitude: Float = switch object.id {
+        case "earth": -70
+        case "mars": -70
+        case "pluto": 180
+        default: 0
+        }
+        return -.pi / 2 - longitude * .pi / 180
     }
 
     private struct Air { var color: SIMD3<Float>; var strength: Float; var soft: Float }
@@ -136,7 +147,8 @@ final class World {
             holder.scale = .one * (2 / max(size, 0.0001))
             spin.addChild(holder)
             globe.isEnabled = false
-            await addInside()
+            measured = holder
+            if let t = await insidePicture() { addSlice(t) }
             return
         }
         guard var m = library.shader(.world) else { return }
@@ -158,6 +170,7 @@ final class World {
         m.emissiveColor.texture = .init(black)
         m.roughness.texture = .init(white)
         m.custom.texture = .init(black)
+        m.ambientOcclusion.texture = .init(black)
         if let a = airStyle { look.air = SIMD4(a.color, a.strength) }
         if isStar { look.edge = SIMD4(UIColor(hex: object.color).components * SIMD3(1, 0.5, 0.25), 1) }
         look.surface.y = airStyle?.soft ?? 0.05
@@ -170,6 +183,7 @@ final class World {
         if let night { m.emissiveColor.texture = .init(night) }
         if let rough { m.roughness.texture = .init(rough) }
         if let warmth = await library.texture("heat-\(id)", draw: { Painter.heatMap(heat?.temperatureC, kelvin: heat?.temperatureK) }) { m.custom.texture = .init(warmth) }
+        if let cut = await insidePicture() { m.ambientOcclusion.texture = .init(cut) }
         look.surface = [relief == nil ? 0 : 1, look.surface.y, night == nil ? 0 : 1.3, rough == nil ? 0 : 0.55]
         globe.model?.materials = [m]
         applyLook()
@@ -179,7 +193,6 @@ final class World {
             addAir()
             await addRings()
         }
-        await addInside()
         applyLens()
     }
 
@@ -249,18 +262,22 @@ final class World {
         return m
     }
 
-    private func addInside() async {
-        guard let layers = object.layers, !layers.isEmpty else { return }
+    private func insidePicture() async -> TextureResource? {
+        guard let layers = object.layers, !layers.isEmpty else { return nil }
         let hex = object.color
-        guard let t = await MaterialLibrary.shared.texture("inside-\(object.id)", draw: { Painter.crossSection(layers, base: hex) }) else { return }
+        return await MaterialLibrary.shared.texture("inside-\(object.id)") { Painter.crossSection(layers, base: hex) }
+    }
+
+    /// Measured rocks are ordinary models that the shader can't cut, so the slice takes their place.
+    private func addSlice(_ picture: TextureResource) {
         var m = UnlitMaterial(applyPostProcessToneMap: false)
-        m.color = .init(tint: .white, texture: .init(t))
+        m.color = .init(tint: .white, texture: .init(picture))
         m.opacityThreshold = 0.5
         let e = ModelEntity(mesh: .generatePlane(width: 1.98, height: 1.98), materials: [m])
         e.components.set(BillboardComponent())
         e.isEnabled = false
         root.addChild(e)
-        inside = e
+        slice = e
     }
 
     /// Venus and Titan hide their ground under cloud. This swaps the map for what radar and infrared have seen.
@@ -315,7 +332,8 @@ final class World {
         look.show.x = lens?.layer == .interior ? 1 : 0
         look.show.y = lens?.layer == .temperature ? 1 : 0
         look.show.z = lens == nil ? 0 : 1
-        inside?.isEnabled = lens?.layer == .interior
+        slice?.isEnabled = lens?.layer == .interior
+        measured?.isEnabled = slice == nil || lens?.layer != .interior
         applyLook()
     }
 }

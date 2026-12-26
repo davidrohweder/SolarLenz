@@ -45,6 +45,7 @@ enum LaunchScript {
         if a.contains("-skipIntro") { explorer.prefs.hasChosenLevel = true }
         if a.contains("-quiet") { explorer.prefs.speaksAnswers = false; explorer.prefs.ambienceVolume = 0; explorer.prefs.effectsVolume = 0 }
         if let u = value("-link").flatMap(URL.init) { explorer.open(u) }
+        if let u = value("-then").flatMap(URL.init) { Task { try? await Task.sleep(for: .seconds(8)); explorer.open(u) } }
         if let q = value("-ask") { Task { try? await Task.sleep(for: .seconds(2)); talk.respondFromKeys(q.replacingOccurrences(of: "_", with: " ")) } }
     }
 }

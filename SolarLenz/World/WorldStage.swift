@@ -85,12 +85,19 @@ final class WorldStageUIView: UIView, UIGestureRecognizerDelegate {
         anchor.addChild(SkyDome.make(radius: 400))
         arView.scene.addAnchor(anchor)
         arView.scene.addAnchor(rig.anchor)
+        turned = world.front
         world.spin.orientation = axis
         Task { [weak self] in
             await self?.world.load()
             guard let self else { return }
             world.light(from: sun)
         }
+        #if DEBUG
+        DispatchQueue.main.asyncAfter(deadline: .now() + 12) { [weak self] in
+            guard let self else { return }
+            Log.scene.error("STAGE \(object.id) view \(String(describing: self.frame)) ar \(String(describing: self.arView.frame)) window \(self.window != nil) placed \(self.isPlaced) distance \(self.rig.pose.distance) turned \(self.turned) settings \(self.settings != nil) scale \(self.arView.contentScaleFactor)")
+        }
+        #endif
         updates = arView.scene.subscribe(to: SceneEvents.Update.self) { [weak self] e in self?.tick(Float(e.deltaTime)) }
         let pan = UIPanGestureRecognizer(target: self, action: #selector(drag)), pinch = UIPinchGestureRecognizer(target: self, action: #selector(pinch))
         let tap = UITapGestureRecognizer(target: self, action: #selector(tap)), hold = UILongPressGestureRecognizer(target: self, action: #selector(hold))
