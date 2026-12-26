@@ -35,12 +35,12 @@ final class CameraRig {
 
     func set(_ pose: Pose) { flight = nil; self.pose = clamp(pose); apply() }
 
-    func fly(to target: Pose, seconds: Double, reduceMotion: Bool = UIAccessibility.isReduceMotionEnabled, done: (() -> Void)? = nil) {
+    func fly(to target: Pose, seconds: Double, done: (() -> Void)? = nil) {
         throwYaw = 0; throwPitch = 0
         var target = clamp(target)
         // Turn the short way round.
         target.yaw = pose.yaw + remainder(target.yaw - pose.yaw, 2 * .pi)
-        guard !reduceMotion, seconds > 0 else { set(target); done?(); return }
+        guard !UIAccessibility.isReduceMotionEnabled, seconds > 0 else { set(target); done?(); return }
         flight = (pose, target, 0, Float(seconds), done)
     }
 

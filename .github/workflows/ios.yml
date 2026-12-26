@@ -8,36 +8,37 @@ concurrency:
   group: ios-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  build:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [units, screens-1, screens-2, flows]
+    name: ${{ matrix.part }}
     runs-on: macos-26
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Build
         run: |
-          set -o pipefail
           xcodebuild build-for-testing -project SolarLenz.xcodeproj -scheme SolarLenz -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > build.log 2>&1 || { grep -E "error:|SolarLenz/.*warning:" build.log | sort -u | head -80; tail -5 build.log; exit 1; }
-          echo built > built.txt
           grep -E "SolarLenz/.*warning:" build.log | grep -v "not stripping" | sort -u | head -40 || true
+          echo "UDID=$(xcrun simctl list devices available | grep 'iPhone 17 Pro (' | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')" >> "$GITHUB_ENV"
       - name: Unit tests
+        if: matrix.part == 'units'
         run: |
-          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
           xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
             -only-testing:SolarLenzTests -parallel-testing-enabled NO > test.log 2>&1 || FAILED=1
-          grep -E "^VOICE|error: -|error:|Executed|Test Case.*(failed)" test.log | sort -u | cut -c1-600 | head -90
+          grep -E "^VOICE|error:|Executed|Test Case.*(failed)" test.log | sort -u | cut -c1-600 | head -90
           exit ${FAILED:-0}
       - name: Screens
-        if: ${{ !cancelled() }}
+        if: startsWith(matrix.part, 'screens')
         run: |
-          [ -f built.txt ] || exit 0
-          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
-          tools/shots.sh build/Build/Products/Debug-iphonesimulator/SolarLenz.app "$UDID" $(grep -v '^#' tools/screens.txt | sed 's/ /~/g')
+          odd=$([ "${{ matrix.part }}" = screens-1 ] && echo 1 || echo 0)
+          tools/shots.sh build/Build/Products/Debug-iphonesimulator/SolarLenz.app "$UDID" $(grep -v '^#' tools/screens.txt | awk "NR % 2 == $odd" | sed 's/ /~/g')
       - name: Walk through the app
-        if: ${{ !cancelled() }}
+        if: matrix.part == 'flows'
         run: |
-          [ -f built.txt ] || exit 0
-          UDID=$(xcrun simctl list devices available | grep "iPhone 17 Pro (" | tail -1 | sed -E 's/.*\(([0-9A-F-]{36})\).*/\1/')
           xcodebuild test-without-building -project SolarLenz.xcodeproj -scheme SolarLenz -destination "id=$UDID" -derivedDataPath build \
             -only-testing:SolarLenzUITests -parallel-testing-enabled NO > ui.log 2>&1 || FAILED=1
           grep -E "^AUDIT|error:|Executed|Test Case.*(failed|passed)" ui.log | sort -u | cut -c1-500 | head -90
